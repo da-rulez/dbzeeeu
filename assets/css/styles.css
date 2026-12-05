@@ -742,3 +742,14 @@ section {
   .brand { font-size: 1.15rem; }
   .brand .ball { width: 26px; height: 26px; }
 }
+
+/* Trailer on the home page */
+.trailer-frame {
+  max-width: 960px;
+  margin: 24px auto 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+.trailer-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
