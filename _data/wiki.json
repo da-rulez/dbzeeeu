@@ -1,5 +1,5 @@
 {
-	"generated_for_version": "0.38.2",
+	"generated_for_version": "0.41.0",
 	"hidden_spell_count": 0,
 	"npcs": [
 		{
@@ -279,6 +279,23 @@
 				"namekian"
 			],
 			"type": "passive"
+		},
+		{
+			"cast_time": 0.0,
+			"clash_tier": 4,
+			"cooldown": 12.0,
+			"description": "Both hands forward. A green sphere swells between the palms until it is wider than you are, then rolls out and keeps growing on the way.",
+			"icon": "assets/img/wiki/erasercannon.png",
+			"id": "eraser_cannon",
+			"ki_cost": 60.0,
+			"name": "Eraser Cannon",
+			"passive": false,
+			"range": 720.0,
+			"rarity": "epic",
+			"tags": [
+				"charge"
+			],
+			"type": "projectile"
 		},
 		{
 			"cast_time": 2.4,
