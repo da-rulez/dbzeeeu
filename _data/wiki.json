@@ -1,5 +1,5 @@
 {
-	"generated_for_version": "0.41.0",
+	"generated_for_version": "0.42.0",
 	"hidden_spell_count": 0,
 	"npcs": [
 		{
@@ -282,7 +282,7 @@
 		},
 		{
 			"cast_time": 0.0,
-			"clash_tier": 4,
+			"clash_tier": 3,
 			"cooldown": 12.0,
 			"description": "Both hands forward. A green sphere swells between the palms until it is wider than you are, then rolls out and keeps growing on the way.",
 			"icon": "assets/img/wiki/erasercannon.png",
@@ -1173,6 +1173,24 @@
 				"lightning"
 			],
 			"type": "line"
+		},
+		{
+			"cast_time": 1.8,
+			"clash_tier": 3,
+			"cooldown": 12.0,
+			"description": "Hands pressed into a triangle, a long breath, and the space inside it fires. Hold through the wind-up for one blast, keep holding for more while your ki and stamina last, each one dearer than the last. Every blast adds its weight to a clash.",
+			"icon": "assets/img/wiki/tribeam.png",
+			"id": "tri_beam",
+			"ki_cost": 24.0,
+			"name": "Tri-Beam",
+			"passive": false,
+			"range": 720.0,
+			"rarity": "epic",
+			"tags": [
+				"projectile",
+				"channel"
+			],
+			"type": "projectile"
 		},
 		{
 			"cast_time": 2.4,
