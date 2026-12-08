@@ -1,5 +1,5 @@
 {
-	"generated_for_version": "0.42.0",
+	"generated_for_version": "0.43.0",
 	"hidden_spell_count": 0,
 	"npcs": [
 		{
@@ -608,7 +608,7 @@
 		},
 		{
 			"cast_time": 0.3,
-			"clash_tier": 2,
+			"clash_tier": 1,
 			"cooldown": 8.0,
 			"description": "Hands working like pistons, left then right, a bolt out of each as fast as you can throw them. They leave wide and curl back in, so whatever you are aiming at gets hit from both sides at once. Lasts as long as you hold it and your ki holds out.",
 			"icon": "assets/img/wiki/kiblastbarrage.png",
@@ -659,6 +659,26 @@
 				"passive"
 			],
 			"type": "passive"
+		},
+		{
+			"cast_time": 0.0,
+			"clash_tier": 0,
+			"cooldown": 10.0,
+			"description": "Wrap yourself in burning ki and run straight at your target. Nothing knocks you off course on the way and small blasts glance off you, but anything heavier still hits. Where the run ends you go off like a meteor, throwing back everyone around you.",
+			"icon": "assets/img/wiki/meteorcrash.png",
+			"id": "meteor_crash",
+			"ki_cost": 25.0,
+			"name": "Meteor Crash",
+			"passive": false,
+			"range": 400.0,
+			"rarity": "rare",
+			"tags": [
+				"dash",
+				"physical",
+				"knockback",
+				"aoe"
+			],
+			"type": "dash"
 		},
 		{
 			"cast_time": 0.0,
