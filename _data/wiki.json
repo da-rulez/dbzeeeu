@@ -661,6 +661,25 @@
 			"type": "passive"
 		},
 		{
+			"cast_time": 1.2,
+			"clash_tier": 3,
+			"cooldown": 9.0,
+			"description": "One short, heavy burst of yellow ki, thrown all at once: no holding it. It ploughs through up to three in a line and throws every one of them back.",
+			"icon": "assets/img/wiki/masenko.png",
+			"id": "masenko",
+			"ki_cost": 18.0,
+			"name": "Masenko",
+			"passive": false,
+			"range": 800.0,
+			"rarity": "rare",
+			"tags": [
+				"beam",
+				"piercing",
+				"knockback"
+			],
+			"type": "projectile"
+		},
+		{
 			"cast_time": 0.0,
 			"clash_tier": 0,
 			"cooldown": 10.0,
@@ -884,6 +903,25 @@
 			"type": "projectile"
 		},
 		{
+			"cast_time": 0.6,
+			"clash_tier": 0,
+			"cooldown": 18.0,
+			"description": "Hands to your face, and the light goes off like a second sun. Anyone close enough to see it is blinded on the spot: no step, no technique, until their eyes come back.",
+			"icon": "assets/img/wiki/solarflareblind.png",
+			"id": "solar_flare",
+			"ki_cost": 20.0,
+			"name": "Solar Flare",
+			"passive": false,
+			"range": 500.0,
+			"rarity": "rare",
+			"tags": [
+				"aoe",
+				"utility",
+				"stun"
+			],
+			"type": "aoe"
+		},
+		{
 			"cast_time": 1.8,
 			"clash_tier": 4,
 			"cooldown": 9.0,
@@ -898,6 +936,24 @@
 			"tags": [
 				"beam",
 				"piercing"
+			],
+			"type": "projectile"
+		},
+		{
+			"cast_time": 0.0,
+			"clash_tier": 2,
+			"cooldown": 10.0,
+			"description": "One ball of ki, steered by will alone. It finds its mark, rebounds, and comes back around for more.",
+			"icon": "assets/img/wiki/spiritball.png",
+			"id": "spirit_ball",
+			"ki_cost": 22.0,
+			"name": "Spirit Ball",
+			"passive": false,
+			"range": 600.0,
+			"rarity": "epic",
+			"tags": [
+				"ki",
+				"homing"
 			],
 			"type": "projectile"
 		},
