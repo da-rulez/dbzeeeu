@@ -54,10 +54,17 @@
     projectile: 'Projectile', line: 'Line', aoe: 'Area', bomb: 'Lobbed',
     charge: 'Charge', self: 'Self', passive: 'Passive', taunt: 'Taunt',
     transform: 'Transformation', revert: 'Revert', teleport_to_target: 'Teleport',
-    instant: 'Instant', buff: 'Buff',
+    instant: 'Instant', buff: 'Buff', dash: 'Dash',
     heal_self: 'Heal (self)', heal_ally: 'Heal (ally)', heal_area: 'Heal (area)',
     support: 'Support'
   };
+
+  // Any type missing from the table still reads as a word: "ground_pound" -> "Ground pound"
+  function typeLabel(t) {
+    if (TYPE_LABEL[t]) return TYPE_LABEL[t];
+    var s = String(t || '').replace(/_/g, ' ');
+    return s.charAt(0).toUpperCase() + s.slice(1);
+  }
 
   function secs(n) {
     if (!n) return null;
@@ -76,7 +83,7 @@
       : '<div class="wiki-card-icon r-' + esc(s.rarity) + '"></div>';
     return '<article class="wiki-card" data-type="' + esc(s.type) + '">' + icon +
       '<div><h4 class="wiki-card-name">' + esc(s.name) + '</h4>' +
-      '<p class="wiki-card-meta">' + esc(TYPE_LABEL[s.type] || s.type) +
+      '<p class="wiki-card-meta">' + esc(typeLabel(s.type)) +
       (s.passive && s.type !== 'passive' ? ' &middot; passive' : '') +
       ' &middot; ' + esc(s.rarity) + '</p>' +
       '<p class="wiki-card-text">' + esc(s.description) + '</p>' +
@@ -98,7 +105,7 @@
       bar.innerHTML = ['<button class="wiki-chip active" data-type="all">All ' +
         data.spells.length + '</button>'].concat(types.map(function (t) {
         return '<button class="wiki-chip" data-type="' + esc(t) + '">' +
-          esc(TYPE_LABEL[t] || t) + '</button>';
+          esc(typeLabel(t)) + '</button>';
       })).join('');
       bar.addEventListener('click', function (e) {
         var btn = e.target.closest('.wiki-chip');
