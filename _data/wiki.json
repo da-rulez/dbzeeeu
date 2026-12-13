@@ -1,5 +1,5 @@
 {
-	"generated_for_version": "0.45.0",
+	"generated_for_version": "0.45.2",
 	"hidden_spell_count": 0,
 	"npcs": [
 		{
@@ -266,7 +266,7 @@
 			"clash_tier": 2,
 			"cooldown": 6.0,
 			"description": "A needle of ki from one fingertip. It is there before the light of it is, and it goes clean through a guard.",
-			"icon": "assets/img/wiki/kistrike.png",
+			"icon": "assets/img/wiki/dodonray.png",
 			"id": "dodon_ray",
 			"ki_cost": 14.0,
 			"name": "Dodon Ray",
@@ -284,7 +284,7 @@
 			"clash_tier": 2,
 			"cooldown": 10.0,
 			"description": "A held beam from each hand. They bow out wide and meet on the target, so stepping aside from one walks into the other.",
-			"icon": "assets/img/wiki/stunstrikerare.png",
+			"icon": "assets/img/wiki/doublesunday.png",
 			"id": "double_sunday",
 			"ki_cost": 20.0,
 			"name": "Double Sunday",
@@ -338,7 +338,7 @@
 			"clash_tier": 0,
 			"cooldown": 9.0,
 			"description": "Push ki down into the ground and let it out under your target. The ground glows first: whoever is still standing there when it erupts goes up with the column.",
-			"icon": "assets/img/wiki/boomblast.png",
+			"icon": "assets/img/wiki/eruptingcolumn.png",
 			"id": "erupting_column",
 			"ki_cost": 24.0,
 			"name": "Erupting Column",
@@ -1109,7 +1109,7 @@
 			"clash_tier": 3,
 			"cooldown": 16.0,
 			"description": "Blow out three small ghosts of yourself. They drift after your target, a little slow and a little silly, and explode on whatever they touch.",
-			"icon": "assets/img/wiki/blast.png",
+			"icon": "assets/img/wiki/superghostkamikaze.png",
 			"id": "super_ghost_kamikaze",
 			"ki_cost": 30.0,
 			"name": "Super Ghost Kamikaze Attack",
