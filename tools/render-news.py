@@ -15,8 +15,8 @@ The markdown we accept is intentionally tiny:
 
 That's everything the upstream patchnotes.md uses. No external deps.
 
-No pagination yet: when the page gets too long, split into news.html +
-news-2.html etc. by chunking `entries` below.
+news.html carries the newest LATEST entries in full and links the rest;
+tools/build-site.py writes one page per version under news/.
 """
 import re
 import pathlib
@@ -153,14 +153,43 @@ def render_entry(entry: Dict) -> str:
     )
 
 
-def main() -> int:
+LATEST = 20  # full entries on news.html; every version also has its own page under news/
+
+
+def load_entries() -> List[Dict]:
     files = sorted(DATA.glob("v*.md"), key=lambda p: version_tuple(p.stem[1:]), reverse=True)
-    entries = [e for e in (parse(p.read_text(encoding="utf-8")) for p in files) if e]
+    return [e for e in (parse(p.read_text(encoding="utf-8")) for p in files) if e]
+
+
+def render_archive(entries: List[Dict]) -> str:
+    if not entries:
+        return ""
+    items = "\n".join(
+        f'            <li><a href="/news/v{e["version"]}.html">v{e["version"]}: {inline(e["title"])}</a></li>'
+        for e in entries
+    )
+    return (
+        '        <article class="news-entry">\n'
+        "          <h2>Older updates</h2>\n"
+        f"          <ul>\n{items}\n          </ul>\n"
+        "        </article>"
+    )
+
+
+def main() -> int:
+    entries = load_entries()
     if not entries:
         print("::warning::no patch-note entries found, news.html will be empty")
 
-    rendered = [render_entry(e) for e in entries]
-    block = "\n\n".join(rendered)
+    rendered = []
+    for e in entries[:LATEST]:
+        r = render_entry(e)
+        # Each full entry links to its own page (news/v<version>.html, built by build-site.py).
+        r = r.replace(f'<span class="news-tag">v{e["version"]}</span>',
+                      f'<a class="news-tag" href="/news/v{e["version"]}.html">v{e["version"]}</a>', 1)
+        rendered.append(r)
+    rendered.append(render_archive(entries[LATEST:]))
+    block = "\n\n".join(r for r in rendered if r)
 
     template = TEMPLATE.read_text(encoding="utf-8")
     if "<!-- NEWS_ENTRIES -->" not in template:
@@ -168,7 +197,7 @@ def main() -> int:
         return 1
     output = template.replace("<!-- NEWS_ENTRIES -->", block)
     OUT.write_text(output, encoding="utf-8")
-    print(f"rendered {len(entries)} entries to {OUT.relative_to(ROOT)}")
+    print(f"rendered {min(len(entries), LATEST)} entries + {max(0, len(entries) - LATEST)} archive links to {OUT.relative_to(ROOT)}")
     return 0
 
 

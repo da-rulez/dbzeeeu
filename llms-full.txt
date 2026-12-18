@@ -1,0 +1,1088 @@
+# DBZee
+
+> DBZee is a free, fan-made Dragon Ball Z online action RPG (a DBZ MMORPG and DBZ online fangame) in the
+> spirit of Legacy of Goku. Top-down pixel art, real-time ki combat, transformations, guilds and guild wars
+> for the seven Dragon Balls, in one shared online world. Plays in the browser on phones, tablets and PCs with
+> no install, plus a Windows launcher. Not affiliated with Bird Studio, Shueisha, Toei Animation or any
+> Dragon Ball publisher. Status: alpha, updated most weeks. Website: https://dbzee.eu/
+
+## FAQ
+### What is DBZee?
+DBZee is a free, fan-made Dragon Ball Z online action RPG. You make a fighter, learn ki techniques, transform, join a guild and fight for the seven Dragon Balls in one shared online world. It plays like the Legacy of Goku games (top-down pixel art, ki blasts, real-time combat) but with other players. It runs in the browser on phones, tablets and PCs, and there is a Windows launcher.
+
+### Is there a Dragon Ball online RPG I can play for free?
+Yes. DBZee is a free Dragon Ball online RPG made by fans. You can play it right now in the browser on mobile or desktop at dbzee.eu, with no install and no account needed to start (Play as guest).
+
+### Is DBZee a DBZ MMORPG?
+Yes. DBZee is a free DBZ MMORPG: one persistent online world with other players, parties, guilds, trading, open-world PvP zones, PvP arenas and guild wars over the seven Dragon Balls.
+
+### Is there a Legacy of Goku online?
+DBZee is a fan-made Legacy of Goku online: the same top-down pixel view and ki combat as the Game Boy Advance games, in an online Dragon Ball world you share with other players. It is free on mobile and desktop.
+
+### Is DBZee the same as Dragon Ball Online?
+No. Dragon Ball Online was an official MMO released in Korea. DBZee is a separate, free online Dragon Ball fan game that you can play today in the browser on your phone or PC.
+
+### Is DBZee official?
+No. DBZee is a free fan game. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; DBZee is not affiliated with or endorsed by them or by any Dragon Ball game publisher.
+
+### Is DBZee free to play?
+Yes. DBZee is free to play in the browser and with the Windows launcher.
+
+### Can I play a DBZ game online on my phone?
+Yes. Open dbzee.eu in the browser on your phone or tablet. DBZee has touch controls (an on-screen joystick, Jump and Talk buttons and the technique bar) and needs no app store install. On iPhone, add it to the Home Screen from Safari to play fullscreen.
+
+### Do I need to download anything?
+No. The browser version needs no install: the first visit downloads about 35 MB and the browser keeps it. A Windows launcher is also available and plays in the same world.
+
+### Which races can I play in DBZee?
+There are 3 playable races: Frost Demon, Namekian and Saiyan. Each has its own bodies, hairstyles and transformation path.
+
+### Which transformations are in DBZee?
+The current transformations are Kaioken, Super Namek (Porunga Form), Super Namek (Shenron Form), Super Namek 2 (Porunga Form), Super Namek 2 (Shenron Form), Super Namek 3 (Porunga Form), Super Namek 3 (Shenron Form), Super Saiyan, Super Saiyan 2, Super Saiyan 3, Surge and Ultimate Power. A transformation is a technique you slot and cast; it drains Ki while active and you revert when Ki runs out.
+
+### Which Dragon Ball techniques can I learn?
+The guide lists 71 techniques, including Kamehameha, Final Flash, Special Beam Cannon, Big Bang Attack, Spirit Bomb, Death Ball and Instant Transmission, with more hidden in the Collection Log.
+
+### How do you level up in DBZee?
+There is no global level. Enemies drop experience orbs, and you spend them on the stat you want, one of seven. Power Level is the total you have spent, shown so other players can size you up.
+
+### Does DBZee have PvP?
+Yes. There are PvP zones in the world and a minigame menu with deathmatch, King of the Hill, MOBA-style lanes, a Dragon Ball hunt, races and single-elimination tournaments.
+
+### Can you collect the seven Dragon Balls and make a wish?
+Yes. Guilds fight over the seven Dragon Balls. Hold all seven on your guild's pedestals for ten minutes straight and your guild gets a wish.
+
+### Can I play DBZee with a controller?
+Yes. On PC you can play with keyboard or a controller, and every key can be rebound in the options.
+
+### What do I need to run DBZee?
+Any recent Chrome, Edge, Firefox or Safari on a desktop, phone or tablet, or Windows 10 or newer for the launcher. Integrated graphics are fine and about 2 GB of free memory is enough. The game is fully online, so it needs a stable connection.
+
+### Is DBZee finished?
+DBZee is in alpha: every system is in and being tested, accounts may still be wiped, and new techniques and fixes ship most weeks. This page was built for game version 0.45.2.
+
+### Where can I follow DBZee?
+The news page has every patch note. DBZee is also on Discord, YouTube, TikTok, Instagram, X, Bluesky, itch.io, Game Jolt and IndieDB.
+
+## Player guide
+### Getting Started (https://dbzee.eu/guide/getting-started.html)
+Make an account, make a fighter, and walk out into Solum. Nothing here is missable.
+Your first ten minutes
+You wake in a regeneration vat while two scientists fill in your file. Answer their questions: your planet (Vegeta, Frost or Namek), then hair, beard, tail and skin where your race has them, then your name. You get three character slots per account.
+New fighters start with no orbs. Your first ones come from the people in the lab, and after that from everything you fight. Every stat is worth having, and you keep earning orbs forever.
+Walk into anything hostile and hit it with the technique on your bar. Orbs and drops come off it.
+Press C whenever you have orbs to spend. That is your entire levelling loop.
+Keys worth knowing
+Key Opens
+1 – 7 Your technique bar
+C Character: stats, inventory, equipment, active effects
+B Technique book, and your passive slots
+O Loci and objectives
+N Bestiary
+M Minigames and tournaments
+P / G / H Party, guild, house
+Ctrl + direction Aim without walking
+Shift Sprint (burns stamina)
+Space Jump: onto ledges, off cliffs, on top of things
+E Interact: talk, open, pick up, use
+Doors
+Some doors open as you walk up to them and close again behind you. Others wait for
+your interact key, and light up when you are close enough to use them. A locked one
+wants a key in your bag, and it will tell you so. While a door is closing nothing can
+be caught in it, and a door that is shut stops feet and shots alike.
+Lockers, crates and chests
+Some pieces of furniture hold something. A locker or a crate opens when you shoot it
+enough times; a chest or a stash opens on your interact key when you stand close, and
+lights up when you are. What is inside pops out onto the floor in front of it, coins
+and all, and belongs to whoever picks it up first. An opened piece stays open for a
+while and then closes again. Containers cannot be locked onto, so aim at the piece
+itself. Inside a match a chest comes back fresh with the next match.
+There is no basic attack. Everything you do in a fight comes off the
+seven-slot technique bar, so keep something offensive slotted.
+
+### Races, Stats and Transformations (https://dbzee.eu/guide/races-stats-transformations.html)
+No global level. Seven stats, bought one at a time with the orbs you pick up.
+Experience orbs
+Everything you kill drops orbs, and they lie on the ground in denominations until
+you walk over them. Orbs are not a bar that fills: they are currency you spend on the
+stat you want, on the character screen. Each level of a stat costs more than the last,
+and you can part-fill a level , ten orbs into a stat that needs two hundred is ten
+orbs of progress, not ten orbs wasted.
+Power Level is just the total you have spent, shown as one number so
+other players can size you up.
+The seven stats
+Stat What it does
+Max HP Your life pool. At zero you are down.
+Max Ki Fuel for every technique.
+Max Stamina Burns while sprinting, refills when you stop.
+Spirit Attack Raises the damage of spirit techniques.
+Spirit Defense Reduces the damage spirit attacks do to you.
+Strength Raises the damage of physical techniques.
+Endurance Reduces the damage physical attacks do to you.
+Two schools of damage
+Every technique is either spirit or physical . That
+decides which of the target's defences applies: Spirit Defense against spirit,
+Endurance against physical. So there are exactly two things to defend against, and you
+always know which stat to raise.
+Races
+Race Notes
+Frost Demon A cold, armoured race born to rule. Frost Demons hold back most of their power, and most of their patience.
+Namekian A wise and resilient race from Planet Namek. Known for their regenerative abilities, spiritual connection, and mastery of Ki-based techniques.
+Saiyan A fierce Saiyan warrior with unmatched agility and fighting spirit. Capable of achieving the legendary Super Saiyan transformation.
+Every transformation
+Kaioken : Multiply your ki past what the body can hold. Strength and speed spike behind a crimson aura, but the strain burns Ki and slowly bleeds stamina. Hold it too long and the technique drops on its own. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Namek (Porunga Form) : The Dragon of Dreams' blessing turned inward. Namekian ki spent on standing your ground: far harder to put down, and slower to put anything else down. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Namek (Shenron Form) : The Eternal Dragon's power worn outright. Namekian ki turned outward: everything you throw lands harder, at the cost of the guard the other form keeps. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Namek 2 (Porunga Form) : The dragon's guard closes. Blows that should stagger you barely move you. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Namek 2 (Shenron Form) : The dragon's fire deepens. Attacks carry weight the ground can feel, and the ki bill comes faster. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Namek 3 (Porunga Form) : Porunga's full protection. Something has to give, and it will not be you. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Namek 3 (Shenron Form) : The full majesty of Super Shenron, all of it pointed forward. Nothing about this form is defensive. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Saiyan : Ignite the legendary transformation. Golden ki erupts around you. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Saiyan 2 : Push the legendary transformation further. Bio-electric lightning crackles around a brighter golden aura. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Super Saiyan 3 : Unleash the apex of Saiyan power. Towering aura, dense lightning, and brutal ki drain. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Surge : A simple white aura ignites around you for a short window.
+Ultimate Power : Quiet the mind, still the spirit. A silver shimmer settles around you and every motion answers without thought. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+Transformations
+Transformations are techniques like any other: slot one, cast it, and you swap to
+your transformed sprite with an aura while it drains Ki. Run out of Ki and you revert
+automatically. Only one can be active at a time. A form gives a flat boost and a
+percentage of your own stats, so it keeps its weight however far you train.
+Ki and stamina
+Ki comes back at a steady rate every second, also while you are transformed;
+passives, buffs and gear can add to it, and with enough of it a form can be kept up
+against its drain. Stamina comes back as a share of your pool, so a bigger pool
+refills faster. Charge refills Ki and health, not stamina. What a technique costs grows with the stat it draws its
+strength from: the harder you hit, the more Ki each cast takes, and a build that
+trains attack needs a Ki pool to match. Heals draw on your defences, in strength and
+in cost. Some techniques cost stamina as well as, or instead of, Ki. The bar and the
+technique book always show the cost you actually pay.
+
+### Combat (https://dbzee.eu/guide/combat.html)
+Seven active slots, five passive ones, and a lot of aiming.
+The bar
+Seven slots on keys 1 to 7, filled from your technique book (B). Five separate
+passive slots sit alongside them: passives have a trigger rather than a cast, and they
+apply themselves whenever their condition is met , below a health threshold, on a
+kill, after going untouched for a while. Once one fires it goes on cooldown (30
+seconds for most); the slot shows the time left, and the tooltip lists it.
+Aiming
+Strafing. With a target selected you keep facing it while you move, and every technique, projectiles included, is aimed straight at it. Circle it, back off, sidestep: you stay turned toward it. A wind-up stays on the target while you move.
+Backing away from what you face is slower: three quarters speed straight back, full speed sideways. Sprinting turns you where you run, so you can break off.
+Without a target, techniques fire where you are pointing. Ctrl + a direction turns you on the spot without walking.
+Your target wears a tag over its head: BOSS , ENEMY or TARGET for anyone friendly. Click empty ground to drop it.
+A technique with a wind-up has to be held through it . Let go before the wind-up ends and nothing is cast: no Ki or stamina is spent and the cooldown does not start. Held past it, a beam fires at least its shortest length and a charged ball at least its smallest size.
+Anything with a wind-up can be steered while it casts . The lane or cone drawn on the ground turns with you, and what you are pointing at when it goes off is where it goes.
+Charged techniques keep tracking your aim for as long as you hold them. Let go and it leaves along your last direction.
+Lobbed techniques land where the target is, and re-aim between volleys.
+The world has height. A shot at a target on a ledge flies up to it, and a wall or rock face in between stops it. Knockback can throw you off an edge but never up onto one.
+Lanes and cones travel : they stop at the first wall or cliff face, and the mark on the ground stops with them. Bursts spread around corners.
+Beams fire from your palms and keep going for as long as you hold the key. The head stops where it hits and the rest of the beam keeps pouring into it; let go and the beam runs into the head from behind.
+Jumping clears a blast that spreads along the ground, but a big explosion reaches as high as its fireball. A shot coming down from above meets you on the way up: you cannot jump out from under it.
+When attacks meet
+Ki blasts and beams from fighters who can hurt each other collide in the air. Every
+technique that fires a shot or a beam has a Clash Tier , shown in its
+tooltip: a quick Ki Blast is tier 1, a Kamehameha tier 3, a Spirit Bomb tier 5. When two
+attacks meet, the higher tier swallows the lower one and keeps going; at the same tier
+they burst and cancel each other out.
+Strength counts too. The stat a technique scales with (ki attack for
+ki techniques) is weighed in, buffs included. At the same tier you need about twice the
+other fighter's stat to win outright; to overpower a technique one tier above yours
+takes about six times, two tiers about eighteen.
+Some deflects have a tier. A deflect can turn only shots up to a
+given Clash Tier. Meteor Crash's run turns tier 1 shots, such as a Ki Blast or a Ki
+Blast Barrage; anything heavier, a beam included, still hits you.
+Beams meet piece by piece. A stronger beam crossing yours cuts it
+where they cross: the part beyond flies off, the rest presses into the crossing. Two
+beams of the same strength head on stop at a clash point.
+Attacks have weight. At the same tier a full beam and a fully
+charged ball weigh the same; a ball released early weighs less. When two attacks of
+the same tier meet, each loses as much as the lighter one weighed, and whatever is
+left flies on. Tri-Beam blasts weigh a third each: three hold off a
+full beam or ball of their tier, more win, a higher tier still swallows them all.
+A ball hit by an equal shot stops for a moment where they meet;
+against an equal beam it holds its ground while the beam wears it down. A stronger beam
+holds a ball in place for a moment before it breaks through.
+A beam also breaks where someone steps or jumps into it. Shots fired from the top
+of a jump fly over a beam on the ground instead of meeting it.
+Ricochets
+Some techniques come back. A shot with bounces left rebounds off whatever it meets,
+wall or body, and keeps flying on its new heading until the bounces run out or it burns
+through its flight time. A technique either passes through what it hits or comes off it,
+never both, so a piercing shot never ricochets. Either one can carry odds rather than be
+a certainty, and the technique's tooltip says so: "Bounces 3 times, 60% chance" means
+each contact rolls for it. Charged Ki Blast is the
+one to learn it on: three bounces, and long enough in the air to use them. Corridors and
+small rooms are where it pays.
+Screen shake
+A form powering up rumbles the ground around it, harder the higher the form, and a
+heavy attack kicks the screen where it lands. Both fade with distance, and how far each
+one reaches is part of the technique. If you would rather not feel any of it, Escape,
+Graphics turns shake off entirely or one source at a time.
+Status effects
+Buffs and debuffs stack as components: speed, shields, damage over time, roots,
+silences, deflect chances, immunities, and more. Your active ones show as badges next
+to your item hotbar, under the health bars, and in full on the character screen ,
+hover any of them for exactly what it is doing, how long is left and where it came from.
+A gold frame is one of your own passives, green a buff, red a debuff. A silence that
+lands while you are still winding up or charging cancels that technique; one that is
+already firing keeps going.
+Auras
+Some effects reach past the one carrying them. An aura draws a ring on the floor at
+its true range: red when it works against you, blue when it is an ally's, gold when it
+touches everyone, bright for your own and for the ones you are standing in, dimmed for
+the rest. Step inside and the effect lands on you with a burst at your feet; step out
+and it is gone a moment later. A passive can carry an aura, so a Saiyan at a quarter
+health can bear down on everything near them, and a boss can own the ground around
+it. The rings can be turned off under Options › Interface; the effects stay.
+Disables
+A disable does not strip an effect, it holds it down. Inside a boss's pressure your
+damage reduction can count for nothing, your immunities can stop protecting you, your
+regeneration or your shields can be switched off, or every passive at once. The badge
+of anything held down turns grey with a red cross, so a grey badge always means
+"this would be working right now and is not", and a line floats up when it happens and
+again when it comes back. Nothing is refunded: a buff you put up inside a disable burns
+its duration, and it takes effect the moment the disable ends. Walk out of the ring
+and everything returns untouched.
+Boss bar
+Fighting a boss puts a plate at the top of the screen: the boss's portrait, name and
+power level, the effects on it, and its health. A big boss carries several layers of
+health in different colours, one bar drained after the other; the chips under the bar
+count what is left and shatter one by one. Everyone in the fight sees it , you, your
+party and your guild mates nearby , and it fades when you walk away, warp out or the
+boss falls. Turn it off under Options › Interface if you prefer the bar over the
+boss alone.
+Critical hits
+Some effects, and some enemies, carry a critical hit chance . A crit
+multiplies the hit (1.5x before any critical damage bonus) and announces itself: an orange
+number, a gold flash and a burst on whoever took it, and a snap you can hear. Take one
+yourself and your screen shakes a little; that shake can be switched off under Graphics.
+Hover an effect to see the exact chance and bonus it gives.
+PvP is off unless both of you want it. Players can only damage each
+other when both are standing inside a PvP zone.
+
+### Settings and Controls (https://dbzee.eu/guide/settings-and-controls.html)
+Escape opens the options. Six tabs, one row per setting, and every key can be moved. You can also play with a controller, or on a phone.
+How the options read
+Every setting is one row: its name on the left, its control on the right. A switch
+reads ON or OFF, a choice is a dropdown, an amount is a slider. Hover any row for a
+sentence on what it does.
+Game
+Account. Switch character or log out, both blocked while you are in combat.
+Invites. Party invites, trade requests and guild invites, each refusable before it reaches you.
+Diagnostics. Ping, frame counter, server load, and a simulated latency for testing how the game feels on a worse line.
+Interface
+Vitals. Show them as a percentage, keep the bars up out of combat, turn damage numbers on or off, and show or hide the boss bar.
+World. Always show NPC names, and how loudly a PvP zone announces itself (the popup and the screen edge glow are separate).
+Messages. Warning popups and battle messages over your character. Chat keeps every line either way.
+Chat. Pop the chat box open on a new message, with per tab control over which channels may interrupt you.
+Graphics
+Detail. How much is drawn for players far away, plus shadows, shader effects and dynamic lighting. The big levers if the game runs hot.
+Effects. Sprint afterimages, orb glow lights and orb pickup trails, each separately switchable, and the day and night cycle.
+Through walls. How a character hidden behind a solid wall or a cliff is marked: outline, silhouette, outline with a faint body, or off. A second row decides whether players and friendly NPCs are marked in blue or hidden entirely.
+Dialogue camera. While someone talks, the camera moves onto them and zooms in a little, then glides back when the conversation ends. Talking effect picks what a speaker does when they take over the conversation: a little hop, talk lines by the mouth, both, or nothing.
+Screen shake. A master switch, then one switch each for a spell winding up, a heavy attack landing, and thunder. How hard a technique shakes the screen, and how far that carries, is part of the technique itself: a shake tells you how big the thing you just watched was. Here you decide only whether you feel it.
+Weather
+Weather has its own tab, because it is the heaviest thing on screen and the most
+personal. There is a master switch, and then:
+Layer types: particles, fullscreen shaders, lighting tint, post-process, ambient audio and one-shot audio, each on its own.
+Default quality: how dense every weather type is drawn.
+Accessibility: lightning brightness, down to a storm with no flash at all.
+Audio
+Separate Music and Effects volumes. Drag either to
+0% to mute that bus. Both save with the rest of your settings.
+Controls
+Every action below has two bindings: one for the keyboard and mouse (left column)
+and one for a controller (right column). Click a binding, press what you want, and it
+is saved. Right-click a binding to reset that one; Escape, or Menu on a controller,
+cancels.
+Combinations. A binding can be two buttons together, like
+Shift + A or LB + A . Hold the first one, press the
+second, then let go: the binding is taken when you let go. A combination wins over
+the plain button, so with LB + A on a technique, holding LB and pressing A casts it
+and does not also jump. The held button keeps its own job: Shift + A still sprints
+while you press it.
+Group Actions
+Movement Move Up, Move Down, Move Left, Move Right, Sprint
+Combat Hotbar 1–7, Aim, Cycle Target, Interact
+Items Item Slot 1–3
+Windows Character Panel, Inventory, Spell Book, Party Panel, Guild Panel, Objectives, Collection Log, Minigames, Transformations
+Other Toggle Idle Stance
+Sprint is a toggle so you press once to run instead of holding the key.
+Auto-target nearest keeps the closest enemy selected without cycling to it.
+Face your target turns strafing on or off, and Sprinting turns you decides whether a sprint breaks it (on by default).
+Right-click to use and Shift-click drops a stack are the inventory shortcuts, either of which can be turned off.
+The mouse wheel zooms the camera and cannot be rebound.
+Controller
+Plug in a controller and play; nothing needs turning on. Buttons are named the
+Xbox way, and other controllers use the same positions. Once you have pressed a
+controller button, the technique and item bars show controller buttons instead of
+keys. These are the defaults, and every one can be moved in Controls.
+Button Does
+Left stick Move. A light push walks slowly, a full push at full walking speed
+LT (hold) Sprint
+A Jump
+X, Y, B, RB, RT Techniques 1 to 5
+LB + X, LB + Y Techniques 6 and 7
+D-pad up Interact: talk, open, pick up, use
+D-pad left, down, right Item slots 1 to 3
+Left stick click (hold) Aim without walking
+Right stick click Cycle target
+View Inventory
+LB + View Character
+LB + D-pad left / right Technique book / party
+LB + D-pad up / down Objectives / Collection Log
+LB + B Transformations
+Menu Options; closes an open window, like Escape
+Inside windows (inventory, shops, dialogue choices) you still use the mouse for now.
+On a phone or tablet
+Open the browser version on your phone and turn it sideways. The game fills the
+screen with a bigger interface and puts touch controls on top of it.
+Move: the stick sits in the bottom left corner. Put your thumb on its ring and drag. Push it out near the edge of the ring to run; Run from in Controls sets how far.
+Techniques: the square buttons 1 to 7 along the bottom, with their icons and cooldowns. Keep your finger on one to keep it held, for charges and beams.
+Jump is the big round button on the right, so you can run with one thumb and jump with the other. Talk appears next to it only when something is close enough to talk to.
+Items F1 to F3 sit in the top right corner.
+Three tabs under your health bars: the first folds out the window buttons (character, inventory, technique book, party and the rest), the second the chat, the third opens the options. An orange dot on the chat tab means new messages.
+Tap an enemy to target it, tap empty ground to drop the target. A second finger works too, so your thumb can stay on the stick. Windows that are too big for the screen are shrunk to fit. Drag a list or window anywhere to scroll it, also over its buttons and techniques; a short tap still presses.
+Fullscreen: the game goes fullscreen and sideways when you tap the screen. On an iPhone, Safari cannot do that for web pages: tap Share , then Add to Home Screen , and start DBZee from the new icon to play without the browser bars.
+Settings are per machine, not per character. They live in your local
+settings file, so every character you play on that install starts with the same setup.
+
+### Loci and Objectives (https://dbzee.eu/guide/loci-and-objectives.html)
+Instanced challenges you walk into. Everything you earn inside is paid out when you leave.
+Going in
+A locus is entered through its warp. Some are shared, some spin up a private copy
+just for you, some take your party in together. Press O to see the list,
+what each one asks of you, and what it pays.
+If you disconnect inside, you do not come back to it: your next login puts you at your
+latest spot on the last open map you were on (Solum Bloom HQ or Trial Peak). The same goes
+for a match, a house or any other place you enter.
+Objectives
+Each locus carries its own objectives , kill this many of that, survive this long,
+reach that room, beat the thing at the end. Up to three of them ride along in the corner
+of your screen and tick over live as you play. Some are marked required
+(the locus is not cleared without them) and some are marked as the boss
+of the run; both carry a badge next to the objective so you can see at a glance which is
+which.
+Getting paid
+What you pick up inside , loot, Zeni, orbs , is held in a pool and handed to you when you leave.
+Objective rewards are claimed from the summary screen on the way out. Some are straight grants; some offer a choice, and you take one.
+If your bag is full, nothing is lost. Unclaimed rewards stay pending and you can claim them later.
+Leaving through an exit gate, dying, or logging out all end the run. The safety gate
+near the entrance is always open; the completion gate opens the moment the Locus clears.
+Stepping through either plays the Instant Transmission warp on the way out and again when
+you arrive. Clearing one marks it cleared on your account, and the summary tells you what you did: kills, damage
+dealt and taken, time, and everything you are walking out with. Objectives you already
+passed on an earlier run show as done rather than failed.
+
+### Crafting (https://dbzee.eu/guide/crafting.html)
+Put things on the bench, take the chance.
+Crafting happens at a table you interact with in the world, and each table has its
+own work: a salvage bench lists break-downs, and another table lists whatever it is for.
+The list shows the recipes you know at that bench, with anything you are short
+of the ingredients for greyed out.
+The four slots
+The middle of the window is four slots, and they are the craft. Drag items out of
+your bag into them and the bench works out what you are making , the order
+never matters . Right-click a slot to take an item back, or drag something else
+in to replace it. Picking a recipe from the list does the same job from the other end: it
+loads your own copies into the slots for you.
+The slot shows the real item , tier frame and colours included, and
+that exact copy is the one consumed. No wondering which of your three gi is about to go.
+Under each slot is what you put in over what the craft takes , "5,000/100"
+, green when it covers the craft, red when it does not.
+Dropping a stack in stages the whole stack , so one drop can cover
+a run of crafts. Max counts what is in the slots.
+A recipe you cannot afford still shows what it wants: the missing ingredient sits
+faint in its slot reading 0 over what it needs.
+Discovery
+Recipes have three states. Some you know from the start. Some show as
+??? , you can see that something exists at that table but not what it
+is, until you find the recipe. And some are not listed at all until you learn them.
+What you get
+An output is not always a flat one-of-a-thing. A recipe can name a
+range , "2–5 Verdite" , and the exact number inside it is
+rolled when the craft lands. Some recipes also carry a bonus : a second
+item with a chance printed next to it, along the lines of "10% chance: 1–2 Thornite".
+The chance shown is your chance, with your Luck already counted in.
+When a craft fails
+A failed craft does not eat everything. Each recipe names which of its ingredients
+are consumed on failure , the rest are handed straight back. Buffs that raise your
+craft chance apply on top of the recipe's own number.
+Where materials come from
+Two places, and you will use both. The world drops them , and it
+drops them narrowly: anything you kill carries two or three materials and no more, so
+what you need decides what you hunt. Grey golems come apart into ore and flint, and each
+coloured golem carries its own vein , frost, greenstone or bloomiron, and the gem
+at the heart of it. Calibration bots give up jacks, wafers and the odd Tuffle chip.
+Kanassans work up from shells in the shallows to what the deep ones are carrying.
+Bosses are their own tier. Each one carries a part that nothing else
+in the world drops, and the last tier of an infusion asks for it by name , one or
+two, not a pile. Bosses are also the only place a technique scroll is ever found, and
+those are rare enough that you should not plan around one.
+Equipment is not a farming plan. No ordinary enemy carries a piece
+of gear, at any rate. Kit comes off bosses and out of what a locus pays
+you for clearing it, and nowhere else. Buy it, earn it, and break down what you have
+replaced.
+And your own gear does , through the Break Down recipes below.
+From there it is a ladder. Ore smelts into bars, rough stones cut into faceted ones,
+salvaged parts assemble into working modules, and the bloom you pick in the field brews
+into tonics. Each step wants the step below it, so the scrap you ignore early is the thing
+you are short of later.
+Potions
+The flasks and decanters are crafted, not bought. Sap, bloom water and reeds make the
+field flasks; the big decanters take two flasks and something you had to go somewhere
+unpleasant for. They are a mid-game craft and up, so the first time you can make one is
+usually the first time you needed one.
+Breaking gear down
+Gear you have outgrown is not dead weight. Any piece worth salvaging has a
+Break Down recipe: hand over the piece plus a Zeni fee for the tools,
+and it comes apart into infusion materials. Better gear breaks into better materials,
+and the good pieces carry a chance of something from the tier above on top.
+Breaking down never fails. What varies is how much you get, which is where
+Luck earns its keep. A piece you have infused or recoloured breaks
+down like any other, for exactly what a plain one gives , and with a plain copy and
+an infused one in the bag, the bench takes the plain one unless you put the other in
+yourself.
+Keep a slot free. A craft needs somewhere to put the result, and
+pickups are paused while the window is open so nothing can fill your last slot
+mid-craft. If a recipe can also roll a bonus, the bench wants room for that too ,
+it will not start a craft it cannot hand over in full.
+
+### Gear Infusion (https://dbzee.eu/guide/infusion.html)
+Upgrade a specific piece of gear, tier by tier, at an Infusion Bench.
+Infusion works on the copy in your hands , not on the item type. Two
+identical swords can end up completely different: the tier and every choice made along
+the way live on that one copy and travel with it if you trade it.
+At the bench
+The left of the bench lists every infusable piece you own. A piece whose next tier you
+cannot pay for is greyed out , it still lists, so you can look at
+what that tier wants, but it reads as unavailable until the materials are in your bag.
+Pieces already at their last tier grey out too; there is nothing left to buy.
+Click a piece and it goes in the slot at the top, with its own icon and tier, so the
+copy you are working on is never in doubt.
+How a tier works
+Bring the item to a bench and open it. Browsing costs nothing and rolls nothing.
+The bench shows the item's current tier, the materials the next tier costs, and the options that tier offers.
+Pick an option and pay. The exact value inside that option's range is rolled for you.
+Each tier is one more permanent line on that copy. Higher tiers wear a brighter frame so you can see at a glance what a piece has been through.
+The same option can be taken at more than one tier, and the rolls add up . Three tiers of speed on one pair of boots is three rolls of speed on those boots.
+Where the materials come from
+Infusion materials are not bought. They come out of gear you already have: take a
+piece to a salvage bench and use its Break Down recipe, pay the Zeni fee,
+and it comes apart into materials. The better the piece, the better the material, and a
+strong one has a chance of giving up something from the tier above as well.
+Only fighting gear breaks down , the boots, gloves, liners,
+armour and scouter you actually go out in, and their MK.2 versions. What you wear for the
+look of it does not come apart, so there is no reason to hesitate over a wardrobe piece:
+it is worth exactly what it looks like, and nothing else.
+Raw materials also turn up out in the world , loci, bosses, the occasional
+drop , and recipes let you work the lesser ones together into what a higher tier
+actually asks for. So the loop is: play, salvage what you have replaced, and spend the
+result on the piece you intend to keep. Your Luck is rolled on both
+ends of that loop, on what a break-down yields and on the value an infusion rolls.
+Nothing is taken before everything is checked. The bench validates
+ownership, the tier and the materials before it consumes anything, so there is no way
+to pay and get nothing.
+
+### Luck and Modifiers (https://dbzee.eu/guide/luck-and-modifiers.html)
+The quiet stats. None of them hit anything; all of them change what
+you walk away with.
+Alongside the seven combat stats there is a second set of numbers, carried by gear,
+infusions, techniques, food, weather and the auras in your home or guild hall. They never
+appear as damage. They decide how often a chance lands, how long a blessing lasts, and how
+much of a curse sticks to you.
+Luck
+Luck is a percentage, and it does exactly two things.
+It improves a chance. A chance is raised by your Luck as a share of
+itself: at 10% Luck a 10% chance becomes 11%. At 100% Luck it becomes 20%. The number
+printed in a window is always the improved one, so what you read is what you are
+actually rolling.
+It buys extra rolls, and keeps the best one. Where something is
+rolled from a range, Luck rolls it more than once. Every whole 100% is one guaranteed
+extra roll; the leftover is the chance of one more on top.
+Your Luck Rolls on a range
+0% One roll.
+10% One roll, and a 10% chance of a second.
+100% Two rolls, always.
+150% Two rolls, and a 50% chance of a third.
+240% Three rolls, and a 40% chance of a fourth.
+Extra rolls are invisible: you are shown the one that was kept, never the ones that
+lost. A range of 2–5 stays a range of 2–5 , Luck cannot push a result past
+what the recipe authorises, it just makes the top of the range the normal outcome.
+Where it applies: how much a break-down or craft yields, whether
+a recipe's bonus item lands, the value an infusion rolls inside its
+option, how often a rare drop table is the one picked when something dies, and how many
+of a thing that table drops.
+Where it does not: Luck never re-picks which item came out of a table, and it
+never touches damage, defence or anything in a fight.
+The other modifiers
+Modifier What it does
+Attunement Everything positive you cast lands harder , your heals, shields and buffs are scaled up by it.
+Control Everything positive you cast lasts longer. Attunement is strength, Control is duration.
+Tenacity Cuts the duration of negative effects put on you . Enough of it and a short debuff never lands at all.
+Craft chance Added on top of a recipe's own success chance.
+XP gain More experience out of the same kill.
+Prices Shifts what shops charge you.
+Cooldown reduction Techniques come back sooner.
+Ki cost Raises or discounts what your techniques cost to cast.
+Damage reduction A flat percentage off incoming damage, after defences.
+Absorption Turns a share of a specific damage school into something you gain instead of lose.
+Deflect A per-attack chance to turn a hit aside outright.
+Shield A pool that eats damage before your health does.
+Vital steal Returns part of what you deal as health, ki or stamina.
+Knockback resistance You get shoved around less.
+Regeneration Health, ki and stamina come back faster , or, from the wrong effect, not at all.
+Everything is on your character sheet. Press C and read
+the active effects grid: every buff, debuff and weather effect currently on you, with what
+it is doing spelled out when you hover it.
+
+### Weather and Day/Night (https://dbzee.eu/guide/weather.html)
+Rolled by the server per area, seen by everyone in it at the same time.
+Weather is not decoration on your client , it is part of the world state. Each area
+rolls its own from the kinds that suit it, runs it for a while, then rolls again. Walk
+into an area and you get whatever is happening there, exactly as everyone else in it
+sees it. Indoors, nothing.
+Heavier weather can do more than look good: some of it puts a status effect on
+everybody standing in it. Your active effects list tells you when that is happening
+and what it is doing, under its own Weather heading.
+In the world right now: Gale , Heavy Fog , Heavy Snow Storm , Tropical Downpour , Tropical Sun . More arrives with the seasons.
+It scales to your machine. Particle density follows the weather
+quality setting, and it can be switched off entirely in the options.
+
+### Player Housing (https://dbzee.eu/guide/housing.html)
+Buy the place, lock the door, and fill it with things you went and found.
+Getting one
+Houses are bought outright and owned by your character. Press H
+inside yours to manage it: who is allowed in, who gets thrown out, and selling up if
+you want to move. Visitors need to be on your access list; everyone else bounces off
+the door.
+Decorating
+Furniture is placed piece by piece, and where it goes is up to you. Pick it up out
+of your bag, drop it into position, rotate it, move it later, or take it back. Some
+pieces raise in an instant; heavier ones take a moment to build and hold you in place
+while they do, so you can see the progress bar fill.
+Placement zones. Some rooms mark out where certain kinds of furniture belong , a banner goes on a banner wall, not in the middle of the floor.
+Aura pieces. A few pieces do more than sit there: they emit a buff to anyone standing in range. You can see the radius while you are placing it.
+Nothing is spent. Picking a piece back up returns the item. Only deliberately destroying it throws it away, and that asks first.
+Where furniture comes from
+Found in the world. Furniture drops like anything else , off things you kill, out of the places you clear.
+Bought. Shops stock furniture, and other players sell what they do not want.
+Made. Some pieces come off a crafting table once you know the recipe.
+Earned. Some are rewards: the kind you can only get by doing the thing that gives them.
+Furniture is an item until it is placed. That means it stacks in your
+bag, it can be traded, and it can sit in a guild vault waiting for someone with a
+house to put it up.
+
+### Minigames and PvP Arenas (https://dbzee.eu/guide/minigames.html)
+Queue from the M menu. Your character walks in; the match decides what carries.
+Dropping out of a live match is an instant forfeit, and your next login puts you at your
+latest spot on the map you joined from. If the server restarts before a match pays out, your entry fee comes back.
+The modes
+Mode What it is
+Free-for-all Everyone against everyone, in an arena built for it.
+Tournament Bracket, one on one, no respawns. The server-wide one is the Budokai Tenkaichi.
+King of the Hill Teams holding ground for points.
+Dragon Ball Hunt Find and hold the balls while everyone else wants them.
+MOBA Start even, earn orbs in the match, build a fighter inside the game.
+Race A course, and everyone else in your way.
+Zeni Scramble A maze full of sacks, chests and vaults. Shoot them open and grab the zeni before anyone else does. Nobody fights anybody.
+Zeni Scramble
+Eight players, five minutes, one Ki Bolt each. Everything you break bursts into coins
+on the floor, and the coins belong to whoever reaches them first. Some chests spill a
+powerup : a sprint, faster techniques, a wider pickup reach, or a borrowed
+technique in your first slot. Each runs for thirty seconds and counts down next to your
+vitals. A few pockets sit behind boulders; shoot one through and it stays open for you.
+Entry costs zeni. Everyone leaves with exactly what they collected, and the leaderboard
+is your best haul rather than a rating.
+Rules that change the fight
+Each match is configured by a set of rule checkboxes, shown before you commit:
+Equalised stats. Everyone starts on the same stat levels, whatever they walked in with. Levels earned inside the match still count.
+Ten percent health. Faster and far more lethal.
+Respawns on or off. Off means a death puts you out. Tournaments never respawn.
+Gear disabled. Your equipment still shows, but contributes nothing: not stats, not speed, not pickup reach, not the effects it grants.
+Everything a match does to your fighter is undone on the way out. Nothing you buy,
+equip or lose inside a match follows you back into the world.
+Rating
+Each mode keeps its own rating, so being frightening in the tournament bracket says
+nothing about your racing. Leaderboards show the fighter, not just the name.
+
+### Hosting a Match (https://dbzee.eu/guide/hosting-a-match.html)
+Put up a prize, set the rules, and let people sign up.
+Anyone can host. Open the minigames menu, pick the mode and map, tick the rules you
+want, and put up a Zeni prize from your own pocket. The lobby is then
+open to whoever wants in.
+Entry and prizes
+Entry into a hosted match costs a small percentage of the prize you put up, paid by each fighter who signs up.
+Leave before it starts, or if the lobby is cancelled, and your entry is refunded exactly.
+Once the countdown starts the match is closed: nobody new can join. Someone leaving does not stop the countdown, and if too few are left when it ends, the match is cancelled and refunded.
+The prize goes to the winner when the match resolves.
+Scheduled server-wide events work the same way from the player's side, with a fixed
+signup cost instead of a host's prize pool.
+Host honestly. The rules you tick are shown to everyone signing up,
+and the match runs on them.
+
+### Guilds (https://dbzee.eu/guide/guilds.html)
+A roster, a rank ladder, a shared vault and a house with pedestals in it.
+Joining and running one
+Press G . Guilds have a name, a tag that hangs off your name in the
+world, and a colour for it. Anyone with the right rank can invite; the browser tab lists
+every guild on the server if you are looking for a home.
+Founding and upkeep
+Founding a guild costs a Guild Token and
+10,000,000 Zeni from your bag. Once it exists a guild pays
+100,000 Zeni a week out of its treasury. If the treasury cannot
+cover a week, the guild gets a short grace period to top it up; if it still has not
+paid by the end of it, the guild dissolves, its members are removed and whatever was
+in the treasury is lost. Keep it funded.
+Ranks
+Four ranks by default , Guild Master , Officer ,
+Member , Recruit , and the Guild Master can rename
+them and decide what each one is allowed to do. Permissions cover inviting, kicking,
+promoting and reaching into the vault. Nobody can kick or promote at or above their own
+rank, so an officer cannot quietly remove the person above them.
+What a guild has
+Tab What it holds
+Members The roster: who is online, what rank they are, promote / demote / kick.
+Treasury The guild's Zeni, and what it has been spent on.
+House The guild hall, and the pedestals that make the Dragon Ball game possible.
+Vault Twenty shared slots. Deposit and withdraw by rank; guild-bound items land here on their own.
+Wishes What the guild has wished for, and what it is working toward.
+Browser Every guild on the server.
+Admin Rank names, permissions and the message of the day.
+Guild chat
+Its own channel in the chat box, reaching every member wherever they are , other
+maps, inside a locus, in the middle of a match.
+The vault is shared, not pooled. Items in it belong to the guild, and
+withdrawing is a permission like any other. Placing guild furniture in the guild
+house spends it out of the vault rather than out of your bag.
+
+### Guild War and the Seven Dragon Balls (https://dbzee.eu/guide/guild-war-dragon-balls.html)
+Seven Dragon Balls exist. One guild can hold all seven, and only one at a time.
+The balls
+There are exactly seven in the world, ever. Each one is somewhere: dormant on a
+pedestal out in the world waiting to be shaken loose, dropped on the ground by
+something that was carrying it, sitting in a player's bag, or standing on a guild's
+pedestal. Every pickup, every drop and every placement is announced to the whole
+server, so nothing moves quietly.
+Taking them off each other
+Carrying one makes you a target. Anyone who beats you where PvP is live takes what you were holding.
+Leaving your guild, being kicked, or logging out while carrying one in a war zone drops it where you stand.
+A guild house full of pedestals is a statement, and a map everyone else can read.
+The wish
+Get all seven onto a single guild's pedestals and hold them there .
+The wish does not fire the instant the last ball lands , the guild has to keep them,
+which is the window everyone else has to take one back. Hold it, and the wish is yours.
+Ownership is live. Sell the guild house or disband the guild and any
+ball on its pedestals goes back to the world. There is no parking them somewhere safe.
+
+### All Techniques (https://dbzee.eu/guide/techniques.html)
+Every technique the Collection Log names. The rest is yours to find.
+All 71 Area Lobbed Charge Dash Heal (ally) Heal (area) Heal (self) Line Passive Projectile Revert Self Taunt Teleport Transformation
+Big Bang Attack
+Projectile · rare
+Palm out, elbow locked. Force is compressed into a single blue-white sphere and released in one punch of pressure.
+48 Ki 12s cd Clash Tier 3
+Big Bang Kamehameha
+Projectile · legendary
+Palms locked together, a sphere of pressure forming between them while the ground gives way underfoot. When it breaks, it breaks in one direction, and nothing in that line stays standing.
+26 Ki 12s cd 1.8s cast Clash Tier 4
+Challenging Roar
+Taunt · uncommon
+A shout that dares everything nearby to come at you. Enemies in range drop whoever they were chasing and turn on you, and stay angry at you for a while after.
+18 Ki 14s cd
+Charge
+Charge · common
+Draw in ambient ki to replenish your reserves. Leaves you stationary and vulnerable while channeling.
+1s cd
+Charged Ki Blast
+Projectile · uncommon
+Gather ki in your palm and let it build. Release early for a quick pellet, or hold to full for a blast that detonates on impact.
+4 Ki 1.6s cd Clash Tier 2
+Combat Instinct
+Passive · common
+Every fight you have been in leaves something behind, no conditions attached. It also teaches you where to hit: your holds, silences and slows land a little more often.
+Conditioning
+Passive · common
+Years of basic training pay off, quietly and for good.
+Death Ball
+Projectile · legendary
+One finger raised. A dense sphere of violet ki condenses above it, straining against itself until you let it fall. Whatever survives it is left hobbling.
+90 Ki 12s cd Clash Tier 4
+Destructo Disc
+Projectile · rare
+Spin a razor of ki above your hand and hold it there. It cuts through whatever it meets, and the longer you let it build the wider it gets. Whatever it cuts cannot gather ki for a moment. The cut it leaves keeps bleeding for a while.
+16 Ki 3s cd Clash Tier 3
+Dodon Ray
+Projectile · rare
+A needle of ki from one fingertip. It is there before the light of it is, and it goes clean through a guard.
+14 Ki 6s cd 0.6s cast Clash Tier 2
+Double Sunday
+Projectile · rare
+A held beam from each hand. They bow out wide and meet on the target, so stepping aside from one walks into the other.
+20 Ki 10s cd 1.2s cast Clash Tier 2
+Dragon Clan Rites
+Passive · epic
+The old Namekian discipline: mend rather than break. Everything good you put on yourself or on an ally lands harder and holds far longer, and your own body knits quietly on its own.
+Eraser Cannon
+Projectile · epic
+Both hands forward. A green sphere swells between the palms until it is wider than you are, then rolls out and keeps growing on the way.
+60 Ki 12s cd Clash Tier 3
+Erupting Column
+Lobbed · uncommon
+Push ki down into the ground and let it out under your target. The ground glows first: whoever is still standing there when it erupts goes up with the column.
+24 Ki 9s cd 1.2s cast
+Explosive Wave
+Area · epic
+Pull every scrap of ki inward until it has nowhere left to go, then let go. The wave flattens everything standing near you and leaves you wide open in the crater. Anyone still standing in the blast is stunned where they stand.
+90 Ki 24s cd 2.4s cast
+Final Flash
+Projectile · legendary
+Both palms forward and every bit of ki forced into the space between them until it crackles and spits. When it goes, it goes as one blinding golden line.
+26 Ki 12s cd 1.8s cast Clash Tier 4
+Fissure Wave
+Line · uncommon
+Split the ground and let it run. A seam tears away from your feet and erupts along its length, each burst throwing up the one ahead of it until the line spends itself. Anyone caught in the seam limps out of it. The shards it throws keep grinding at whoever they hit for a while.
+34 Ki 8s cd 1.2s cast
+Force Push
+Line · common
+A compressed wall of air shoved forward off the palm, spreading as it goes. It does little more than bruise, but whatever it catches leaves the ground and comes down dazed, its technique lost for a moment. The shove can leave legs slow a little longer.
+18 Ki 6s cd
+Four Arm Avalanche
+Projectile · uncommon
+More arms than you have, and all of them swinging. The punches leave wide and wrong-footed, then turn in and land together. Any one of them is nothing much. They do not arrive one at a time. Caught in the middle of it, a fighter often loses the ki they were gathering.
+6 Ki 2.5s cd Clash Tier 1
+Galick Gun
+Projectile · rare
+Both palms turned out, a crackle of violet ki, then a beam that tears forward like it means it. Fierce damage and a hard shove.
+18 Ki 9s cd 1.2s cast Clash Tier 3
+Golden Dragon Fist
+Lobbed · legendary
+Everything goes into one punch. The ki leaves your fist as a golden dragon, coils once around you, climbs, and comes down on your target. The dragon leaves its target stunned.
+100 Ki 12s cd 1.8s cast
+Hellzone Grenade
+Lobbed · rare
+Orbs bloom in a ring around the target and hang there, unstable, before every one of them drops at once. Wave after wave, with no gap to breathe.
+38 Ki 20s cd 0.6s cast
+Helping Hand
+Heal (ally) · rare
+Push your own ki across the gap and into someone who needs it more. Lands on a chosen ally, and keeps working on them after it lands. It has nothing to give an enemy. For a while after, the ally shrugs off blows a little better.
+34 Ki 14s cd 1.2s cast
+Human Extinction Attack
+Lobbed · z
+A finger levelled at the world. Ki splits into a storm of small bolts that scatter outward, indiscriminate and impossible to track. Whoever it touches cannot channel ki for a while.
+70 Ki 10s cd 0.6s cast
+Inner Focus
+Self · common
+Calm the mind and harden the body, for a short while.
+6 Ki 12s cd 0.6s cast
+Instant Transmission
+Teleport · rare
+Warp instantly behind a targeted enemy, even up or down a cliff, arriving on their level.
+15 Ki 3s cd
+Iron Will
+Passive · rare
+Take four hits inside five seconds and you stop giving ground. Damage lands softer and knockback barely moves you, for as long as they keep coming.
+30s cd
+Kaioken
+Transformation · rare
+Multiply your ki past what the body can hold. Strength and speed spike behind a crimson aura, but the strain burns Ki and slowly bleeds stamina. Hold it too long and the technique drops on its own. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+5s cd 1.2s cast
+Kamehameha
+Projectile · rare
+Cupped hands, a long breath, and every scrap of ki you can gather goes down one line. Hits far harder than a plain beam and empties you at twice the rate holding it.
+20 Ki 9s cd 1.2s cast Clash Tier 3
+Keen Mind
+Passive · common
+You learn from every fight, and it adds up.
+Ki Beam
+Projectile · uncommon
+A sustained lance of raw ki. No homing, just heavier impact than scattered bolts.
+12 Ki 4s cd 0.6s cast Clash Tier 2
+Ki Blast Barrage
+Projectile · rare
+Hands working like pistons, left then right, a bolt out of each as fast as you can throw them. They leave wide and curl back in, so whatever you are aiming at gets hit from both sides at once. Lasts as long as you hold it and your ki holds out.
+10 Ki 8s cd 0.3s cast Clash Tier 1
+Ki Bolt
+Projectile · common
+A quick burst of focused ki hurled in a straight line. Cheap, fast, and reliable.
+3 Ki 0.4s cd Clash Tier 1
+Last Stand
+Passive · uncommon
+Hold at a quarter health for three full seconds and something in you digs in. Heavy damage reduction and real regeneration, for as long as you stay there.
+30s cd
+Masenko
+Projectile · rare
+One short, heavy burst of yellow ki, thrown all at once: no holding it. It ploughs through up to three in a line and throws every one of them back.
+18 Ki 9s cd 1.2s cast Clash Tier 3
+Meteor Crash
+Dash · rare
+Wrap yourself in burning ki and run straight at your target. Nothing knocks you off course on the way and small blasts glance off you, but anything heavier still hits. Where the run ends you go off like a meteor, throwing back everyone around you.
+25 Ki 10s cd
+Meteor Stomp
+Area · common
+Drop out of the air like a falling star. The faster you come down, the harder the ground hits back: a stomp from standing bruises, a plunge off a cliff flattens. Whatever stood close stumbles and moves slower for a moment.
+8 Ki 5s cd
+Mighty Impact
+Area · uncommon
+Drive both fists into the ground and let the shock do the rest. Dust erupts outward in a flat ring, throwing everything nearby off its feet, and the churned earth often catches a leg on the way past. The shards it throws keep grinding at whoever they hit for a while.
+18 Ki 6s cd 0.6s cast
+Primal Barrage
+Lobbed · epic
+Ki gathers around you and takes the shape of the beast. The heads launch skyward and come down in waves, each one hitting like something with weight behind it rather than light. Whatever the heads land on struggles to run for a while.
+60 Ki 9s cd 0.6s cast
+Reflection Barrier
+Self · common
+Throw up a shell of ki. For the first instant it is wound tight enough to throw projectiles straight back off it, and it holds as a softer guard for a moment after. Read the shot and it costs you nothing. Read it late and it still takes half.
+10 Ki 5s cd
+Relentless
+Passive · uncommon
+Three down inside ten seconds and you stop slowing between them. Keep the streak alive and it keeps paying. Mid-streak, your holds, silences and slows find their mark more often.
+30s cd
+Revert
+Revert · common
+Drop any active transformation cleanly without burning what's left in your reserves.
+1s cd
+Sacred Water
+Heal (area) · epic
+Water drawn up out of nothing, hanging around you in droplets before it breaks over the ground in rings. Everyone standing with you is mended where they stand, and keeps mending after. Nothing hostile takes a drop of it. While the water clings, every hit lands a little softer.
+52 Ki 30s cd 1.8s cast
+Scattering Bullet
+Projectile · uncommon
+Five bolts thrown wide in one motion. They leave your hand scattered across the arc, then bend back in and converge on whoever you were aiming at. Each one lands lighter than a clean shot, but five of them add up.
+6 Ki 1.5s cd Clash Tier 1
+Second Breath
+Heal (self) · uncommon
+Hands to the sky, and the ki you were saving for a fight goes into closing your own wounds instead. Mends a wound at once and keeps knitting for a while after.
+26 Ki 18s cd 1.2s cast
+Seeking Bolt
+Projectile · common
+A denser sphere of compressed ki that subtly bends toward its target. Costs more, but rarely misses.
+5 Ki 1.5s cd Clash Tier 1
+Serpent Beam
+Projectile · rare
+A teal serpent of ki that winds after your selected target like the Snake Way. It bends only so fast: a quick target can still slip it.
+16 Ki 14s cd 0.6s cast Clash Tier 2
+Solar Flare
+Area · rare
+Hands to your face, and the light goes off like a second sun. Anyone close enough to see it is blinded on the spot: no step, no technique, until their eyes come back.
+20 Ki 18s cd 0.6s cast
+Special Beam Cannon
+Projectile · epic
+Two fingers to the forehead, a long charge, then a drilling beam wrapped in a spiral of ki. It goes straight through everything in its path.
+12 Ki 9s cd 1.8s cast Clash Tier 4
+Spirit Ball
+Projectile · epic
+One ball of ki, steered by will alone. It finds its mark, rebounds, and comes back around for more.
+22 Ki 10s cd Clash Tier 2
+Spirit Bomb
+Projectile · legendary
+Both hands to the sky. Energy is borrowed from everything around you, gathering into a sphere far overhead that grows for as long as you can hold it.
+120 Ki 10s cd Clash Tier 5
+Spirit Sword
+Line · rare
+A blade of ki drawn straight out of the fist. One cut down through everything in front of you, then one back up: two strikes, and each one has to be dodged on its own. Its wounds keep bleeding for a while.
+28 Ki 7s cd
+Stone Skin
+Self · uncommon
+Set your skin like rock for half a minute.
+22 Ki 45s cd 0.6s cast
+Sunburst Volley
+Lobbed · rare
+A finger raised, and the ki broken into a dozen small suns. They arc out wide and come down over everything you pointed at. Nowhere near the storm the technique it was copied from puts out, which is the point.
+36 Ki 10s cd 0.6s cast
+Super Charging Fist
+Projectile · common
+Wind up and throw the punch anyway, from wherever you are standing. The blow leaves the fist and keeps going, and whatever it reaches gets moved. It runs out of road well short of a ki blast, so the trick is being close enough to mean it.
+4 Ki 0.5s cd Clash Tier 1
+Super Ghost Kamikaze Attack
+Projectile · epic
+Blow out three small ghosts of yourself. They drift after your target, a little slow and a little silly, and explode on whatever they touch.
+30 Ki 16s cd 1.2s cast Clash Tier 3
+Super Namek (Porunga Form)
+Transformation · epic
+The Dragon of Dreams' blessing turned inward. Namekian ki spent on standing your ground: far harder to put down, and slower to put anything else down. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Namek (Shenron Form)
+Transformation · epic
+The Eternal Dragon's power worn outright. Namekian ki turned outward: everything you throw lands harder, at the cost of the guard the other form keeps. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Namek 2 (Porunga Form)
+Transformation · epic
+The dragon's guard closes. Blows that should stagger you barely move you. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Namek 2 (Shenron Form)
+Transformation · epic
+The dragon's fire deepens. Attacks carry weight the ground can feel, and the ki bill comes faster. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Namek 3 (Porunga Form)
+Transformation · legendary
+Porunga's full protection. Something has to give, and it will not be you. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Namek 3 (Shenron Form)
+Transformation · legendary
+The full majesty of Super Shenron, all of it pointed forward. Nothing about this form is defensive. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Saiyan
+Transformation · epic
+Ignite the legendary transformation. Golden ki erupts around you. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Saiyan 2
+Transformation · epic
+Push the legendary transformation further. Bio-electric lightning crackles around a brighter golden aura. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Super Saiyan 3
+Transformation · legendary
+Unleash the apex of Saiyan power. Towering aura, dense lightning, and brutal ki drain. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Surge
+Transformation · common
+A simple white aura ignites around you for a short window.
+1.2s cast
+Thunder Break
+Line · rare
+A short, brutal sweep of the arm with the current still on it. Everything standing in the arc in front of you catches it at once, and whatever it does to bone it also leaves behind a charge that will not sit still. The jolt locks a target in place for an instant.
+24 Ki 5s cd 0.6s cast
+Tri-Beam
+Projectile · epic
+Hands pressed into a triangle, a long breath, and the space inside it fires. Hold through the wind-up for one blast, keep holding for more while your ki and stamina last, each one dearer than the last. Every blast adds its weight to a clash.
+24 Ki 12s cd 1.8s cast Clash Tier 3
+Ultimate Power
+Transformation · z
+Quiet the mind, still the spirit. A silver shimmer settles around you and every motion answers without thought. The surge of the change breaks every hold on you and keeps debuffs off for a moment.
+2.4s cast
+Untouchable
+Passive · rare
+Go six seconds without being touched and it shows. Faster on your feet and sharper with ki, right up until something lands. Untouched, you also read openings: your holds, silences and slows land far more often.
+30s cd
+Zenkai Boost
+Passive · rare
+Saiyan recovery, running while the wound is fresh. Drop below a third of your health and your attack climbs hard until you are out of danger.
+30s cd
+
+### Bestiary (https://dbzee.eu/guide/bestiary.html)
+Who you'll be fighting. What they carry is between you and them.
+The in-game bestiary (N) tracks every kind you have killed, counts them, and opens
+up more about each one the further you go , including what they drop. None of that is
+reproduced here: this is the part you can see by looking at them.
+Calibration Drones
+Name What you can tell by looking
+Calibration Bot Mk-I Recycled training units fitted with a calibration tap. Their swing is soft; their persistence is not.
+Calibration Bot Mk-II Heavier sibling of the Mk-I. The Bloom claims the upgrade is for 'realistic baseline pressure.' The chip logs the bruises either way.
+Calibration Overseer (boss) The Overseer ends every baseline. Outlasted, it signs the chip's first real entry. Outclassed, it grinds the chip back down for re-calibration.
+Kanassans
+Name What you can tell by looking
+Kanassan Bloodfin A bloodfin does not circle. It arrives, and the fight is already at arm's length.
+Kanassan Diviner Kanassan sight is not a rumour. A diviner leads its shots because it has already seen them land.
+Kanassan Tidespeaker The eldest of the four, and the reason the shallows freeze out of season.
+Kanassan Wader Kanassans came out of the water long before anyone asked them to. The waders are the ones still going back and forth.
+Red Ribbon Army
+Name What you can tell by looking
+General White (boss) General White holds the Icy Plateau in the high north. Commands the ground he's standing on with rifle support from the ridges. Three escalations, no surrender. Drop him and the chain of command breaks.
+Rock Golems
+Name What you can tell by looking
+Emerald Crystal Golem Emerald growth binds the slabs. The seams glow faintly before it tears one open.
+Rock Golem Slabs of rock still wet from the ground. Hitting one with anything blunt is a waste of a swing.
+Rose Crystal Golem More crystal than rock, and it shows: lighter, faster, and far more willing to open the ground under you.
+Sapphire Crystal Golem The blue seams are not decoration; they are what it throws.
+
+### Collection Log (https://dbzee.eu/guide/collection-log.html)
+The completionist's list, and the reason this guide stops where it does.
+The log tracks the things worth having: treasures, techniques, and the rest of the
+long tail. Entries you have found are shown in full. Entries you have not can appear in
+two ways , as a named slot you have not filled yet, or as ??? , where
+even the name is part of the find.
+This guide lists what the log would name for you anyway. It does not list the
+question marks, it does not print drop tables, and it does not tell you which thing
+carries which reward. That is the game.
+Content as of game version 0.45.2.
+
+## Recent updates
+### v0.45.7: Beams go where you face, tails and outlines fixed (https://dbzee.eu/news/v0.45.7.html)
+Fixes
+You can turn during the wind-up of Tri-Beam and other beams. The beam now fires where you face when it starts, not at a target you picked earlier.
+A technique aimed at your target never comes out of your back: it only goes at the target when you face its side.
+Ki blasts fired north show their full tail again.
+The highlight outline on characters now goes around their hair and clothes too, not just the body.
+Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
+
+### v0.45.6: Faster loading, solid walls and a round dome house (https://dbzee.eu/news/v0.45.6.html)
+Fixes
+Logging in is much faster on phones and slower computers. The game no longer waits behind the loading screen until every effect is prepared; what is left is prepared while you stand still.
+You are no longer sent back to the login screen with "the map did not finish loading" while the game is still preparing.
+Room walls can no longer be jumped over, also not from a bookcase. You can no longer get out of the test room, and no cups or books stand on top of its walls.
+The dome house blocks you along its round base instead of a square box, so you can walk right past it.
+Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
+
+### v0.45.5: Pinch to zoom, and the dome house fixed on phones (https://dbzee.eu/news/v0.45.5.html)
+New
+Pinch with two fingers on the game view to zoom in and out on phones and tablets. Menus, the joystick, the technique buttons and the rest of the HUD never zoom.
+Fixes
+The warp pads' glowing gates are back in the browser version, and no longer cut off along a straight line at the bottom.
+The warp pads are as bright in the browser as on desktop.
+The dome house's door works from any side of the doorway, also when you slide along the wall into it.
+Standing beside the dome house no longer puts you behind it; only standing behind it does.
+The dome house's shadow along its base is now visible.
+The cups and jars in the test room now show up.
+Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
+
+### v0.45.4: A dome house, a cleaner Ki Beam and a room full of books (https://dbzee.eu/news/v0.45.4.html)
+New
+Trial Peak has a dome house, just left of the calibration portal. Walk through its door into a test room full of bookcases, tables, books and cups, and knock everything about with your attacks. The pad in the room takes you back out to the door.
+You can walk behind the dome house; it hides you and you show as an outline. It has a shadow along its whole base.
+Small pieces like books, cups and cans are real objects now: shots, blasts and your feet send them flying, a book thrown hard enough can fall open, and cups often end up on their side.
+Fixes
+The Ki Beam (and the Plateau Warlord's beam) no longer looks like a dashed grey line on phones. It is one solid, steady lance at any zoom.
+Drop shadows under rocks no longer lean and stretch with the sun.
+Cups and jars placed on tables no longer sink into the table tops.
+Your own Ki Bolts no longer light up your character when you shoot north.
+Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
+
+### v0.45.3: No more waiting at the login screen (https://dbzee.eu/news/v0.45.3.html)
+Changes
+The "Preparing the game" screen on your first visit in the browser is gone: the login screen works right away, on phones too. The game prepares its graphics in the background, only while you are not touching anything, so menus and typing stay smooth. If you press Play before it is done, the rest finishes on the loading screen.
+Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
+
+### v0.45.2: New technique icons (https://dbzee.eu/news/v0.45.2.html)
+Changes
+Dodon Ray, Double Sunday, Erupting Column and Super Ghost Kamikaze Attack have their own icons now, on the hotbar, in the spell book and on their scrolls.
+Play free on mobile or desktop: https://dbzee.eu
+
+### v0.45.1: Erupting Column charge-up (https://dbzee.eu/news/v0.45.1.html)
+Changes
+Erupting Column now builds up as a burning orange aura around your whole body while you power up with clenched fists, so everyone can see the explosion coming. The small charge at your forehead is gone.
+Play free on mobile or desktop: https://dbzee.eu
+
+### v0.45.0: Four new techniques (https://dbzee.eu/news/v0.45.0.html)
+Four new techniques join the Collection Log, and each one can leave something behind when it lands.
+New techniques
+Dodon Ray. A needle of ki from one fingertip. A short charge, then it crosses the field before they can step aside. A hit can sunder the target's guard for a few seconds.
+Double Sunday. A held purple beam from each hand. The two bow out wide and come in on the target from both sides, so stepping out of one walks into the other. Can slow the target.
+Erupting Column. Push ki into the ground and let it out under your target. The ground glows first; whoever is still standing there goes up with the column. Can leave them dazed.
+Super Ghost Kamikaze Attack. Blow out three little ghosts of yourself, one after another, that drift after your target and explode on contact. They look like you, transformed or not. Can leave the target electrified.
+Combat
+Your own cast-time shots now leave your hands on screen instead of appearing part way along their flight.
+Curving beams no longer loop round at their end when a piece misses, and they draw on screen the way they really fly.
+Fixes
+Creating a character no longer does nothing after a slow connection at login: Create asks again, and tells you when the server cannot be reached.
+The login server no longer trips over itself while starting up after an update.
+Play free on mobile or desktop: https://dbzee.eu
+
+### v0.44.7: Character creation and server start fixes (https://dbzee.eu/news/v0.44.7.html)
+Fixes
+Creating a character no longer does nothing after a slow connection at login. If the game could not load the planets and races the first time, Create now asks again, and tells you when the server cannot be reached.
+The login server no longer trips over itself while starting up after an update, which could briefly refuse logins.
+Play free on mobile or desktop: https://dbzee.eu
+
+### v0.44.6: NPC fixes, faster pathing, new outfits (https://dbzee.eu/news/v0.44.6.html)
+Fixes
+Enemies hit in their first moment after spawning now get knocked back. They used to stand still through the hit.
+Enemies no longer get stuck trying to climb onto a ledge from its outer edge.
+After Instant Transmission, bots no longer show at their old spot for a moment.
+Performance
+Enemy pathfinding is about twice as fast in the worst cases, so busy maps have fewer server hitches.
+Terrain checks for shots and movement are 20 to 40 percent faster.
+New
+29 new outfit pieces: Capsule Corp, Red Ribbon, pirate, tuxedo, tracksuit, assassin, lab coat, hoodie, straw hat, top hat, halo and more.
+Refreshed icons for Tri-Beam, Masenko, Spirit Ball, Spirit Sword, Solar Flare, Eraser Cannon and Meteor Crash.
+Play free on mobile or desktop: https://dbzee.eu
+

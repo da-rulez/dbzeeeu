@@ -1,0 +1,56 @@
+# DBZee
+
+> DBZee is a free, fan-made Dragon Ball Z online action RPG (a DBZ MMORPG and DBZ online fangame) in the
+> spirit of Legacy of Goku. Top-down pixel art, real-time ki combat, transformations, guilds and guild wars
+> for the seven Dragon Balls, in one shared online world. Plays in the browser on phones, tablets and PCs with
+> no install, plus a Windows launcher. Not affiliated with Bird Studio, Shueisha, Toei Animation or any
+> Dragon Ball publisher. Status: alpha, updated most weeks. Website: https://dbzee.eu/
+
+## Main pages
+- [Home](https://dbzee.eu/): what DBZee is
+- [Play](https://dbzee.eu/play.html): play free in the browser or download the Windows launcher
+- [Features](https://dbzee.eu/features.html): every system in the game
+- [FAQ](https://dbzee.eu/faq.html): short answers (free? mobile? races? transformations? PvP?)
+- [About](https://dbzee.eu/about.html): who it is for and the project status
+- [News](https://dbzee.eu/news.html): patch notes for every version
+
+## Player guide
+- [Getting Started](https://dbzee.eu/guide/getting-started.html): How to start playing DBZee: make a fighter, the keys worth knowing, doors and chests.
+- [Races, Stats and Transformations](https://dbzee.eu/guide/races-stats-transformations.html): The races of DBZee (Saiyan, Namekian, Frost Demon), the seven stats, experience orbs, Ki and every transformation from Super Saiyan to Ultimate Power.
+- [Combat](https://dbzee.eu/guide/combat.html): How fighting works in DBZee: seven technique slots, five passives, aiming, charging Ki, beam clashes and status effects.
+- [Settings and Controls](https://dbzee.eu/guide/settings-and-controls.html): DBZee options, key binds, controller support and touch controls for playing on a phone or tablet.
+- [Loci and Objectives](https://dbzee.eu/guide/loci-and-objectives.html): Loci are DBZee's instanced challenges: objectives, bonus goals and the rewards paid out when you leave.
+- [Crafting](https://dbzee.eu/guide/crafting.html): Crafting in DBZee: benches, recipes, success chances and what a failed craft costs.
+- [Gear Infusion](https://dbzee.eu/guide/infusion.html): Upgrade one piece of gear tier by tier at an Infusion Bench in DBZee, and break down what you outgrew.
+- [Luck and Modifiers](https://dbzee.eu/guide/luck-and-modifiers.html): The quiet stats of DBZee: luck, experience gain, craft bonus and the other modifiers.
+- [Weather and Day/Night](https://dbzee.eu/guide/weather.html): Weather in DBZee is rolled per area by the server and can affect your fight. Every weather in the game.
+- [Player Housing](https://dbzee.eu/guide/housing.html): Buy a house in DBZee, lock the door and fill it with furniture you earned.
+- [Minigames and PvP Arenas](https://dbzee.eu/guide/minigames.html): DBZee minigames: deathmatch, King of the Hill, MOBA lanes, a Dragon Ball hunt, races and tournaments.
+- [Hosting a Match](https://dbzee.eu/guide/hosting-a-match.html): Host your own DBZee match or tournament: put up a prize, set the rules and let players sign up.
+- [Guilds](https://dbzee.eu/guide/guilds.html): Guilds in DBZee: roster, ranks, a shared vault, a guild house with Dragon Ball pedestals and guild wishes.
+- [Guild War and the Seven Dragon Balls](https://dbzee.eu/guide/guild-war-dragon-balls.html): The DBZee endgame: seven Dragon Balls, one guild at a time. Hold all seven on your pedestals and make a wish.
+- [All Techniques](https://dbzee.eu/guide/techniques.html): Every DBZee technique the Collection Log names: Kamehameha, Final Flash, Special Beam Cannon, Spirit Bomb and more, with Ki cost and cooldown.
+- [Bestiary](https://dbzee.eu/guide/bestiary.html): The enemies and bosses of DBZee, from Calibration Drones to the Red Ribbon Army.
+- [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Collection Log: what it tracks and why this guide stops where the game starts.
+
+## Recent updates
+- [v0.45.7: Beams go where you face, tails and outlines fixed](https://dbzee.eu/news/v0.45.7.html)
+- [v0.45.6: Faster loading, solid walls and a round dome house](https://dbzee.eu/news/v0.45.6.html)
+- [v0.45.5: Pinch to zoom, and the dome house fixed on phones](https://dbzee.eu/news/v0.45.5.html)
+- [v0.45.4: A dome house, a cleaner Ki Beam and a room full of books](https://dbzee.eu/news/v0.45.4.html)
+- [v0.45.3: No more waiting at the login screen](https://dbzee.eu/news/v0.45.3.html)
+- [v0.45.2: New technique icons](https://dbzee.eu/news/v0.45.2.html)
+- [v0.45.1: Erupting Column charge-up](https://dbzee.eu/news/v0.45.1.html)
+- [v0.45.0: Four new techniques](https://dbzee.eu/news/v0.45.0.html)
+- [v0.44.7: Character creation and server start fixes](https://dbzee.eu/news/v0.44.7.html)
+- [v0.44.6: NPC fixes, faster pathing, new outfits](https://dbzee.eu/news/v0.44.6.html)
+
+## Elsewhere
+- itch.io: https://dbzee.itch.io/dbzee
+- Game Jolt: https://gamejolt.com/games/dbzee/1126542
+- IndieDB: https://www.indiedb.com/games/dbzee
+- YouTube: https://www.youtube.com/@DBZEETHEGAME
+- Discord: https://discord.gg/RCZk2zBAXm
+
+## Optional
+- [Full text for language models](https://dbzee.eu/llms-full.txt)

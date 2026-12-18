@@ -61,9 +61,11 @@ jobs:
         id: snap
         run: python3 tools/snapshot-patchnotes.py /tmp/patchnotes.md _data/patchnotes/
 
-      - name: Re-render news.html
+      - name: Re-render news.html and the generated pages
         if: steps.snap.outputs.added == 'true'
-        run: python3 tools/render-news.py
+        run: |
+          python3 tools/render-news.py
+          python3 tools/build-site.py
 
       - name: Commit and push
         if: steps.snap.outputs.added == 'true'
@@ -72,7 +74,7 @@ jobs:
         run: |
           git config user.name 'dbzee-bot'
           git config user.email 'bot@dbzee.eu'
-          git add _data/patchnotes/ news.html
+          git add _data/patchnotes/ news.html news/ guide/ wiki.html faq.html llms.txt llms-full.txt sitemap.xml
           if git diff --cached --quiet; then
             echo "nothing to commit"
             exit 0
