@@ -15,6 +15,7 @@ urls = re.findall(r"<loc>([^<]+)</loc>", (ROOT / "sitemap.xml").read_text(encodi
 body = json.dumps({"host": "dbzee.eu", "key": key, "keyLocation": f"https://dbzee.eu/{key}.txt",
                    "urlList": urls[:10000]}).encode()
 req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
-                             headers={"Content-Type": "application/json; charset=utf-8"})
+                             headers={"Content-Type": "application/json; charset=utf-8",
+                                      "User-Agent": "dbzee-site-indexnow/1.0"})
 with urllib.request.urlopen(req, timeout=30) as r:
     print(f"IndexNow: {r.status} for {len(urls)} urls")
