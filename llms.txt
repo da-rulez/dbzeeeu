@@ -34,6 +34,7 @@
 - [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Collection Log: what it tracks and why this guide stops where the game starts.
 
 ## Recent updates
+- [v0.45.8: Hair, beards and gear in the jump pose](https://dbzee.eu/news/v0.45.8.html)
 - [v0.45.7: Beams go where you face, tails and outlines fixed](https://dbzee.eu/news/v0.45.7.html)
 - [v0.45.6: Faster loading, solid walls and a round dome house](https://dbzee.eu/news/v0.45.6.html)
 - [v0.45.5: Pinch to zoom, and the dome house fixed on phones](https://dbzee.eu/news/v0.45.5.html)
@@ -43,7 +44,6 @@
 - [v0.45.1: Erupting Column charge-up](https://dbzee.eu/news/v0.45.1.html)
 - [v0.45.0: Four new techniques](https://dbzee.eu/news/v0.45.0.html)
 - [v0.44.7: Character creation and server start fixes](https://dbzee.eu/news/v0.44.7.html)
-- [v0.44.6: NPC fixes, faster pathing, new outfits](https://dbzee.eu/news/v0.44.6.html)
 
 ## Elsewhere
 - itch.io: https://dbzee.itch.io/dbzee

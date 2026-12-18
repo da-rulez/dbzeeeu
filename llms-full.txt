@@ -997,6 +997,18 @@ carries which reward. That is the game.
 Content as of game version 0.45.2.
 
 ## Recent updates
+### v0.45.8: Hair, beards and gear in the jump pose (https://dbzee.eu/news/v0.45.8.html)
+Visuals
+Hair follows the new jump pose in every direction. Tall styles like the Saiyan spikes and buns are no longer cut off at the top.
+Portraits, the character creator, transformation previews, NPCs and the barber all use the same hair, so they match what you see in the world.
+Beards sit over the arms when you jump.
+Every piece of gear has jump frames. The left arm of shirts, jackets, gloves and under armour now matches the right one.
+Boots and shoes follow the raised leg in every direction, with the back of the shoe showing when you face away.
+Kung Fu Shoes cover the whole foot when you jump.
+Note
+The Saiyan base hairs moved to new, taller sheets. Some hair skins tied to the old sheets may no longer show.
+Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
+
 ### v0.45.7: Beams go where you face, tails and outlines fixed (https://dbzee.eu/news/v0.45.7.html)
 Fixes
 You can turn during the wind-up of Tri-Beam and other beams. The beam now fires where you face when it starts, not at a target you picked earlier.
@@ -1071,18 +1083,5 @@ Play free on mobile or desktop: https://dbzee.eu
 Fixes
 Creating a character no longer does nothing after a slow connection at login. If the game could not load the planets and races the first time, Create now asks again, and tells you when the server cannot be reached.
 The login server no longer trips over itself while starting up after an update, which could briefly refuse logins.
-Play free on mobile or desktop: https://dbzee.eu
-
-### v0.44.6: NPC fixes, faster pathing, new outfits (https://dbzee.eu/news/v0.44.6.html)
-Fixes
-Enemies hit in their first moment after spawning now get knocked back. They used to stand still through the hit.
-Enemies no longer get stuck trying to climb onto a ledge from its outer edge.
-After Instant Transmission, bots no longer show at their old spot for a moment.
-Performance
-Enemy pathfinding is about twice as fast in the worst cases, so busy maps have fewer server hitches.
-Terrain checks for shots and movement are 20 to 40 percent faster.
-New
-29 new outfit pieces: Capsule Corp, Red Ribbon, pirate, tuxedo, tracksuit, assassin, lab coat, hoodie, straw hat, top hat, halo and more.
-Refreshed icons for Tri-Beam, Masenko, Spirit Ball, Spirit Sword, Solar Flare, Eraser Cannon and Meteor Crash.
 Play free on mobile or desktop: https://dbzee.eu
 
