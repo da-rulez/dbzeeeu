@@ -186,13 +186,19 @@ NAV = [("/", "Home"), ("/features.html", "Features"), ("/wiki.html", "Guide"),
        ("/faq.html", "FAQ"), ("/about.html", "About"), ("/play.html", "Play"), ("/news.html", "News")]
 
 
+def asset_ver(url):
+    """Short content hash, so a changed stylesheet is never served stale from a browser cache."""
+    import hashlib
+    return hashlib.md5((ROOT / url.lstrip("/")).read_bytes()).hexdigest()[:8]
+
+
 def shell(path, title, desc, body, active, ld=None, extra_css=(), scripts=(), og_type="website"):
     url = SITE + path
     ld_block = ""
     if ld:
         ld_block = ('  <script type="application/ld+json">\n'
                     + json.dumps(ld, ensure_ascii=False, indent=1) + "\n  </script>\n")
-    css = "".join(f'  <link rel="stylesheet" href="{c}">\n' for c in ("/assets/css/styles.css",) + tuple(extra_css))
+    css = "".join(f'  <link rel="stylesheet" href="{c}?v={asset_ver(c)}">\n' for c in ("/assets/css/styles.css",) + tuple(extra_css))
     nav = "\n".join(
         f'      <a href="{h}"{" class=\"active\"" if label == active else ""}>{label}</a>' for h, label in NAV)
     js = "".join(f'<script src="{s}"></script>\n' for s in ("/assets/js/main.js",) + tuple(scripts))
@@ -328,10 +334,11 @@ def tech_card(s):
             if s.get("icon") else f'<div class="wiki-card-icon r-{r}"></div>')
     passive = " &middot; passive" if s.get("passive") and s["type"] != "passive" else ""
     stats = f'<div class="wiki-card-stats">{"".join(bits)}</div>' if bits else ""
-    return (f'<article class="wiki-card" id="{e(s["id"])}" data-type="{e(s["type"])}">{icon}<div>'
+    return (f'<article class="wiki-card tech-card" id="{e(s["id"])}" data-type="{e(s["type"])}">'
+            f'<div class="tech-head">{icon}<div class="tech-title">'
             f'<h3 class="wiki-card-name">{e(s["name"])}</h3>'
-            f'<p class="wiki-card-meta">{e(type_label(s["type"]))}{passive} &middot; {r}</p>'
-            f'<p class="wiki-card-text">{e(s["description"])}</p>{stats}</div></article>')
+            f'<p class="wiki-card-meta">{e(type_label(s["type"]))}{passive} &middot; <span class="rar-{r}">{r}</span></p>'
+            f'</div></div><p class="wiki-card-text">{e(s["description"])}</p>{stats}</article>')
 
 
 def tech_grid():
