@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.22.2</span></div>
           <p>Everyone you see now moves with noticeably less delay. Player positions go out on every server tick instead of every third one, which shortens the smoothing buffer other players are drawn through. Tested at 250ms ping through tight corners, slalom runs and erratic sprint combat: no new rubber banding, no snapping, and cleaner prediction than before.</p>
           <p>The server also stopped hitching. It was pausing briefly every two seconds, even with nobody online, because it re-scanned every content file in one go. That scan is now spread out, so nothing waits behind it.</p>
           <p>Minigame filler fighters got a serious pass:</p>
@@ -112,9 +115,19 @@
           </ul>
           <p>Knocked out fighters now stay in the stands. Before this you could walk straight back out into the live arena and stand among the survivors.</p>
           <p>Fixed a charged shot orb that could stick to a fighter for the rest of the match, drifting along beside them while they walked.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.22.1.html">v0.22.1</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.22.3.html">v0.22.3</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.22.1.html"><small>&larr; Previous</small>v0.22.1: Rivers Reach the Sea</a><a class="next" href="/news/v0.22.3.html"><small>Next &rarr;</small>v0.22.3: Lower Ping, Twice the Position Updates</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

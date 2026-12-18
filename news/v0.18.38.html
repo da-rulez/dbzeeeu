@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.18.38</span></div>
           <p>A quick pass over the transformation auras so they read cleaner and don't wash out your fighter.</p>
           <h3>Transformations</h3>
           <ul>
@@ -107,9 +110,19 @@
             <li><strong>Super Saiyan God</strong> is dialed a little further since its aura runs busier than the rest.</li>
           </ul>
           <p>See you in the arena.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.18.37.html">v0.18.37</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.18.41.html">v0.18.41</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.18.37.html"><small>&larr; Previous</small>v0.18.37: Transformation Aura Pass</a><a class="next" href="/news/v0.18.41.html"><small>Next &rarr;</small>v0.18.41: Solid Ground</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

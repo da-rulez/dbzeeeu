@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.22.21</span></div>
           <ul>
             <li>Tournaments with server-side bots now actually run: every bout was skipped as a bye and bot losers were never knocked out, because the bracket code read a bot's negative id as "nobody here". Bot bouts, knockouts and advancement all work.</li>
             <li>Ring-out detection measured a bot's position in the wrong map frame, so the second fighter of every bout was ruled out of the ring the moment the bell rang. It now uses the fighter's real map.</li>
@@ -107,9 +110,19 @@
             <li>The server log now records each tournament bout (who, where) and how it was decided (knockout, ring-out, time), so a disputed result can be checked afterwards.</li>
           </ul>
           <p>Verified: a four-bot tournament ran semi-finals and final, all three bouts decided by knockout with real damage, zero ring exits, zero errors.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.22.20.html">v0.22.20</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.22.23.html">v0.22.23</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.22.20.html"><small>&larr; Previous</small>v0.22.20: Overnight Round 5</a><a class="next" href="/news/v0.22.23.html"><small>Next &rarr;</small>v0.22.23: Overnight Round 8</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

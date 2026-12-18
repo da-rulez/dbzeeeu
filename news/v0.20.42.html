@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.42</span></div>
           <p><strong>A tapped direction now counts.</strong> Your input is sampled thirty times a second, so a key pressed and released between two samples never left your machine: you turned on screen and the server never heard about it, and the shot went the old way. It felt like lag and it was not. A tap is now held until the next sample, so short taps turn you for real.</p>
           <p><strong>Charged attacks steer again.</strong> Re-aiming during a charge was reading the movement input, which a cast switches off, so the server got nothing at all and the shot left in whatever direction the charge opened with. Charges follow your aim to the moment of release now, which is what made this feel worst on them.</p>
           <p><strong>Sprint after-images pick their side by where they are</strong>, not by which way you happen to be facing. Running east while facing north put every echo on top of you; that is the flicker. They also no longer spend their first frame arriving from somewhere else.</p>
@@ -109,9 +112,19 @@
             <li>Speed and the three regen rates read as two columns in the same type as the stats above them, instead of four near-empty lines.</li>
             <li>Active effects are icons in a grid, grouped by where they came from. Hover one for the full breakdown: what it does, how long is left, and where it came from.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.41.html">v0.20.41</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.43.html">v0.20.43</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.41.html"><small>&larr; Previous</small>v0.20.41: Solum Sorts Properly</a><a class="next" href="/news/v0.20.43.html"><small>Next &rarr;</small>v0.20.43: Facing, Trails And Effect Icons</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.22.5</span></div>
           <p>Enemies move the way other players do now. NPCs are drawn along their exact server path a few frames behind real time, the same scheme players got in June, instead of being smoothed toward their last reported spot: no overshoot when one stops, and the delay each client uses is measured from its own connection rather than assumed.</p>
           <p>The server does less per enemy and per player, measured on a 40-bot swarm: 10% less CPU per player, enemy AI down a fifth, enemy replication down a quarter.</p>
           <ul>
@@ -111,9 +114,19 @@
           <p>Releases are guarded. A deploy now stops if any map bakes a tile it cannot draw (the bug that put holes in Muscle Tower for eleven days), and when the movement code changed, a bot runs the tight-corner and combat courses at 250 ms ping first and the release fails if prediction got worse.</p>
           <p>Your client now reports its own script errors to the server (deduplicated, a few lines at most), so a bug that only happens on your machine is visible without asking for a log. The server writes a daily error digest.</p>
           <p>Also: load-test bots no longer overwrite the real client's log files, and a command-line login exists for measurement runs.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.22.4.html">v0.22.4</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.22.6.html">v0.22.6</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.22.4.html"><small>&larr; Previous</small>v0.22.4: Muscle Tower Ice, Server Stalls, Lighter Big Maps</a><a class="next" href="/news/v0.22.6.html"><small>Next &rarr;</small>v0.22.6: Hardening Round</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

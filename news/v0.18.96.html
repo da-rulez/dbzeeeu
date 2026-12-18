@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.18.96</span></div>
           <h3>Changes</h3>
           <ul>
             <li><strong>Fissure Wave now uses the throwing motion.</strong> It was borrowing the heavy ground-slam pose, which read as a stomp rather than something you send out ahead of you.</li>
@@ -108,9 +111,19 @@
           <ul>
             <li>The lane telegraph no longer appears at the middle of the screen for a frame before snapping into place.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.18.95.html">v0.18.95</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.18.97.html">v0.18.97</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.18.95.html"><small>&larr; Previous</small>v0.18.95: Down To Earth</a><a class="next" href="/news/v0.18.97.html"><small>Next &rarr;</small>v0.18.97: Straight And True</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

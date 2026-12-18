@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,16 +100,28 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.18.68</span></div>
           <h3>Under the hood</h3>
           <ul>
             <li><strong>A cliff-climbing check was quietly not running.</strong> The test that makes sure you cannot walk straight up a cliff face by pressing into it was asserting the opposite of what the game deliberately does, and the spot it picked to test was buried inside a plateau where nobody can walk in from anyway. So it had been failing for the wrong reason while never actually checking the thing it was named after.</li>
             <li>It now checks both halves properly, on all three cliff heights: walking into a cliff base leaves you at the bottom, while arriving on top of a plateau (a respawn, a warp, coming back from a dimension) puts you on the surface rather than stuck inside it. All six pass. No gameplay change, the behaviour was already correct.</li>
           </ul>
           <p>Nothing changes in-game with this one.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.18.67.html">v0.18.67</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.18.69.html">v0.18.69</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.18.67.html"><small>&larr; Previous</small>v0.18.67: Nothing In Front</a><a class="next" href="/news/v0.18.69.html"><small>Next &rarr;</small>v0.18.69: No More Ledges</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

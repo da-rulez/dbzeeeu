@@ -106,7 +106,7 @@ Experience orbs
 Everything you kill drops orbs, and they lie on the ground in denominations until
 you walk over them. Orbs are not a bar that fills: they are currency you spend on the
 stat you want, on the character screen. Each level of a stat costs more than the last,
-and you can part-fill a level , ten orbs into a stat that needs two hundred is ten
+and you can part-fill a level, ten orbs into a stat that needs two hundred is ten
 orbs of progress, not ten orbs wasted.
 Power Level is just the total you have spent, shown as one number so
 other players can size you up.
@@ -162,7 +162,7 @@ Seven active slots, five passive ones, and a lot of aiming.
 The bar
 Seven slots on keys 1 to 7, filled from your technique book (B). Five separate
 passive slots sit alongside them: passives have a trigger rather than a cast, and they
-apply themselves whenever their condition is met , below a health threshold, on a
+apply themselves whenever their condition is met, below a health threshold, on a
 kill, after going untouched for a while. Once one fires it goes on cooldown (30
 seconds for most); the slot shows the time left, and the tooltip lists it.
 Aiming
@@ -247,8 +247,8 @@ Boss bar
 Fighting a boss puts a plate at the top of the screen: the boss's portrait, name and
 power level, the effects on it, and its health. A big boss carries several layers of
 health in different colours, one bar drained after the other; the chips under the bar
-count what is left and shatter one by one. Everyone in the fight sees it , you, your
-party and your guild mates nearby , and it fades when you walk away, warp out or the
+count what is left and shatter one by one. Everyone in the fight sees it, you, your
+party and your guild mates nearby, and it fades when you walk away, warp out or the
 boss falls. Turn it off under Options › Interface if you prefer the bar over the
 boss alone.
 Critical hits
@@ -357,14 +357,14 @@ If you disconnect inside, you do not come back to it: your next login puts you a
 latest spot on the last open map you were on (Solum Bloom HQ or Trial Peak). The same goes
 for a match, a house or any other place you enter.
 Objectives
-Each locus carries its own objectives , kill this many of that, survive this long,
+Each locus carries its own objectives, kill this many of that, survive this long,
 reach that room, beat the thing at the end. Up to three of them ride along in the corner
 of your screen and tick over live as you play. Some are marked required
 (the locus is not cleared without them) and some are marked as the boss
 of the run; both carry a badge next to the objective so you can see at a glance which is
 which.
 Getting paid
-What you pick up inside , loot, Zeni, orbs , is held in a pool and handed to you when you leave.
+What you pick up inside : loot, Zeni, orbs, is held in a pool and handed to you when you leave.
 Objective rewards are claimed from the summary screen on the way out. Some are straight grants; some offer a choice, and you take one.
 If your bag is full, nothing is lost. Unclaimed rewards stay pending and you can claim them later.
 Leaving through an exit gate, dying, or logging out all end the run. The safety gate
@@ -382,13 +382,13 @@ The list shows the recipes you know at that bench, with anything you are short
 of the ingredients for greyed out.
 The four slots
 The middle of the window is four slots, and they are the craft. Drag items out of
-your bag into them and the bench works out what you are making , the order
+your bag into them and the bench works out what you are making, the order
 never matters . Right-click a slot to take an item back, or drag something else
 in to replace it. Picking a recipe from the list does the same job from the other end: it
 loads your own copies into the slots for you.
 The slot shows the real item , tier frame and colours included, and
 that exact copy is the one consumed. No wondering which of your three gi is about to go.
-Under each slot is what you put in over what the craft takes , "5,000/100"
+Under each slot is what you put in over what the craft takes, "5,000/100"
 , green when it covers the craft, red when it does not.
 Dropping a stack in stages the whole stack , so one drop can cover
 a run of crafts. Max counts what is in the slots.
@@ -396,27 +396,27 @@ A recipe you cannot afford still shows what it wants: the missing ingredient sit
 faint in its slot reading 0 over what it needs.
 Discovery
 Recipes have three states. Some you know from the start. Some show as
-??? , you can see that something exists at that table but not what it
+??? : you can see that something exists at that table but not what it
 is, until you find the recipe. And some are not listed at all until you learn them.
 What you get
 An output is not always a flat one-of-a-thing. A recipe can name a
-range , "2–5 Verdite" , and the exact number inside it is
+range : "2–5 Verdite", and the exact number inside it is
 rolled when the craft lands. Some recipes also carry a bonus : a second
 item with a chance printed next to it, along the lines of "10% chance: 1–2 Thornite".
 The chance shown is your chance, with your Luck already counted in.
 When a craft fails
 A failed craft does not eat everything. Each recipe names which of its ingredients
-are consumed on failure , the rest are handed straight back. Buffs that raise your
+are consumed on failure, the rest are handed straight back. Buffs that raise your
 craft chance apply on top of the recipe's own number.
 Where materials come from
 Two places, and you will use both. The world drops them , and it
 drops them narrowly: anything you kill carries two or three materials and no more, so
 what you need decides what you hunt. Grey golems come apart into ore and flint, and each
-coloured golem carries its own vein , frost, greenstone or bloomiron, and the gem
+coloured golem carries its own vein, frost, greenstone or bloomiron, and the gem
 at the heart of it. Calibration bots give up jacks, wafers and the odd Tuffle chip.
 Kanassans work up from shells in the shallows to what the deep ones are carrying.
 Bosses are their own tier. Each one carries a part that nothing else
-in the world drops, and the last tier of an infusion asks for it by name , one or
+in the world drops, and the last tier of an infusion asks for it by name, one or
 two, not a pile. Bosses are also the only place a technique scroll is ever found, and
 those are rare enough that you should not plan around one.
 Equipment is not a farming plan. No ordinary enemy carries a piece
@@ -440,7 +440,7 @@ and it comes apart into infusion materials. Better gear breaks into better mater
 and the good pieces carry a chance of something from the tier above on top.
 Breaking down never fails. What varies is how much you get, which is where
 Luck earns its keep. A piece you have infused or recoloured breaks
-down like any other, for exactly what a plain one gives , and with a plain copy and
+down like any other, for exactly what a plain one gives, and with a plain copy and
 an infused one in the bag, the bench takes the plain one unless you put the other in
 yourself.
 Keep a slot free. A craft needs somewhere to put the result, and
@@ -455,7 +455,7 @@ identical swords can end up completely different: the tier and every choice made
 the way live on that one copy and travel with it if you trade it.
 At the bench
 The left of the bench lists every infusable piece you own. A piece whose next tier you
-cannot pay for is greyed out , it still lists, so you can look at
+cannot pay for is greyed out : it still lists, so you can look at
 what that tier wants, but it reads as unavailable until the materials are in your bag.
 Pieces already at their last tier grey out too; there is nothing left to buy.
 Click a piece and it goes in the slot at the top, with its own icon and tier, so the
@@ -471,12 +471,12 @@ Infusion materials are not bought. They come out of gear you already have: take 
 piece to a salvage bench and use its Break Down recipe, pay the Zeni fee,
 and it comes apart into materials. The better the piece, the better the material, and a
 strong one has a chance of giving up something from the tier above as well.
-Only fighting gear breaks down , the boots, gloves, liners,
+Only fighting gear breaks down, the boots, gloves, liners,
 armour and scouter you actually go out in, and their MK.2 versions. What you wear for the
 look of it does not come apart, so there is no reason to hesitate over a wardrobe piece:
 it is worth exactly what it looks like, and nothing else.
-Raw materials also turn up out in the world , loci, bosses, the occasional
-drop , and recipes let you work the lesser ones together into what a higher tier
+Raw materials also turn up out in the world, loci, bosses, the occasional
+drop, and recipes let you work the lesser ones together into what a higher tier
 actually asks for. So the loop is: play, salvage what you have replaced, and spend the
 result on the piece you intend to keep. Your Luck is rolled on both
 ends of that loop, on what a break-down yields and on the value an infusion rolls.
@@ -507,7 +507,7 @@ Your Luck Rolls on a range
 150% Two rolls, and a 50% chance of a third.
 240% Three rolls, and a 40% chance of a fourth.
 Extra rolls are invisible: you are shown the one that was kept, never the ones that
-lost. A range of 2–5 stays a range of 2–5 , Luck cannot push a result past
+lost. A range of 2–5 stays a range of 2–5, Luck cannot push a result past
 what the recipe authorises, it just makes the top of the range the normal outcome.
 Where it applies: how much a break-down or craft yields, whether
 a recipe's bonus item lands, the value an infusion rolls inside its
@@ -517,7 +517,7 @@ Where it does not: Luck never re-picks which item came out of a table, and it
 never touches damage, defence or anything in a fight.
 The other modifiers
 Modifier What it does
-Attunement Everything positive you cast lands harder , your heals, shields and buffs are scaled up by it.
+Attunement Everything positive you cast lands harder, your heals, shields and buffs are scaled up by it.
 Control Everything positive you cast lasts longer. Attunement is strength, Control is duration.
 Tenacity Cuts the duration of negative effects put on you . Enough of it and a short debuff never lands at all.
 Craft chance Added on top of a recipe's own success chance.
@@ -531,14 +531,14 @@ Deflect A per-attack chance to turn a hit aside outright.
 Shield A pool that eats damage before your health does.
 Vital steal Returns part of what you deal as health, ki or stamina.
 Knockback resistance You get shoved around less.
-Regeneration Health, ki and stamina come back faster , or, from the wrong effect, not at all.
+Regeneration Health, ki and stamina come back faster, or, from the wrong effect, not at all.
 Everything is on your character sheet. Press C and read
 the active effects grid: every buff, debuff and weather effect currently on you, with what
 it is doing spelled out when you hover it.
 
 ### Weather and Day/Night (https://dbzee.eu/guide/weather.html)
 Rolled by the server per area, seen by everyone in it at the same time.
-Weather is not decoration on your client , it is part of the world state. Each area
+Weather is not decoration on your client, it is part of the world state. Each area
 rolls its own from the kinds that suit it, runs it for a while, then rolls again. Walk
 into an area and you get whatever is happening there, exactly as everyone else in it
 sees it. Indoors, nothing.
@@ -561,11 +561,11 @@ Furniture is placed piece by piece, and where it goes is up to you. Pick it up o
 of your bag, drop it into position, rotate it, move it later, or take it back. Some
 pieces raise in an instant; heavier ones take a moment to build and hold you in place
 while they do, so you can see the progress bar fill.
-Placement zones. Some rooms mark out where certain kinds of furniture belong , a banner goes on a banner wall, not in the middle of the floor.
+Placement zones. Some rooms mark out where certain kinds of furniture belong, a banner goes on a banner wall, not in the middle of the floor.
 Aura pieces. A few pieces do more than sit there: they emit a buff to anyone standing in range. You can see the radius while you are placing it.
 Nothing is spent. Picking a piece back up returns the item. Only deliberately destroying it throws it away, and that asks first.
 Where furniture comes from
-Found in the world. Furniture drops like anything else , off things you kill, out of the places you clear.
+Found in the world. Furniture drops like anything else, off things you kill, out of the places you clear.
 Bought. Shops stock furniture, and other players sell what they do not want.
 Made. Some pieces come off a crafting table once you know the recipe.
 Earned. Some are rewards: the kind you can only get by doing the thing that gives them.
@@ -635,8 +635,8 @@ cover a week, the guild gets a short grace period to top it up; if it still has 
 paid by the end of it, the guild dissolves, its members are removed and whatever was
 in the treasury is lost. Keep it funded.
 Ranks
-Four ranks by default , Guild Master , Officer ,
-Member , Recruit , and the Guild Master can rename
+Four ranks by default, Guild Master , Officer ,
+Member , Recruit : and the Guild Master can rename
 them and decide what each one is allowed to do. Permissions cover inviting, kicking,
 promoting and reaching into the vault. Nobody can kick or promote at or above their own
 rank, so an officer cannot quietly remove the person above them.
@@ -650,7 +650,7 @@ Wishes What the guild has wished for, and what it is working toward.
 Browser Every guild on the server.
 Admin Rank names, permissions and the message of the day.
 Guild chat
-Its own channel in the chat box, reaching every member wherever they are , other
+Its own channel in the chat box, reaching every member wherever they are, other
 maps, inside a locus, in the middle of a match.
 The vault is shared, not pooled. Items in it belong to the guild, and
 withdrawing is a permission like any other. Placing guild furniture in the guild
@@ -670,7 +670,7 @@ Leaving your guild, being kicked, or logging out while carrying one in a war zon
 A guild house full of pedestals is a statement, and a map everyone else can read.
 The wish
 Get all seven onto a single guild's pedestals and hold them there .
-The wish does not fire the instant the last ball lands , the guild has to keep them,
+The wish does not fire the instant the last ball lands, the guild has to keep them,
 which is the window everyone else has to take one back. Hold it, and the wish is yours.
 Ownership is live. Sell the guild house or disband the guild and any
 ball on its pedestals goes back to the world. There is no parking them somewhere safe.
@@ -962,7 +962,7 @@ Saiyan recovery, running while the wound is fresh. Drop below a third of your he
 ### Bestiary (https://dbzee.eu/guide/bestiary.html)
 Who you'll be fighting. What they carry is between you and them.
 The in-game bestiary (N) tracks every kind you have killed, counts them, and opens
-up more about each one the further you go , including what they drop. None of that is
+up more about each one the further you go, including what they drop. None of that is
 reproduced here: this is the part you can see by looking at them.
 Calibration Drones
 Name What you can tell by looking
@@ -989,7 +989,7 @@ Sapphire Crystal Golem The blue seams are not decoration; they are what it throw
 The completionist's list, and the reason this guide stops where it does.
 The log tracks the things worth having: treasures, techniques, and the rest of the
 long tail. Entries you have found are shown in full. Entries you have not can appear in
-two ways , as a named slot you have not filled yet, or as ??? , where
+two ways, as a named slot you have not filled yet, or as ??? , where
 even the name is part of the find.
 This guide lists what the log would name for you anyway. It does not list the
 question marks, it does not print drop tables, and it does not tell you which thing

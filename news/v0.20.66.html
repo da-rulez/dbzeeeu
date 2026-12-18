@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,12 +100,24 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.66</span></div>
           <p><strong>A crafting table lists its own recipes.</strong> Recipes can be assigned to a table now, so a salvage bench shows break-downs and a forge would show its own work, instead of every bench in the world offering the same list. A recipe assigned to nothing is still offered everywhere.</p>
           <p><strong>The infusion bench greys out what you cannot pay for.</strong> Every infusable piece you own still lists, so you can look at the next tier and see what it wants. It reads as unavailable, icon and all, until the materials are in your bag. Pieces already at max tier dim too, since there is nothing left to buy.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.65.html">v0.20.65</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.67.html">v0.20.67</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.65.html"><small>&larr; Previous</small>v0.20.65: Put It On The Bench [Feature]</a><a class="next" href="/news/v0.20.67.html"><small>Next &rarr;</small>v0.20.67: Slots Do The Talking</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

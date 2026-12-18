@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,16 +100,28 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.60</span></div>
           <p><strong>Gear you have outgrown is now raw material.</strong> Every piece worth salvaging has a <strong>Break Down</strong> recipe at a crafting table: hand it over with a Zeni fee for the tools and it comes apart into infusion materials. Better gear gives better materials, and the strong pieces carry a chance of something from the tier above on top. Breaking down never fails.</p>
           <p><strong>Recipes can now yield a range, and a bonus.</strong> An output reads as "2-5 Verdite" and the number is rolled when the craft lands. Recipes that carry a bonus show it plainly before you commit: "10% chance: 1-2 Thornite". A craft that cannot hand over both the output and the bonus will not start, so nothing is ever consumed for a result there is no room for.</p>
           <p><strong>Luck finally does something, everywhere.</strong> Two things, in fact. It improves a chance by a share of itself, so 10% Luck turns a 10% chance into 11%. And it buys extra rolls on any range and keeps the best one: every whole 100% is one guaranteed extra roll, and the leftover is the chance of one more. At 150% Luck you roll twice, and half the time three times.</p>
           <p>It now applies to what a break-down yields, whether a bonus lands, the value an infusion rolls, how often a rare drop table is the one picked, and <strong>how many of a thing that table drops</strong>. It still never re-picks which item fell out of a table, and it does nothing in a fight. The chance printed in the crafting window is already yours, Luck included.</p>
           <p>Bloomstone, Sporeite, Thornite and Verdite are worth what their rarity always said they were, and the Collared Shirt is priced like the epic it is.</p>
           <p>The guide has a new <strong>Luck & modifiers</strong> page covering all of it, plus every other quiet stat: Attunement, Control, Tenacity, deflect, absorption and the rest.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.59.html">v0.20.59</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.61.html">v0.20.61</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.59.html"><small>&larr; Previous</small>v0.20.59: Break It Down [Feature]</a><a class="next" href="/news/v0.20.61.html"><small>Next &rarr;</small>v0.20.61: Crafting Window Polish</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

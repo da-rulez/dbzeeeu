@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Hotfix</span><span class="news-date">v0.16.52</span></div>
           <p>The definitive fix round for high-ping rubberbanding, built on a new automated netcode test rig (six movement scenarios measured at 150 and 250 ms latency).</p>
           <ul>
             <li>Fixed a client-side error that silently broke part of the new map runtime on every player's client.</li>
@@ -108,9 +111,19 @@
             <li>Server depenetration now runs in matched substeps, removing another divergence source around obstacle clusters.</li>
             <li>Measured: running into a wall and sliding off at 250 ms went from constant 100 to 200 px corrections to a worst case of 9 px. Tree and half-wall grinding at 150 ms are now correction-free.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.16.51.html">v0.16.51</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.16.53.html">v0.16.53</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.16.51.html"><small>&larr; Previous</small>v0.16.51: Prediction Fix for Small Obstacles</a><a class="next" href="/news/v0.16.53.html"><small>Next &rarr;</small>v0.16.53: Generated Mountains</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

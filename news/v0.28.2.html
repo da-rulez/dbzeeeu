@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.28.2</span></div>
           <p>Going 3D was more than a new look. The world has real height now: you can jump onto ledges, over low things and off cliffs, and every explosion and projectile exists at a height of its own. Shots fly up to targets on a ledge, blasts reach as high as their fireball, and anything coming down from above has to be dodged sideways, because jumping only meets it sooner.</p>
           <h3>New techniques</h3>
           <ul>
@@ -125,9 +128,19 @@
             <li>Big explosions now hit as high as their blast reaches, so a jump inside one no longer dodges it.</li>
             <li>A falling shot or bomb can't be jumped out from under, but its blast still can.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.28.1.html">v0.28.1</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.28.3.html">v0.28.3</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.28.1.html"><small>&larr; Previous</small>v0.28.1: Behind the 3D World</a><a class="next" href="/news/v0.28.3.html"><small>Next &rarr;</small>v0.28.3: Cleaner Beams</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

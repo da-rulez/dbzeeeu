@@ -68,7 +68,7 @@
       <rect width="150" height="34" rx="6" fill="#161826" stroke="#3b3e58"/>
       <circle cx="18" cy="17" r="9" fill="#d9162a"/>
       <text x="34" y="14" fill="#ffe27a" font-size="10" letter-spacing="1.4">DIMENSION 11</text>
-      <text x="34" y="26" fill="#a8a6b8" font-size="9">Ember Vault &mdash; locked</text>
+      <text x="34" y="26" fill="#a8a6b8" font-size="9">Ember Vault ,  locked</text>
     </g>
 
     <!-- secret discovered toast -->

@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.35.3</span></div>
           <p><strong>Beams</strong></p>
           <ul>
             <li>A beam hits a body only where it touches it: the feet within a body's depth of the beam's row, the beam's edge within reach of the body's height. A beam fired sideways now flies past someone standing a step north or south of it, and one fired from a ledge passes over heads below.</li>
@@ -122,9 +125,19 @@
             <li>Bushes, big mushrooms and boulders are as solid as they look: walk right behind them, jump on top and stand there. The pink bush is solid too, and mushrooms and boulders stop shots that fly lower than their top.</li>
             <li>Creatures that turn on the spot now show it.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.35.2.html">v0.35.2</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.35.4.html">v0.35.4</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.35.2.html"><small>&larr; Previous</small>v0.35.2: Spell polish, snow and beam clashes</a><a class="next" href="/news/v0.35.4.html"><small>Next &rarr;</small>v0.35.4: Every technique reviewed</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Hotfix</span><span class="news-date">v0.25.33</span></div>
           <h3>Changed</h3>
           <ul>
             <li><strong>Boss bar drains at a readable pace.</strong> The fill edge never moves faster than 1.2 layers per second, whether a hit chips the bar, breaks a layer, or the boss falls, and small hits still take at least 0.4 seconds to play. A hit that tears through more than one layer plays out within a second and a half, so the bar never trails the real value by more than that.</li>
@@ -109,9 +112,19 @@
             <li>A hit landing while skipped layers were still flashing past no longer cuts the flash short or hides a layer.</li>
             <li>The kill no longer snaps the last of the bar away in one frame; it drains, holds, then fades.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.25.32.html">v0.25.32</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.26.0.html">v0.26.0</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.25.32.html"><small>&larr; Previous</small>v0.25.32: Boss Bar Pacing</a><a class="next" href="/news/v0.26.0.html"><small>Next &rarr;</small>v0.26.0: Auras and Disables</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

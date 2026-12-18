@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,12 +100,24 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.64</span></div>
           <p><strong>Infused gear can be broken down.</strong> A piece you have poured materials into used to be invisible to its own Break Down recipe: the recipe asked for a Martial Gi, and a tier-4 Martial Gi was, as far as the table was concerned, something else. It counts now, and it yields exactly what a plain one yields. Recoloured pieces too.</p>
           <p><strong>Your untouched spare goes first.</strong> With both a plain copy and an infused one in the bag, the break-down takes the plain one, so a maxed piece is never quietly eaten while a spare sits next to it.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.63.html">v0.20.63</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.65.html">v0.20.65</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.63.html"><small>&larr; Previous</small>v0.20.63: Greyed Out</a><a class="next" href="/news/v0.20.65.html"><small>Next &rarr;</small>v0.20.65: Put It On The Bench [Feature]</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Hotfix</span><span class="news-date">v0.45.6</span></div>
           <p><strong>Fixes</strong></p>
           <ul>
             <li>Logging in is much faster on phones and slower computers. The game no longer waits behind the loading screen until every effect is prepared; what is left is prepared while you stand still.</li>
@@ -108,9 +111,19 @@
             <li>The dome house blocks you along its round base instead of a square box, so you can walk right past it.</li>
           </ul>
           <p>Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.45.5.html">v0.45.5</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.45.7.html">v0.45.7</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.45.5.html"><small>&larr; Previous</small>v0.45.5: Pinch to zoom, and the dome house fixed on phones</a><a class="next" href="/news/v0.45.7.html"><small>Next &rarr;</small>v0.45.7: Beams go where you face, tails and outlines fixed</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

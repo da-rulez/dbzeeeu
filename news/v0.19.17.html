@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,15 +100,27 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.19.17</span></div>
           <h3>Fixes</h3>
           <ul>
             <li><strong>Hit-area animations stay inside the strip they damage.</strong> They were laid out one frame at a time and rounded up, so on most lengths the last one hung off the end. A 320px lane of 60px spikes drew forty pixels of art past anything that could be hit. Frames now sit flush with the start and the end, at their native size, with the slack shared between them.</li>
             <li><strong>An NPC's line telegraph starts where its technique does.</strong> It was drawn from the caster's own position while the lane it fired started at the muzzle, so the warning rectangle and the damage covered different ground. Player casts already did this correctly.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.19.16.html">v0.19.16</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.19.18.html">v0.19.18</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.19.16.html"><small>&larr; Previous</small>v0.19.16: Tidier Offsets</a><a class="next" href="/news/v0.19.18.html"><small>Next &rarr;</small>v0.19.18: Go Out In Style</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

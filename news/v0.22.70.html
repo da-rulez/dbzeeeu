@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,16 +100,28 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Hotfix</span><span class="news-date">v0.22.70</span></div>
           <p><strong>Fixes</strong></p>
           <ul>
             <li>Coins and dropped items now sort with everything else on the map: walk past one and it goes behind your feet when you are south of it and in front of you when you are north of it. The 0.22.69 notes promised this one release early; it is in the build now.</li>
             <li>A coin or dropped item that comes into view while it is already on its way out now blinks for you as well. Walk up to loot that has been lying there a while and you can see it is about to go, instead of watching it sit still and then vanish.</li>
             <li>Cleared a class of server errors around players who drop out mid-fight. Their character stays in the world for a few seconds so nobody can log out of a losing fight, and updates aimed at the connection that is already gone are no longer sent.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.22.69.html">v0.22.69</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.22.71.html">v0.22.71</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.22.69.html"><small>&larr; Previous</small>v0.22.69: Coins underfoot</a><a class="next" href="/news/v0.22.71.html"><small>Next &rarr;</small>v0.22.71: You were never offline</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,13 +100,25 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.91</span></div>
           <p><strong>NPCs can wear hair and gear now.</strong> Any NPC can be given hair, facial hair and equipment in the editor, drawn with the same paperdoll the players use: same layering, same recolour rules, so a piece dyed Deep Ocean on an NPC looks exactly like the one you would dye yourself.</p>
           <p>It is visual only. Nothing worn grants the NPC a stat, and nothing worn drops when it dies. The point is that a soldier in armour is a setting on a soldier, not a whole new enemy.</p>
           <p><strong>Transformations follow the suffix.</strong> A transformed NPC looks for the same sheets a transformed player would, hair and beard included, and quietly keeps its normal art for anything that has no transformed version.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.90.html">v0.20.90</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.92.html">v0.20.92</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.90.html"><small>&larr; Previous</small>v0.20.90: Claim What Fits</a><a class="next" href="/news/v0.20.92.html"><small>Next &rarr;</small>v0.20.92: Dressing Room</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

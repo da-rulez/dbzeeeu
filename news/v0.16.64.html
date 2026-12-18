@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.16.64</span></div>
           <p>Fixes the rubberband when sprinting into walls and sliding off corners at higher ping: the surge forward followed by getting pulled back is gone.</p>
           <ul>
             <li>Server corrections no longer re-apply distance the client already caught up (the cause of the forward surge and the pull-back after it).</li>
@@ -107,9 +110,19 @@
             <li>Sliding off a wall end no longer briefly freezes your movement at high ping.</li>
             <li>Measured on the tight-corner course at 250 ms ping: worst correction dropped from 273px to 25px, rubberband events from 26 to 2, hard snaps from 4 to 0.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.16.60.html">v0.16.60</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.16.65.html">v0.16.65</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.16.60.html"><small>&larr; Previous</small>v0.16.60: Generator Art Pass</a><a class="next" href="/news/v0.16.65.html"><small>Next &rarr;</small>v0.16.65: Calibration Dimension Cliff Fix</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

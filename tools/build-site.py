@@ -75,6 +75,77 @@ GUIDE = [
      "The DBZee Collection Log: what it tracks and why this guide stops where the game starts."),
 ]
 SLUG = {g[0]: g[1] for g in GUIDE}
+META = {g[0]: g for g in GUIDE}
+
+# Card art per topic: ("cover", screenshot) or ("glyph", svg) or ("icons", None) = technique icon collage.
+ART = {
+    "start": ("cover", "/assets/video/dbzee-trailer-poster.webp"),
+    "fighter": ("cover", "/assets/img/features/make-a-fighter.webp"),
+    "fighting": ("cover", "/assets/img/features/combat.webp"),
+    "settings": ("icon", "/assets/img/wiki/focus.png"),
+    "loci": ("cover", "/assets/img/features/dimensions.webp"),
+    "crafting": ("icon", "/assets/img/wiki/superchargingfist.png"),
+    "infusion": ("cover", "/assets/img/features/infuse-gear.webp"),
+    "luck": ("icon", "/assets/img/wiki/zenkaiboost.png"),
+    "weather": ("cover", "/assets/img/features/weather.webp"),
+    "homes": ("icon", "/assets/img/wiki/stoneskin.png"),
+    "minigames": ("cover", "/assets/img/features/pvp-arena.webp"),
+    "hosting": ("icon", "/assets/img/wiki/challengingroar.png"),
+    "guilds": ("icon", "/assets/img/wiki/dragonclanrites.png"),
+    "guildwar": ("cover", "/assets/img/features/guild-war.webp"),
+    "techniques": ("icons", None),
+    "bestiary": ("icon", "/assets/img/wiki/humanextinction.png"),
+    "collection": ("cover", "/assets/img/features/collection-log.webp"),
+}
+PLAY_URL = "https://api.dbzee.eu/play/"
+DISCORD_URL = "https://discord.gg/RCZk2zBAXm"
+
+
+def topic_art(sid, badge=""):
+    kind, src = ART.get(sid, ("glyph", "/assets/img/dragon-ball.svg"))
+    b = f'<span class="badge">{e(badge)}</span>' if badge else ""
+    if kind == "cover":
+        inner = f'<img class="cover" src="{src}" alt="" loading="lazy">'
+    elif kind == "icon":
+        inner = f'<img class="big-icon" src="{src}" alt="" loading="lazy">'
+    elif kind == "glyph":
+        inner = f'<img class="glyph" src="{src}" alt="" loading="lazy">'
+    else:
+        icons = [x for x in DATA["spells"] if x.get("icon")][:8]
+        inner = '<div class="icons">' + "".join(
+            f'<img src="/{e(x["icon"])}" alt="" loading="lazy">' for x in icons) + "</div>"
+    return f'<div class="topic-art">{b}{inner}</div>'
+
+
+def topic_card(sid, text=None, badge=""):
+    _, slug, grp, title, lead = META[sid]
+    return (f'<a class="topic-card" href="/guide/{slug}.html">{topic_art(sid, badge)}'
+            f'<div class="topic-body"><h3>{e(title)}</h3><p>{e(text or lead)}</p>'
+            f'<span class="topic-more">Read the guide &rarr;</span></div></a>')
+
+
+def cta_panel(title="Ready to power up?",
+              text="DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. "
+                   "No install, straight in the browser on your phone, tablet or PC."):
+    return f"""<div class="cta-panel">
+        <h2>{e(title)}</h2>
+        <p>{e(text)}</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="{PLAY_URL}" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="{DISCORD_URL}" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>"""
+
+
+def pager(prev_link, next_link):
+    """prev_link / next_link: (href, label) or None."""
+    out = '<nav class="pager" aria-label="More pages">'
+    if prev_link:
+        out += f'<a class="prev" href="{prev_link[0]}"><small>&larr; Previous</small>{e(prev_link[1])}</a>'
+    if next_link:
+        out += f'<a class="next" href="{next_link[0]}"><small>Next &rarr;</small>{e(next_link[1])}</a>'
+    return out + "</nav>"
 
 TYPE_LABEL = {
     "projectile": "Projectile", "line": "Line", "aoe": "Area", "bomb": "Lobbed",
@@ -334,14 +405,8 @@ def build_guide():
         frag = fill(sid, (ROOT / "_data" / "guide" / f"{sid}.html").read_text(encoding="utf-8"))
         prev_l = GUIDE[i - 1] if i > 0 else None
         next_l = GUIDE[i + 1] if i + 1 < len(GUIDE) else None
-        pn = '<nav class="wiki-meta-line" aria-label="Guide pages">'
-        if prev_l:
-            pn += f'&larr; <a href="/guide/{prev_l[1]}.html">{e(prev_l[3])}</a>'
-        if prev_l and next_l:
-            pn += " &middot; "
-        if next_l:
-            pn += f'<a href="/guide/{next_l[1]}.html">{e(next_l[3])}</a> &rarr;'
-        pn += "</nav>"
+        pn = pager((f"/guide/{prev_l[1]}.html", prev_l[3]) if prev_l else None,
+                   (f"/guide/{next_l[1]}.html", next_l[3]) if next_l else None)
         body = f"""  <section class="page-head">
     <div class="container">
       <span class="kicker">DBZee guide &middot; {e(grp)}</span>
@@ -359,10 +424,10 @@ def build_guide():
         <article class="wiki-section active" id="sec-{sid}">
 {frag.rstrip()}
           {pn}
-          {CTA}
         </article>
       </div>
     </div>
+    <div class="container">{cta_panel()}</div>
   </section>"""
         path = f"/guide/{slug}.html"
         ptitle = f"{title} | DBZee Guide, a Free DBZ Online Fan Game"
@@ -372,7 +437,7 @@ def build_guide():
                "about": {"@type": "VideoGame", "name": "DBZee", "url": SITE + "/"},
                "publisher": {"@type": "Organization", "name": "DBZee", "url": SITE + "/"}}]
         out = shell(path, ptitle, clip(lead + " " + TAGLINE + "."), body, "Guide", ld,
-                    extra_css=("/assets/css/wiki.css",), scripts=("/assets/js/guide.js",), og_type="article")
+                    extra_css=("/assets/css/wiki.css", "/assets/css/hub.css"), scripts=("/assets/js/guide.js",), og_type="article")
         (ROOT / "guide").mkdir(exist_ok=True)
         (ROOT / "guide" / f"{slug}.html").write_text(out, encoding="utf-8", newline="\n")
         pages.append((path, "weekly", "0.7"))
@@ -381,33 +446,35 @@ def build_guide():
 
 
 def build_guide_index(texts):
-    cards, group = [], None
-    for (sid, slug, grp, title, lead), (_, _, lede, _) in zip(GUIDE, texts):
-        if grp != group:
-            if group is not None:
-                cards.append("        </ul>")
-            cards.append(f"        <h2>{grp}</h2>\n        <ul>")
-            group = grp
-        cards.append(f'          <li><a href="/guide/{slug}.html"><strong>{e(title)}</strong></a>: {e(lede or lead)}</li>')
-    cards.append("        </ul>")
+    ledes = {g[0]: t[2] for g, t in zip(GUIDE, texts)}
+    featured = [("fighter", "Start here"), ("techniques", "Reference"), ("guildwar", "Endgame"), ("minigames", "PvP")]
+    feat = "".join(topic_card(sid, badge=b) for sid, b in featured)
+    groups = []
+    for grp in ("Basics", "Systems", "Compete", "Reference"):
+        cards = "".join(topic_card(g[0], ledes.get(g[0])) for g in GUIDE if g[2] == grp)
+        groups.append(f'<div class="topic-group"><h2 class="topic-group-title">{grp}</h2>'
+                      f'<div class="topic-grid">{cards}</div></div>')
     body = f"""  <section class="page-head">
     <div class="container">
       <span class="kicker">Guide</span>
       <h1>How everything works.</h1>
       <p class="section-sub" style="margin-top:1rem;">
-        The player guide of DBZee, a free DBZ online fan game. The systems explained, and a
-        showcase of what you'll be collecting. What you unlock by playing stays where it
-        belongs: in the game. Questions? See the <a href="/faq.html">FAQ</a>.
+        The player guide of DBZee, a free DBZ online fan game. Pick a topic. What you unlock
+        by playing stays where it belongs: in the game.
       </p>
+      <div class="btn-row" style="justify-content:center;">
+        <a class="btn btn-primary" href="{PLAY_URL}" target="_blank" rel="noopener">Play free</a>
+        <a class="btn btn-ghost" href="/faq.html">Questions? Read the FAQ</a>
+      </div>
     </div>
   </section>
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <div class="wiki-section active">
-{chr(10).join(cards)}
-        {CTA}
-      </div>
+      <div class="topic-group"><h2 class="topic-group-title">Most read</h2>
+        <div class="topic-grid wide">{feat}</div></div>
+      {"".join(groups)}
+      {cta_panel()}
     </div>
   </section>
   <script>
@@ -425,9 +492,36 @@ def build_guide_index(texts):
     desc = ("The player guide of DBZee, a free DBZ online fan game: races and transformations, combat, "
             "every technique, loci, crafting, infusion, guilds and the Dragon Ball guild war.")
     out = shell("/wiki.html", "Player Guide | DBZee, a Free DBZ Online Fan Game", desc, body, "Guide", ld,
-                extra_css=("/assets/css/wiki.css",))
+                extra_css=("/assets/css/hub.css",))
     (ROOT / "wiki.html").write_text(out, encoding="utf-8", newline="\n")
     return [("/wiki.html", "weekly", "0.8")]
+
+
+def build_home_explore():
+    """Fill the Explore strip on the hand-written homepage between its markers."""
+    p = ROOT / "index.html"
+    s = p.read_text(encoding="utf-8")
+    a, b = "<!-- EXPLORE:START -->", "<!-- EXPLORE:END -->"
+    if a not in s or b not in s:
+        return
+    cards = "".join(topic_card(sid) for sid in ("fighter", "techniques", "fighting", "guildwar", "minigames", "loci"))
+    block = f"""{a}
+  <section class="explore-section" style="text-align:center;">
+    <div class="container">
+      <span class="section-kicker">Explore</span>
+      <h2 class="section-title">Find your way around</h2>
+      <p class="section-sub">Races and transformations, every technique, the Dragon Ball guild war: the guide
+      explains how it all works before you jump in.</p>
+      <div class="topic-grid">{cards}</div>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="wiki.html">Open the full guide</a>
+        <a class="btn btn-ghost" href="faq.html">Read the FAQ</a>
+      </div>
+    </div>
+  </section>
+  {b}"""
+    s = s[:s.index(a)] + block + s[s.index(b) + len(b):]
+    p.write_text(s, encoding="utf-8", newline="\n")
 
 
 # ── FAQ ──────────────────────────────────────────────────────────────────
@@ -516,25 +610,31 @@ def faq_items():
 
 def build_faq():
     items = faq_items()
+    groups = [("About DBZee", range(0, 6)), ("Playing", range(6, 9)), ("Your fighter", range(9, 13)),
+              ("PvP, Dragon Balls and more", range(13, len(items)))]
     blocks = []
-    for q, a, links in items:
-        more = ""
-        if links:
-            more = " See: " + ", ".join(f'<a href="{p}">{e(n)}</a>' for n, p in links) + "."
-        blocks.append(f'        <h2 id="{slugify(q)}">{e(q)}</h2>\n        <p>{e(a)}{more}</p>')
+    for gname, idx in groups:
+        qs = []
+        for i in idx:
+            q, a, links = items[i]
+            more = ""
+            if links:
+                more = " See: " + ", ".join(f'<a href="{p}">{e(n)}</a>' for n, p in links) + "."
+            op = " open" if i == 0 else ""
+            qs.append(f'<details class="faq-item" id="{slugify(q)}"{op}><summary>{e(q)}</summary>'
+                      f'<div class="faq-a"><p>{e(a)}{more}</p></div></details>')
+        blocks.append(f'<h2 class="faq-group-title">{gname}</h2>' + "\n".join(qs))
     facts = [
-        ("Type", "Free online action RPG (MMORPG), fan-made, inspired by Dragon Ball Z and Legacy of Goku"),
-        ("Platforms", "Browser on phone, tablet and PC (no install); Windows launcher"),
         ("Price", "Free"),
-        ("Players", "Shared online world: parties, guilds, PvP, guild wars for the seven Dragon Balls"),
+        ("Plays on", "Phone, tablet, PC"),
+        ("Install", "None (browser)"),
+        ("Genre", "Online action RPG"),
         ("Races", ", ".join(r["name"] for r in DATA["races"])),
-        ("Techniques listed", str(len(DATA["spells"]))),
-        ("Status", f"Alpha, updated most weeks (game version {DATA['generated_for_version']})"),
-        ("Official?", "No. Not affiliated with Bird Studio, Shueisha, Toei Animation or any publisher"),
-        ("Website", "https://dbzee.eu"),
+        ("Techniques", str(len(DATA["spells"]))),
+        ("Status", f"Alpha, v{DATA['generated_for_version']}"),
+        ("Official?", "No, fan made"),
     ]
-    fact_rows = table(["", ""], [(f"<strong>{e(k)}</strong>", e(v)) for k, v in facts]).replace(
-        "<thead><tr><th></th><th></th></tr></thead>", "")
+    glance = '<dl class="glance">' + "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts) + "</dl>"
     body = f"""  <section class="page-head">
     <div class="container">
       <span class="kicker">FAQ</span>
@@ -546,15 +646,19 @@ def build_faq():
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <div class="wiki-section active">
-        <h2>DBZee at a glance</h2>
-        {fact_rows}
-{chr(10).join(blocks)}
-        <p class="wiki-meta-line">Last updated {TODAY}.</p>
-        {CTA}
+      <div class="faq-wrap">
+        {glance}
+        {chr(10).join(blocks)}
+        <p class="wiki-meta-line" style="margin-top:1.5rem;">Last updated {TODAY}. More detail in the <a href="/wiki.html">player guide</a>.</p>
       </div>
+      {cta_panel()}
     </div>
-  </section>"""
+  </section>
+  <script>
+  // A link to faq.html#some-question opens that answer.
+  (function () {{ var d = location.hash && document.getElementById(location.hash.slice(1));
+    if (d && d.tagName === 'DETAILS') d.open = true; }})();
+  </script>"""
     ld = [breadcrumbs(("DBZee", "/"), ("FAQ", "/faq.html")),
           {"@context": "https://schema.org", "@type": "FAQPage", "dateModified": TODAY,
            "mainEntity": [{"@type": "Question", "name": q,
@@ -562,7 +666,7 @@ def build_faq():
     out = shell("/faq.html", "DBZee FAQ | Free DBZ Online Fan Game and Dragon Ball MMORPG",
                 "Answers about DBZee, a free DBZ online fangame and Dragon Ball MMORPG: is it free, can I play on "
                 "my phone, races, transformations, PvP, Dragon Balls and Legacy of Goku online.",
-                body, "FAQ", ld, extra_css=("/assets/css/wiki.css",))
+                body, "FAQ", ld, extra_css=("/assets/css/hub.css",))
     (ROOT / "faq.html").write_text(out, encoding="utf-8", newline="\n")
     return [("/faq.html", "weekly", "0.8")], items
 
@@ -578,12 +682,10 @@ def build_news():
         path = f"/news/v{ver}.html"
         keep.add(f"v{ver}.html")
         text = plain(en["body_html"])
-        nav = []
-        if i + 1 < len(entries):
-            nav.append(f'&larr; <a href="/news/v{entries[i + 1]["version"]}.html">v{entries[i + 1]["version"]}</a>')
-        nav.append('<a href="/news.html">All updates</a>')
-        if i > 0:
-            nav.append(f'<a href="/news/v{entries[i - 1]["version"]}.html">v{entries[i - 1]["version"]}</a> &rarr;')
+        older = entries[i + 1] if i + 1 < len(entries) else None
+        newer = entries[i - 1] if i > 0 else None
+        pn = pager((f"/news/v{older['version']}.html", f"v{older['version']}: {render_news.normalise(older['title'])}") if older else None,
+                   (f"/news/v{newer['version']}.html", f"v{newer['version']}: {render_news.normalise(newer['title'])}") if newer else None)
         body = f"""  <section class="page-head">
     <div class="container">
       <span class="kicker">DBZee update &middot; v{e(ver)} &middot; {e(en.get("tag", "Patch"))}</span>
@@ -593,11 +695,15 @@ def build_news():
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">{e(en.get("tag", "Patch"))}</span><span class="news-date">v{e(ver)}</span></div>
           {en["body_html"]}
-      </article>
-      <p class="wiki-meta-line">{" &middot; ".join(nav)}</p>
-      {CTA}
+        </article>
+        {pn}
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      {cta_panel()}
     </div>
   </section>"""
         ptitle = f"DBZee v{ver}: {title} | DBZ Online Fan Game Update"
@@ -606,7 +712,7 @@ def build_news():
               {"@context": "https://schema.org", "@type": "Article", "headline": clip(f"DBZee v{ver}: {title}", 110),
                "url": SITE + path, "about": {"@type": "VideoGame", "name": "DBZee", "url": SITE + "/"},
                "publisher": {"@type": "Organization", "name": "DBZee", "url": SITE + "/"}}]
-        out = shell(path, ptitle, desc, body, "News", ld, og_type="article")
+        out = shell(path, ptitle, desc, body, "News", ld, extra_css=("/assets/css/hub.css",), og_type="article")
         (ROOT / "news" / f"v{ver}.html").write_text(out, encoding="utf-8", newline="\n")
         pages.append((path, "yearly", "0.4"))
     for old in (ROOT / "news").glob("v*.html"):
@@ -677,6 +783,7 @@ def build_sitemap(pages):
 
 
 def main():
+    build_home_explore()
     gpages, gtexts = build_guide()
     ipages = build_guide_index(gtexts)
     fpages, faq = build_faq()

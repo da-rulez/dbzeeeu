@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,7 +100,9 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.18.93</span></div>
           <h3>Fixes</h3>
           <ul>
             <li><strong>Techniques no longer fly in from the middle of the screen.</strong> Impact rings, gathered orbs and damage numbers appeared at the centre of the view for a frame and then shot across to where they belonged. They now appear where they happen.</li>
@@ -107,9 +110,19 @@
             <li><strong>A sphere gathered overhead is no longer hidden by overhangs.</strong> While charging it is held above your head, so it now draws above treetops and roofs instead of disappearing under them. Once thrown it sorts normally again.</li>
             <li><strong>Your facing no longer sticks after leaving the window.</strong> Holding the aim key and then alt-tabbing left the game believing the key was still down, so afterwards walking in a new direction would snap you back to the last direction you aimed.</li>
           </ul>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.18.92.html">v0.18.92</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.18.94.html">v0.18.94</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.18.92.html"><small>&larr; Previous</small>v0.18.92: Ground and Air</a><a class="next" href="/news/v0.18.94.html"><small>Next &rarr;</small>v0.18.94: Fissure Wave</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

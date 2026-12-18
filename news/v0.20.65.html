@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,14 +100,26 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.65</span></div>
           <p><strong>Crafting has four slots, and you fill them yourself.</strong> Drag items out of your inventory into the slots and the bench works out what you are making. Order does not matter, and right-clicking a slot takes the item back.</p>
           <p><strong>You can see exactly which copy is going in.</strong> The slot shows the real item, tier frame and colours included, and that specific copy is the one consumed. No more wondering which of your three gi the bench is about to take. The count under a slot is what the craft will actually take, not what the stack holds.</p>
           <p><strong>Picking a recipe from the list still works</strong> and now loads your own copies into the slots, taking the least invested one it can, so both ways in end up showing you the same thing before you commit.</p>
           <p><strong>The infusion bench got the same treatment.</strong> The piece you are working on sits in a slot of its own above the rail, and you can drag equipment straight onto it.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.64.html">v0.20.64</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.66.html">v0.20.66</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.64.html"><small>&larr; Previous</small>v0.20.64: Scrap Anything</a><a class="next" href="/news/v0.20.66.html"><small>Next &rarr;</small>v0.20.66: Only What This Bench Does</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>

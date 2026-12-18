@@ -171,7 +171,7 @@ def render_archive(entries: List[Dict]) -> str:
     return (
         '        <article class="news-entry">\n'
         "          <h2>Older updates</h2>\n"
-        f"          <ul>\n{items}\n          </ul>\n"
+        f"          <ul class=\"news-archive\">\n{items}\n          </ul>\n"
         "        </article>"
     )
 

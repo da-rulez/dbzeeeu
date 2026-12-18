@@ -24,6 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Bangers&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/hub.css">
   <script type="application/ld+json">
 [
  {
@@ -99,15 +100,27 @@
 
   <section style="padding-top:0.5rem;">
     <div class="container">
-      <article class="news-entry">
+      <div class="news-list">
+        <article class="news-entry">
+          <div class="news-meta"><span class="news-tag">Patch</span><span class="news-date">v0.20.29</span></div>
           <p><strong>Projectiles finally order themselves against you and everything else.</strong> They were never in the world's sorting space at all. every shot was drawn on top of the scene and only ever ordered against other shots. Fire upward now and the blast leaves from behind your shoulder; fire downward and it crosses in front of you, and it passes behind the things it should pass behind.</p>
           <p><strong>Charged Ki Blast is gold</strong>, and you charge it from the shooting pose. Big Bang keeps its blue.</p>
           <p><strong>Super Charging Fist</strong> is a lunge again rather than a ranged poke: it reaches about half as far.</p>
           <p><strong>Four Arm Avalanche</strong> throws from the shooting pose.</p>
           <p><strong>Technique tooltips show cast time</strong>, so a wind-up is something you can read before you commit to it rather than something you learn by dying.</p>
-      </article>
-      <p class="wiki-meta-line">&larr; <a href="/news/v0.20.28.html">v0.20.28</a> &middot; <a href="/news.html">All updates</a> &middot; <a href="/news/v0.20.30.html">v0.20.30</a> &rarr;</p>
-      <p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online you can play with other people. Play the free DBZ online fangame on mobile or desktop: <a href="/play.html">dbzee.eu/play</a>.</p>
+        </article>
+        <nav class="pager" aria-label="More pages"><a class="prev" href="/news/v0.20.28.html"><small>&larr; Previous</small>v0.20.28: Primal Barrage Falls Properly</a><a class="next" href="/news/v0.20.30.html"><small>Next &rarr;</small>v0.20.30: Force Push Fires On The Press</a></nav>
+        <p style="text-align:center;"><a class="btn btn-ghost" href="/news.html">All updates</a></p>
+      </div>
+      <div class="cta-panel">
+        <h2>Ready to power up?</h2>
+        <p>DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. No install, straight in the browser on your phone, tablet or PC.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="https://api.dbzee.eu/play/" target="_blank" rel="noopener">Play free on mobile or desktop</a>
+          <a class="btn btn-ghost" href="/faq.html">FAQ</a>
+          <a class="btn btn-ghost" href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a>
+        </div>
+      </div>
     </div>
   </section>
 </main>
