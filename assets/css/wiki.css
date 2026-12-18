@@ -300,3 +300,8 @@
 }
 .rar-common { color: #9a9bb0; } .rar-uncommon { color: #57c96b; } .rar-rare { color: #5aa6f0; }
 .rar-epic { color: #b57cf5; } .rar-legendary { color: var(--gold); }
+/* Same header height whether the name takes one line or two, so every description starts at the same height. */
+.tech-head { min-height: 3.9rem; }
+.wiki-card.tech-card .wiki-card-name {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
