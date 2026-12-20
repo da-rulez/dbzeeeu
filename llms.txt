@@ -34,6 +34,7 @@
 - [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Collection Log: what it tracks and why this guide stops where the game starts.
 
 ## Recent updates
+- [v0.46.1: Smoother movement at higher ping](https://dbzee.eu/news/v0.46.1.html)
 - [v0.46.0: Faster loading and smoother first fights in the browser and on phones](https://dbzee.eu/news/v0.46.0.html)
 - [v0.45.9: Hair lines up in every portrait and menu](https://dbzee.eu/news/v0.45.9.html)
 - [v0.45.8: Hair, beards and gear in the jump pose](https://dbzee.eu/news/v0.45.8.html)
@@ -43,7 +44,6 @@
 - [v0.45.4: A dome house, a cleaner Ki Beam and a room full of books](https://dbzee.eu/news/v0.45.4.html)
 - [v0.45.3: No more waiting at the login screen](https://dbzee.eu/news/v0.45.3.html)
 - [v0.45.2: New technique icons](https://dbzee.eu/news/v0.45.2.html)
-- [v0.45.1: Erupting Column charge-up](https://dbzee.eu/news/v0.45.1.html)
 
 ## Elsewhere
 - itch.io: https://dbzee.itch.io/dbzee
