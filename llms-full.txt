@@ -997,6 +997,17 @@ carries which reward. That is the game.
 Content as of game version 0.45.2.
 
 ## Recent updates
+### v0.45.9: Hair lines up in every portrait and menu (https://dbzee.eu/news/v0.45.9.html)
+Fixes
+The portrait beside your bars and the one in dialogue showed the new tall hairstyles too low. Hair sits on the head again, as in the world.
+Character select: a character with one of the tall hairstyles was drawn smaller than the others. Everyone is the same size and stands on the same line.
+Equipment window: the tall hair of a form is no longer cut off at the top, and a tail keeps its form colour while you are transformed.
+Colour picker: the preview of your character has even pixels again.
+Champion cards and form previews no longer leave an empty band above a tall hairstyle.
+Character creation: a tail shows over long hair on the cards, as it does in the world.
+Browser and phone
+Shadows use the faster code again. The last patch's browser build went out without it.
+
 ### v0.45.8: Hair, beards and gear in the jump pose (https://dbzee.eu/news/v0.45.8.html)
 Visuals
 Hair follows the new jump pose in every direction. Tall styles like the Saiyan spikes and buns are no longer cut off at the top.
@@ -1077,11 +1088,5 @@ Curving beams no longer loop round at their end when a piece misses, and they dr
 Fixes
 Creating a character no longer does nothing after a slow connection at login: Create asks again, and tells you when the server cannot be reached.
 The login server no longer trips over itself while starting up after an update.
-Play free on mobile or desktop: https://dbzee.eu
-
-### v0.44.7: Character creation and server start fixes (https://dbzee.eu/news/v0.44.7.html)
-Fixes
-Creating a character no longer does nothing after a slow connection at login. If the game could not load the planets and races the first time, Create now asks again, and tells you when the server cannot be reached.
-The login server no longer trips over itself while starting up after an update, which could briefly refuse logins.
 Play free on mobile or desktop: https://dbzee.eu
 
