@@ -997,6 +997,15 @@ carries which reward. That is the game.
 Content as of game version 0.45.2.
 
 ## Recent updates
+### v0.46.0: Faster loading and smoother first fights in the browser and on phones (https://dbzee.eu/news/v0.46.0.html)
+Browser and phone
+Loading on a first visit is shorter: the effects are prepared in the order you meet them.
+Far fewer stutters in your first fight after loading.
+The freeze at your first transformation is much shorter.
+At the steady 30 fps setting the game now rests between frames instead of keeping the processor busy: less heat and battery use.
+Everyone
+A transformation's new look is prepared while you power up, so the change itself is smoother.
+
 ### v0.45.9: Hair lines up in every portrait and menu (https://dbzee.eu/news/v0.45.9.html)
 Fixes
 The portrait beside your bars and the one in dialogue showed the new tall hairstyles too low. Hair sits on the head again, as in the world.
@@ -1073,20 +1082,5 @@ Play free on mobile or desktop: https://dbzee.eu
 ### v0.45.1: Erupting Column charge-up (https://dbzee.eu/news/v0.45.1.html)
 Changes
 Erupting Column now builds up as a burning orange aura around your whole body while you power up with clenched fists, so everyone can see the explosion coming. The small charge at your forehead is gone.
-Play free on mobile or desktop: https://dbzee.eu
-
-### v0.45.0: Four new techniques (https://dbzee.eu/news/v0.45.0.html)
-Four new techniques join the Collection Log, and each one can leave something behind when it lands.
-New techniques
-Dodon Ray. A needle of ki from one fingertip. A short charge, then it crosses the field before they can step aside. A hit can sunder the target's guard for a few seconds.
-Double Sunday. A held purple beam from each hand. The two bow out wide and come in on the target from both sides, so stepping out of one walks into the other. Can slow the target.
-Erupting Column. Push ki into the ground and let it out under your target. The ground glows first; whoever is still standing there goes up with the column. Can leave them dazed.
-Super Ghost Kamikaze Attack. Blow out three little ghosts of yourself, one after another, that drift after your target and explode on contact. They look like you, transformed or not. Can leave the target electrified.
-Combat
-Your own cast-time shots now leave your hands on screen instead of appearing part way along their flight.
-Curving beams no longer loop round at their end when a piece misses, and they draw on screen the way they really fly.
-Fixes
-Creating a character no longer does nothing after a slow connection at login: Create asks again, and tells you when the server cannot be reached.
-The login server no longer trips over itself while starting up after an update.
 Play free on mobile or desktop: https://dbzee.eu
 
