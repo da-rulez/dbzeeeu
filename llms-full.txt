@@ -997,6 +997,12 @@ carries which reward. That is the game.
 Content as of game version 0.45.2.
 
 ## Recent updates
+### v0.46.2: Jump poses for every body (https://dbzee.eu/news/v0.46.2.html)
+Characters
+Female Saiyans, Namekians and Frost Demons now have their own jump pose in every direction, in every form. Before, only the front one was drawn and the other directions kept the standing or walking pose in the air.
+The female fur forms (red, gold and silver) jump in the same pose, with the fur on arms, legs and back.
+Frost Demon tails and female Saiyan tails follow the jump pose too.
+
 ### v0.46.1: Smoother movement at higher ping (https://dbzee.eu/news/v0.46.1.html)
 Everyone
 Your own movement no longer makes tiny corrections when your ping is high: the game stopped re-checking moves that were already right. Less work for your device too, more so the higher your ping.
@@ -1077,9 +1083,4 @@ Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
 Changes
 The "Preparing the game" screen on your first visit in the browser is gone: the login screen works right away, on phones too. The game prepares its graphics in the background, only while you are not touching anything, so menus and typing stay smooth. If you press Play before it is done, the rest finishes on the loading screen.
 Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
-
-### v0.45.2: New technique icons (https://dbzee.eu/news/v0.45.2.html)
-Changes
-Dodon Ray, Double Sunday, Erupting Column and Super Ghost Kamikaze Attack have their own icons now, on the hotbar, in the spell book and on their scrolls.
-Play free on mobile or desktop: https://dbzee.eu
 
