@@ -561,6 +561,30 @@ def build_home_explore():
 
 
 # ── Search landing pages ─────────────────────────────────────────────────
+def glance_html():
+    """Short fact strip: the kind of block answer engines lift verbatim."""
+    facts = [
+        ("Price", "Free"),
+        ("Plays on", "Phone, tablet, PC"),
+        ("Install", "None (browser)"),
+        ("Genre", "Online action RPG (MMORPG)"),
+        ("Races", ", ".join(r["name"] for r in DATA["races"])),
+        ("Techniques", str(len(DATA["spells"]))),
+        ("Status", f"Alpha, v{DATA['generated_for_version']}"),
+        ("Official?", "No, fan made"),
+    ]
+    return '<dl class="glance">' + "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts) + "</dl>"
+
+
+GAME_LD = {
+    "@type": "VideoGame", "name": "DBZee", "url": SITE + "/",
+    "genre": ["MMORPG", "Action RPG"], "isAccessibleForFree": True,
+    "gamePlatform": ["Web browser (phone, tablet, PC)", "Windows"],
+    "applicationCategory": "Game", "playMode": ["MultiPlayer", "CoOp"],
+    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+}
+
+
 def build_landings():
     races = [r["name"] for r in DATA["races"]]
     vals = {
@@ -574,6 +598,11 @@ def build_landings():
         frag = (ROOT / "_data" / "landing" / f"{slug}.html").read_text(encoding="utf-8")
         for k, v in vals.items():
             frag = frag.replace("{" + k + "}", e(v))
+        # Fact strip right under the opening paragraph.
+        frag = re.sub(r'(?s)(<p class="wiki-lede">.*?</p>)', lambda m: m.group(1) + "\n" + glance_html(), frag, count=1)
+        # Question headings with their answer paragraph become FAQPage data.
+        qa = [(html.unescape(re.sub(r"<[^>]+>", "", q)).strip(), plain(a).replace("\n", " "))
+              for q, a in re.findall(r"(?s)<h2>([^<]*\?)</h2>\s*<p>(.*?)</p>", frag)]
         others = "".join(f'<li><a href="/{s}.html">{e(lbl)}</a></li>' for s, _, _, _, _, lbl in LANDINGS if s != slug)
         body = f"""  <section class="page-head">
     <div class="container">
@@ -595,8 +624,11 @@ def build_landings():
         ld = [breadcrumbs(("DBZee", "/"), (label, path)),
               {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc,
                "url": SITE + path, "dateModified": TODAY,
-               "about": {"@type": "VideoGame", "name": "DBZee", "url": SITE + "/",
-                         "genre": ["MMORPG", "Action RPG"], "isAccessibleForFree": True}}]
+               "about": GAME_LD}]
+        if qa:
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage",
+                       "mainEntity": [{"@type": "Question", "name": q,
+                                       "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]})
         out = shell(path, title, desc, body, "", ld, extra_css=("/assets/css/hub.css",))
         (ROOT / f"{slug}.html").write_text(out, encoding="utf-8", newline="\n")
         pages.append((path, "monthly", "0.8"))
@@ -720,17 +752,7 @@ def build_faq():
             qs.append(f'<details class="faq-item" id="{slugify(q)}"{op}><summary>{e(q)}</summary>'
                       f'<div class="faq-a"><p>{e(a)}{more}</p></div></details>')
         blocks.append(f'<h2 class="faq-group-title">{gname}</h2>' + "\n".join(qs))
-    facts = [
-        ("Price", "Free"),
-        ("Plays on", "Phone, tablet, PC"),
-        ("Install", "None (browser)"),
-        ("Genre", "Online action RPG"),
-        ("Races", ", ".join(r["name"] for r in DATA["races"])),
-        ("Techniques", str(len(DATA["spells"]))),
-        ("Status", f"Alpha, v{DATA['generated_for_version']}"),
-        ("Official?", "No, fan made"),
-    ]
-    glance = '<dl class="glance">' + "".join(f"<div><dt>{e(k)}</dt><dd>{e(v)}</dd></div>" for k, v in facts) + "</dl>"
+    glance = glance_html()
     body = f"""  <section class="page-head">
     <div class="container">
       <span class="kicker">FAQ</span>

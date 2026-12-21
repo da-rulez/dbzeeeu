@@ -67,6 +67,14 @@ The news page has every patch note. DBZee is also on Discord, YouTube, TikTok, I
 ## DBZ MMORPG (https://dbzee.eu/dbz-mmorpg.html)
 DBZee is a free DBZ MMORPG: one persistent online world where every fighter you see is another player.
 It is a Dragon Ball MMO made by fans, a Dragonball MMORPG you play in the browser on your phone or PC, with no download.
+Price Free
+Plays on Phone, tablet, PC
+Install None (browser)
+Genre Online action RPG (MMORPG)
+Races Frost Demon, Namekian, Saiyan
+Techniques 71
+Status Alpha, v0.45.2
+Official? No, fan made
 What makes it a Dragon Ball MMORPG
 An MMORPG is more than a fighting game with an online mode. In DBZee you live in the world: you walk it, you level
 your fighter in it, and everything you earn stays with your character between sessions.
@@ -93,6 +101,14 @@ Ball game publisher. It is in alpha: every system is in and being tested, and ne
 ## Online Dragon Ball game (https://dbzee.eu/dragon-ball-online.html)
 Looking for a Dragon Ball online game you can still play? DBZee is a free online Dragon Ball fan game:
 a shared Dragonball online world you play in the browser on your phone or PC, with other players, today.
+Price Free
+Plays on Phone, tablet, PC
+Install None (browser)
+Genre Online action RPG (MMORPG)
+Races Frost Demon, Namekian, Saiyan
+Techniques 71
+Status Alpha, v0.45.2
+Official? No, fan made
 Dragon Ball Online and DBZee are not the same game
 Dragon Ball Online was an official MMO released in Korea. DBZee is a different game: a separate, fan-made online
 Dragon Ball RPG with its own world, its own pixel art and its own systems. It is not a revival or a copy of Dragon Ball
@@ -115,6 +131,14 @@ tested. See patch notes .
 ## Legacy of Goku online (https://dbzee.eu/legacy-of-goku-online.html)
 DBZee is a Legacy of Goku online: the top-down pixel view and ki combat of the Game Boy Advance games,
 grown into an online Dragon Ball Z world you share with other players. Free, in the browser on mobile and desktop.
+Price Free
+Plays on Phone, tablet, PC
+Install None (browser)
+Genre Online action RPG (MMORPG)
+Races Frost Demon, Namekian, Saiyan
+Techniques 71
+Status Alpha, v0.45.2
+Official? No, fan made
 What carries over from Legacy of Goku
 The view. A top-down, three-quarter pixel art world you walk around in, with caves, towns and wilderness.
 The combat. Real-time ki blasts from the hands, charged beams and melee, with enemies that fight back.
@@ -136,6 +160,14 @@ Getting started .
 ## DBZ online (https://dbzee.eu/dbz-online.html)
 Play DBZ online for free: DBZee is a Dragon Ball Z online game that runs in your browser on a phone,
 tablet or PC. No download, no install, other players in the same world.
+Price Free
+Plays on Phone, tablet, PC
+Install None (browser)
+Genre Online action RPG (MMORPG)
+Races Frost Demon, Namekian, Saiyan
+Techniques 71
+Status Alpha, v0.45.2
+Official? No, fan made
 Dragon Ball Z online in three steps
 Open dbzee.eu/play in Chrome, Safari, Edge or Firefox.
 Play as a guest or make an account, then create your fighter: Frost Demon, Namekian or Saiyan.
@@ -158,6 +190,14 @@ alpha with updates most weeks. Questions? See the FAQ .
 ## DBZ fangame (https://dbzee.eu/dbz-fangame.html)
 DBZee is a DBZ fangame you play online with other people: a fan-made Dragon Ball Z game with
 handcrafted pixel art, real-time combat and a shared world. Free on mobile and desktop.
+Price Free
+Plays on Phone, tablet, PC
+Install None (browser)
+Genre Online action RPG (MMORPG)
+Races Frost Demon, Namekian, Saiyan
+Techniques 71
+Status Alpha, v0.45.2
+Official? No, fan made
 A DBZ fan game that is also an online world
 Most Dragon Ball fan games are single player or local versus. DBZee is a Dragon Ball Z fangame built around being
 online: one persistent world, saved characters, parties, guilds, trading and PvP. It started from the Legacy of Goku
