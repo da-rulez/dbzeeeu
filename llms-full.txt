@@ -632,6 +632,15 @@ drop, and recipes let you work the lesser ones together into what a higher tier
 actually asks for. So the loop is: play, salvage what you have replaced, and spend the
 result on the piece you intend to keep. Your Luck is rolled on both
 ends of that loop, on what a break-down yields and on the value an infusion rolls.
+Infusion or crafting?
+They do different jobs. Crafting makes a new item
+from ingredients, and a craft can fail. Infusion never makes anything new: it improves
+one copy you already own, one tier at a time, and the only roll is how large the
+option you picked turns out. Use crafting to get a piece, infusion to make it yours.
+Choosing what to infuse
+Infuse what you expect to keep wearing. Tiers stay on the copy, so a piece you replace next week takes them with it into the salvage bench.
+Stacking the same option over several tiers makes one stat stand out; spreading options gives a rounder piece. Both are valid, and the bench shows each tier's options before you pay.
+A heavily infused piece is worth more to other players too: its history travels with it when traded.
 Nothing is taken before everything is checked. The bench validates
 ownership, the tier and the materials before it consumes anything, so there is no way
 to pay and get nothing.
@@ -697,7 +706,25 @@ sees it. Indoors, nothing.
 Heavier weather can do more than look good: some of it puts a status effect on
 everybody standing in it. Your active effects list tells you when that is happening
 and what it is doing, under its own Weather heading.
-In the world right now: Gale , Heavy Fog , Heavy Snow Storm , Tropical Downpour , Tropical Sun . More arrives with the seasons.
+Every weather in the game
+Weather What it does
+Tropical Sun Clear skies and a light breeze. Full daylight, nothing in the way.
+Tropical Downpour Heavy rain driven at an angle by a strong wind. The sky goes noticeably darker while it lasts.
+Gale The strongest wind in the game, blowing hard from one side. Slightly darker skies.
+Heavy Fog Almost no wind, a thick blanket that dims the whole area and closes in your view.
+Heavy Snow Storm The darkest weather there is. Standing in it gives you Frozen Through : your HP, Ki and Stamina stop regenerating until you get out of the storm or it passes.
+Fighting in a snow storm
+Frozen Through changes how a fight goes. Nothing comes back on its own while you are
+in the storm, so every point of Ki you spend is gone until you leave. Charge before you
+walk in, keep your fights short, and if a fight turns against you, the way out of the
+storm is also the way back to regeneration. Heals and items still work; only natural
+recovery stops.
+Day and night
+On top of the weather the world runs a day and night cycle: one full day takes
+ten minutes , from a blue night through a pink and orange dawn to
+daylight and back. Shadows follow the sun, long in the morning and evening and short at
+noon, and the darkness of the weather adds to the darkness of the hour, so a fog at
+night is the dimmest the world gets.
 It scales to your machine. Particle density follows the weather
 quality setting, and it can be switched off entirely in the options.
 
@@ -801,6 +828,22 @@ Vault Twenty shared slots. Deposit and withdraw by rank; guild-bound items land 
 Wishes What the guild has wished for, and what it is working toward.
 Browser Every guild on the server.
 Admin Rank names, permissions and the message of the day.
+How big a guild can get
+A new guild has room for 10 members . Each +5 member
+slots wish raises the cap by five, up to 50 . When the guild
+is full an invite is refused with a message saying so. If someone turns your invite
+down or lets it expire, you have to wait 30 seconds before inviting them again.
+Wish points and what to spend them on
+Every time your guild holds all seven Dragon Balls long enough to make a wish (see
+Guild war ), it earns one
+wish point . Points are spent in the Wishes tab on one of these:
+Wish Cost Lasts Effect
+Double XP orbs 2 points 24 hours Every experience orb a member picks up counts twice.
++5 member slots 3 points Permanent The member cap goes up by five, to at most 50.
+Guild aura: +5% Ki regen 5 points 7 days Online members regenerate Ki 5% faster.
+Spending is a rank permission like the vault, and a member has to have been in the
+guild for 24 hours before they can spend, so nobody can join, spend the points and
+leave.
 Guild chat
 Its own channel in the chat box, reaching every member wherever they are, other
 maps, inside a locus, in the middle of a match.
@@ -824,6 +867,13 @@ The wish
 Get all seven onto a single guild's pedestals and hold them there .
 The wish does not fire the instant the last ball lands, the guild has to keep them,
 which is the window everyone else has to take one back. Hold it, and the wish is yours.
+The hold lasts ten minutes . The moment the seventh ball lands the
+whole server is told that your guild has all seven and that the wish comes in ten
+minutes unless a ball is taken back, and it is reminded again at five minutes and at
+one minute left. If a ball leaves your pedestals before the end, the server hears that
+the wish was stopped. If you make it, your guild earns a wish point and the seven balls
+scatter back into the world for the next round. What the points buy is on the
+Guilds page.
 Ownership is live. Sell the guild house or disband the guild and any
 ball on its pedestals goes back to the world. There is no parking them somewhere safe.
 
