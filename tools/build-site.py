@@ -100,6 +100,34 @@ ART = {
 PLAY_URL = "https://api.dbzee.eu/play/"
 DISCORD_URL = "https://discord.gg/RCZk2zBAXm"
 
+# Search landing pages: one per phrase cluster people type, each with its own text in _data/landing/<slug>.html.
+# (slug, page title, meta description, kicker, h1, footer link label)
+LANDINGS = [
+    ("dbz-mmorpg", "DBZ MMORPG | DBZee, a Free Dragon Ball MMORPG and Dragonball MMO",
+     "DBZee is a free DBZ MMORPG and Dragon Ball MMO: one online world with guilds, parties, trading, PvP and a "
+     "guild war for the seven Dragon Balls. A DBZ ORPG on mobile and PC.",
+     "Dragon Ball MMORPG", "A free DBZ MMORPG you play in the browser.", "DBZ MMORPG"),
+    ("dragon-ball-online", "Dragon Ball Online Game, Free | DBZee, a Dragonball Online Fan Game",
+     "Want to play Dragon Ball online? DBZee is a free online Dragon Ball fan game with other players, in the "
+     "browser on phone and PC. Not the Korean Dragon Ball Online: a new game.",
+     "Online Dragon Ball", "A free Dragon Ball online game you can play today.", "Online Dragon Ball game"),
+    ("legacy-of-goku-online", "Legacy of Goku Online | DBZee, a Free Online Legacy of Goku Style DBZ Game",
+     "DBZee is a Legacy of Goku online: top-down pixel art and ki combat like the GBA games, in a shared Dragon "
+     "Ball Z world with other players. Free on mobile and desktop.",
+     "Legacy of Goku online", "Legacy of Goku, but online with other players.", "Legacy of Goku online"),
+    ("dbz-online", "DBZ Online | Play Dragon Ball Z Online Free in the Browser | DBZee",
+     "Play DBZ online for free: DBZee is a Dragon Ball Z online game in the browser on phone, tablet and PC. No "
+     "download, other players in the same world.",
+     "Dragon Ball Z online", "Play DBZ online, free, in your browser.", "DBZ online"),
+    ("dbz-fangame", "DBZ Fangame | DBZee, a Free Online Dragon Ball Z Fan Game",
+     "DBZee is a DBZ fangame you play online: a free, fan-made Dragon Ball Z game with pixel art, real-time combat, "
+     "guilds and PvP, on mobile and desktop.",
+     "Dragon Ball Z fan game", "A DBZ fangame built to be played online.", "DBZ fangame"),
+]
+
+FOOTER_TOPICS = ('<span class="footer-topics">' + " &middot; ".join(
+    f'<a href="/{s}.html">{lbl}</a>' for s, _, _, _, _, lbl in LANDINGS) + "</span>")
+
 
 def topic_art(sid, badge=""):
     kind, src = ART.get(sid, ("glyph", "/assets/img/dragon-ball.svg"))
@@ -251,6 +279,7 @@ def shell(path, title, desc, body, active, ld=None, extra_css=(), scripts=(), og
   <div class="container">
     <span>&copy; 2026 DBZee. A free, fan made online ORPG. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; DBZee is not affiliated with or endorsed by them.</span>
     <span><a href="/">Home</a> &middot; <a href="/wiki.html">Guide</a> &middot; <a href="/faq.html">FAQ</a> &middot; <a href="/about.html">About</a> &middot; <a href="/play.html">Play</a> &middot; <a href="/news.html">News</a> &middot; <a href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a></span>
+    {FOOTER_TOPICS}
   </div>
 </footer>
 
@@ -531,6 +560,64 @@ def build_home_explore():
     p.write_text(s, encoding="utf-8", newline="\n")
 
 
+# ── Search landing pages ─────────────────────────────────────────────────
+def build_landings():
+    races = [r["name"] for r in DATA["races"]]
+    vals = {
+        "races": ", ".join(races[:-1]) + " or " + races[-1],
+        "n_races": str(len(races)),
+        "n_tech": str(len(DATA["spells"])),
+        "n_forms": str(len([s for s in DATA["spells"] if s["type"] == "transform"])),
+    }
+    pages, texts = [], []
+    for slug, title, desc, kicker, h1, label in LANDINGS:
+        frag = (ROOT / "_data" / "landing" / f"{slug}.html").read_text(encoding="utf-8")
+        for k, v in vals.items():
+            frag = frag.replace("{" + k + "}", e(v))
+        others = "".join(f'<li><a href="/{s}.html">{e(lbl)}</a></li>' for s, _, _, _, _, lbl in LANDINGS if s != slug)
+        body = f"""  <section class="page-head">
+    <div class="container">
+      <span class="kicker">{e(kicker)}</span>
+      <h1>{e(h1)}</h1>
+    </div>
+  </section>
+
+  <section style="padding-top: 1rem;">
+    <div class="container prose">
+{frag.rstrip()}
+      <h2>More about DBZee</h2>
+      <ul>{others}<li><a href="/faq.html">FAQ</a></li><li><a href="/wiki.html">Player guide</a></li></ul>
+      {CTA}
+    </div>
+    <div class="container">{cta_panel()}</div>
+  </section>"""
+        path = f"/{slug}.html"
+        ld = [breadcrumbs(("DBZee", "/"), (label, path)),
+              {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc,
+               "url": SITE + path, "dateModified": TODAY,
+               "about": {"@type": "VideoGame", "name": "DBZee", "url": SITE + "/",
+                         "genre": ["MMORPG", "Action RPG"], "isAccessibleForFree": True}}]
+        out = shell(path, title, desc, body, "", ld, extra_css=("/assets/css/hub.css",))
+        (ROOT / f"{slug}.html").write_text(out, encoding="utf-8", newline="\n")
+        pages.append((path, "monthly", "0.8"))
+        texts.append((label, path, desc, plain(frag)))
+    return pages, texts
+
+
+def stamp_footer_topics():
+    """The hand-written pages (and the news template) get the same footer topic links as generated ones."""
+    for name in ("index.html", "about.html", "features.html", "play.html", "news.html", "tools/news-template.html"):
+        p = ROOT / name
+        s = p.read_text(encoding="utf-8")
+        s = re.sub(r'\n\s*<span class="footer-topics">.*?</span>', "", s)
+        i = s.find("</footer>")
+        if i < 0:
+            continue
+        j = s.rfind("  </div>", 0, i)
+        s = s[:j] + f"    {FOOTER_TOPICS}\n" + s[j:]
+        p.write_text(s, encoding="utf-8", newline="\n")
+
+
 # ── FAQ ──────────────────────────────────────────────────────────────────
 def faq_items():
     races = [r["name"] for r in DATA["races"]]
@@ -551,18 +638,20 @@ def faq_items():
         ("Is there a Dragon Ball online RPG I can play for free?",
          "Yes. DBZee is a free Dragon Ball online RPG made by fans. You can play it right now in the browser on "
          "mobile or desktop at dbzee.eu, with no install and no account needed to start (Play as guest).",
-         [("Play", "/play.html")]),
-        ("Is DBZee a DBZ MMORPG?",
-         "Yes. DBZee is a free DBZ MMORPG: one persistent online world with other players, parties, guilds, "
-         "trading, open-world PvP zones, PvP arenas and guild wars over the seven Dragon Balls.",
-         [("Guilds", "/guide/guilds.html"), ("Guild war", "/guide/guild-war-dragon-balls.html")]),
+         [("Play", "/play.html"), ("Online Dragon Ball", "/dragon-ball-online.html")]),
+        ("Is DBZee a DBZ MMORPG or a Dragon Ball MMO?",
+         "Yes. DBZee is a free DBZ MMORPG, a Dragonball MMO and DBZ ORPG in one: one persistent online world with "
+         "other players, parties, guilds, trading, open-world PvP zones, PvP arenas and guild wars over the seven "
+         "Dragon Balls.",
+         [("DBZ MMORPG", "/dbz-mmorpg.html"), ("Guild war", "/guide/guild-war-dragon-balls.html")]),
         ("Is there a Legacy of Goku online?",
          "DBZee is a fan-made Legacy of Goku online: the same top-down pixel view and ki combat as the Game Boy "
          "Advance games, in an online Dragon Ball world you share with other players. It is free on mobile and desktop.",
-         [("About", "/about.html")]),
+         [("Legacy of Goku online", "/legacy-of-goku-online.html")]),
         ("Is DBZee the same as Dragon Ball Online?",
          "No. Dragon Ball Online was an official MMO released in Korea. DBZee is a separate, free online Dragon "
-         "Ball fan game that you can play today in the browser on your phone or PC.", []),
+         "Ball fan game that you can play today in the browser on your phone or PC.",
+         [("Online Dragon Ball", "/dragon-ball-online.html")]),
         ("Is DBZee official?",
          "No. DBZee is a free fan game. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; "
          "DBZee is not affiliated with or endorsed by them or by any Dragon Ball game publisher.", []),
@@ -572,7 +661,7 @@ def faq_items():
          "Yes. Open dbzee.eu in the browser on your phone or tablet. DBZee has touch controls (an on-screen "
          "joystick, Jump and Talk buttons and the technique bar) and needs no app store install. On iPhone, "
          "add it to the Home Screen from Safari to play fullscreen.",
-         [("Settings and controls", "/guide/settings-and-controls.html")]),
+         [("DBZ online", "/dbz-online.html"), ("Settings and controls", "/guide/settings-and-controls.html")]),
         ("Do I need to download anything?",
          "No. The browser version needs no install: the first visit downloads about 35 MB and the browser keeps "
          "it. A Windows launcher is also available and plays in the same world.", [("Play", "/play.html")]),
@@ -729,7 +818,7 @@ def build_news():
 
 
 # ── llms.txt, sitemap, robots ────────────────────────────────────────────
-def build_llms(guide_texts, faq, news_entries):
+def build_llms(guide_texts, faq, news_entries, landing_texts=()):
     head = f"""# DBZee
 
 > DBZee is a free, fan-made Dragon Ball Z online action RPG (a DBZ MMORPG and DBZ online fangame) in the
@@ -745,7 +834,7 @@ def build_llms(guide_texts, faq, news_entries):
 - [FAQ]({SITE}/faq.html): short answers (free? mobile? races? transformations? PvP?)
 - [About]({SITE}/about.html): who it is for and the project status
 - [News]({SITE}/news.html): patch notes for every version
-
+{"".join(f"- [{t}]({SITE}{p}): {l}{chr(10)}" for t, p, l, _ in landing_texts)}
 ## Player guide
 """
     guide = "".join(f"- [{t}]({SITE}{p}): {l}\n" for t, p, l, _ in guide_texts)
@@ -768,6 +857,8 @@ def build_llms(guide_texts, faq, news_entries):
     full = [head.split("## Main pages")[0].strip(), "", "## FAQ"]
     for q, a, _ in faq:
         full += [f"### {q}", a, ""]
+    for t, p, l, txt in landing_texts:
+        full += [f"## {t} ({SITE}{p})", txt, ""]
     full.append("## Player guide")
     for t, p, l, txt in guide_texts:
         full += [f"### {t} ({SITE}{p})", txt, ""]
@@ -791,13 +882,16 @@ def build_sitemap(pages):
 
 def main():
     build_home_explore()
+    stamp_footer_topics()
+    lpages, ltexts = build_landings()
     gpages, gtexts = build_guide()
     ipages = build_guide_index(gtexts)
     fpages, faq = build_faq()
     npages, entries = build_news()
-    build_llms(gtexts, faq, entries)
-    build_sitemap(ipages + gpages + fpages + npages)
-    print(f"guide {len(gpages)}, faq 1, news {len(npages)}, sitemap {5 + len(ipages + gpages + fpages + npages)} urls")
+    build_llms(gtexts, faq, entries, ltexts)
+    build_sitemap(lpages + ipages + gpages + fpages + npages)
+    print(f"landing {len(lpages)}, guide {len(gpages)}, faq 1, news {len(npages)}, "
+          f"sitemap {5 + len(lpages + ipages + gpages + fpages + npages)} urls")
 
 
 if __name__ == "__main__":

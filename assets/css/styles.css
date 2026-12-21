@@ -557,6 +557,7 @@ section {
   gap: 1rem;
 }
 .site-footer a { color: var(--text-dim); }
+.site-footer .footer-topics { flex-basis: 100%; font-size: 0.82rem; }
 .site-footer a:hover { color: var(--gold); }
 
 /* ----- Misc accent: the seven balls ----- */
