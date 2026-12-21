@@ -697,6 +697,46 @@ Everything is on your character sheet. Press C and read
 the active effects grid: every buff, debuff and weather effect currently on you, with what
 it is doing spelled out when you hover it.
 
+### Meditation and the Gravity Chamber (https://dbzee.eu/guide/meditation-gravity-chamber.html)
+Sit down, breathe, and let the orbs come to you. Or turn the gravity up
+and make every find count for more.
+Meditating
+Stand still for five seconds out of combat, then press Meditate : R on a
+keyboard, the round button left of Jump on a phone or tablet. Your fighter sits down and
+floats in a calm aura.
+Now and then a meditation find turns up: a few experience orbs at your
+feet. Only you see them and only you can pick them up. The amount shows over your head.
+Sometimes a find is a Windfall : ten times the orbs, shown in gold.
+Nothing is ever found on the very first roll of a session.
+Moving, taking a hit or running out of stamina ends meditation. Meditating itself costs
+a little stamina every second.
+The gravity chamber
+A capsule pod has landed on the Trial Peak beach, northwest of where new fighters start.
+Walk up the ramp into the round chamber and use the console on the counter to set your
+gravity.
+Gravity is yours alone : other players in the chamber are not affected by
+your setting.
+Every level above x1 makes your meditation finds 1% bigger.
+Gravity drains a fixed amount of stamina every second, and the drain climbs faster the
+higher you go. A big stamina pool and fast stamina recovery let you sit under heavier
+gravity for longer.
+The console shows exactly what you lose per second, what you recover, and how long your
+stamina lasts before you are thrown out of meditation.
+While gravity is on, the screen takes a heavy red tint and a badge shows the level and
+how much of your stamina it costs per second.
+Meditation power-ups
+The character window has a Meditation tab with six power-ups of five levels
+each:
+Power-up What it does
+Quickening Finds are rolled more often.
+Clear Sight A better chance that a roll is a find.
+Patience More orbs per find.
+Steady Heart Meditating costs less stamina.
+Windfall More of your finds are Windfalls.
+Heavy Frame Gravity drains less stamina.
+Each level asks for Z Shards and trained stat levels before it unlocks, and costs Zeni and
+materials to learn. The tab shows what the next level needs.
+
 ### Weather and Day/Night (https://dbzee.eu/guide/weather.html)
 Rolled by the server per area, seen by everyone in it at the same time.
 Weather is not decoration on your client, it is part of the world state. Each area
