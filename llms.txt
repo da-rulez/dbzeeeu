@@ -39,6 +39,7 @@
 - [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Collection Log: what it tracks and why this guide stops where the game starts.
 
 ## Recent updates
+- [v0.46.3: Snow, cliffs and craters](https://dbzee.eu/news/v0.46.3.html)
 - [v0.46.2: Jump poses for every body](https://dbzee.eu/news/v0.46.2.html)
 - [v0.46.1: Smoother movement at higher ping](https://dbzee.eu/news/v0.46.1.html)
 - [v0.46.0: Faster loading and smoother first fights in the browser and on phones](https://dbzee.eu/news/v0.46.0.html)
@@ -48,7 +49,6 @@
 - [v0.45.6: Faster loading, solid walls and a round dome house](https://dbzee.eu/news/v0.45.6.html)
 - [v0.45.5: Pinch to zoom, and the dome house fixed on phones](https://dbzee.eu/news/v0.45.5.html)
 - [v0.45.4: A dome house, a cleaner Ki Beam and a room full of books](https://dbzee.eu/news/v0.45.4.html)
-- [v0.45.3: No more waiting at the login screen](https://dbzee.eu/news/v0.45.3.html)
 
 ## Elsewhere
 - itch.io: https://dbzee.itch.io/dbzee

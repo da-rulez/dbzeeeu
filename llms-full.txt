@@ -1199,6 +1199,17 @@ carries which reward. That is the game.
 Content as of game version 0.45.2.
 
 ## Recent updates
+### v0.46.3: Snow, cliffs and craters (https://dbzee.eu/news/v0.46.3.html)
+World
+New look for lying snow: it builds up in soft drifts on open ground and stops a little short of cliff edges, with a natural uneven border instead of a straight line.
+Snow no longer covers a crater. It creeps back into the bowl in patches, and the crater's ring stays visible.
+Cliffs: corners where a diagonal cliff drops two rows at once now use the proper corner piece, so no more corner spike sticking out of a straight side.
+A crater on a cliff edge is one whole crater over the edge, burn included, with no straight cut where the top meets the cliff.
+The darker far side of a crater now fades out toward its ends instead of stopping in a straight line.
+Blast dust only pours over a cliff edge that faces you, so no more bright bar of dust in narrow gaps.
+Dust from a blast now drifts in front of tree shadows instead of being darkened by them.
+Tree shadows over a cliff edge fold at the right spot, so no more hard dark wedges at corners.
+
 ### v0.46.2: Jump poses for every body (https://dbzee.eu/news/v0.46.2.html)
 Characters
 Female Saiyans, Namekians and Frost Demons now have their own jump pose in every direction, in every form. Before, only the front one was drawn and the other directions kept the standing or walking pose in the air.
@@ -1279,10 +1290,5 @@ The Ki Beam (and the Plateau Warlord's beam) no longer looks like a dashed grey 
 Drop shadows under rocks no longer lean and stretch with the sun.
 Cups and jars placed on tables no longer sink into the table tops.
 Your own Ki Bolts no longer light up your character when you shoot north.
-Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
-
-### v0.45.3: No more waiting at the login screen (https://dbzee.eu/news/v0.45.3.html)
-Changes
-The "Preparing the game" screen on your first visit in the browser is gone: the login screen works right away, on phones too. The game prepares its graphics in the background, only while you are not touching anything, so menus and typing stay smooth. If you press Play before it is done, the rest finishes on the loading screen.
 Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
 
