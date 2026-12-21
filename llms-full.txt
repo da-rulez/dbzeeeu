@@ -698,7 +698,7 @@ the active effects grid: every buff, debuff and weather effect currently on you,
 it is doing spelled out when you hover it.
 
 ### Meditation and the Gravity Chamber (https://dbzee.eu/guide/meditation-gravity-chamber.html)
-Sit down, breathe, and let the orbs come to you. Or turn the gravity up
+A small bonus on the side, not a way to train: sit down, breathe, and a few orbs come to you. Or turn the gravity up
 and make every find count for more.
 Meditating
 Stand still for five seconds out of combat, then press Meditate : R on a
@@ -716,7 +716,7 @@ Walk up the ramp into the round chamber and use the console on the counter to se
 gravity.
 Gravity is yours alone : other players in the chamber are not affected by
 your setting.
-Every level above x1 makes your meditation finds 1% bigger.
+Heavier gravity makes your meditation finds bigger: x10 doubles them, x100 triples them.
 Gravity drains a fixed amount of stamina every second, and the drain climbs faster the
 higher you go. A big stamina pool and fast stamina recovery let you sit under heavier
 gravity for longer.
