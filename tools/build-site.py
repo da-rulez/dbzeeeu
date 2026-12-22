@@ -17,7 +17,7 @@ Outputs (generated, commit them):
   sitemap.xml             every page above plus the hand-written ones
 
 Run: python tools/build-site.py   (no dependencies). Run render-news.py first.
-Copy rules: no em dashes in new text; never imply DBZee is official.
+Copy rules: no em dashes in new text; never imply DBZee Online is official.
 """
 import datetime
 import html
@@ -40,41 +40,41 @@ DATA = json.loads((ROOT / "_data" / "wiki.json").read_text(encoding="utf-8"))
 # Guide sections: (fragment id, url slug, drawer group, page title, meta description lead)
 GUIDE = [
     ("start", "getting-started", "Basics", "Getting Started",
-     "How to start playing DBZee: make a fighter, the keys worth knowing, doors and chests."),
+     "How to start playing DBZee Online: make a fighter, the keys worth knowing, doors and chests."),
     ("fighter", "races-stats-transformations", "Basics", "Races, Stats and Transformations",
-     "The races of DBZee (Saiyan, Namekian, Frost Demon), the seven stats, experience orbs, Ki and every transformation from Super Saiyan to Ultimate Power."),
+     "The races of DBZee Online (Saiyan, Namekian, Frost Demon), the seven stats, experience orbs, Ki and every transformation from Super Saiyan to Ultimate Power."),
     ("fighting", "combat", "Basics", "Combat",
-     "How fighting works in DBZee: seven technique slots, five passives, aiming, charging Ki, beam clashes and status effects."),
+     "How fighting works in DBZee Online: seven technique slots, five passives, aiming, charging Ki, beam clashes and status effects."),
     ("settings", "settings-and-controls", "Basics", "Settings and Controls",
-     "DBZee options, key binds, controller support and touch controls for playing on a phone or tablet."),
+     "DBZee Online options, key binds, controller support and touch controls for playing on a phone or tablet."),
     ("loci", "loci-and-objectives", "Systems", "Loci and Objectives",
-     "Loci are DBZee's instanced challenges: objectives, bonus goals and the rewards paid out when you leave."),
+     "Loci are DBZee Online's instanced challenges: objectives, bonus goals and the rewards paid out when you leave."),
     ("crafting", "crafting", "Systems", "Crafting",
-     "Crafting in DBZee: benches, recipes, success chances and what a failed craft costs."),
+     "Crafting in DBZee Online: benches, recipes, success chances and what a failed craft costs."),
     ("infusion", "infusion", "Systems", "Gear Infusion",
-     "Upgrade one piece of gear tier by tier at an Infusion Bench in DBZee, and break down what you outgrew."),
+     "Upgrade one piece of gear tier by tier at an Infusion Bench in DBZee Online, and break down what you outgrew."),
     ("luck", "luck-and-modifiers", "Systems", "Luck and Modifiers",
-     "The quiet stats of DBZee: luck, experience gain, craft bonus and the other modifiers."),
+     "The quiet stats of DBZee Online: luck, experience gain, craft bonus and the other modifiers."),
     ("meditation", "meditation-gravity-chamber", "Systems", "Meditation and the Gravity Chamber",
-     "Meditate in DBZee for passive gains: orb finds, Windfalls, the gravity chamber and six meditation power-ups."),
+     "Meditate in DBZee Online for passive gains: orb finds, Windfalls, the gravity chamber and six meditation power-ups."),
     ("weather", "weather", "Systems", "Weather and Day/Night",
-     "Weather in DBZee is rolled per area by the server and can affect your fight. Every weather in the game."),
+     "Weather in DBZee Online is rolled per area by the server and can affect your fight. Every weather in the game."),
     ("homes", "housing", "Systems", "Player Housing",
-     "Buy a house in DBZee, lock the door and fill it with furniture you earned."),
+     "Buy a house in DBZee Online, lock the door and fill it with furniture you earned."),
     ("minigames", "minigames", "Compete", "Minigames and PvP Arenas",
-     "DBZee minigames: deathmatch, King of the Hill, MOBA lanes, a Dragon Ball hunt, races and tournaments."),
+     "DBZee Online minigames: deathmatch, King of the Hill, MOBA lanes, a Dragon Ball hunt, races and tournaments."),
     ("hosting", "hosting-a-match", "Compete", "Hosting a Match",
-     "Host your own DBZee match or tournament: put up a prize, set the rules and let players sign up."),
+     "Host your own DBZee Online match or tournament: put up a prize, set the rules and let players sign up."),
     ("guilds", "guilds", "Compete", "Guilds",
-     "Guilds in DBZee: roster, ranks, a shared vault, a guild house with Dragon Ball pedestals and guild wishes."),
+     "Guilds in DBZee Online: roster, ranks, a shared vault, a guild house with Dragon Ball pedestals and guild wishes."),
     ("guildwar", "guild-war-dragon-balls", "Compete", "Guild War and the Seven Dragon Balls",
-     "The DBZee endgame: seven Dragon Balls, one guild at a time. Hold all seven on your pedestals and make a wish."),
+     "The DBZee Online endgame: seven Dragon Balls, one guild at a time. Hold all seven on your pedestals and make a wish."),
     ("techniques", "techniques", "Reference", "All Techniques",
-     "Every DBZee technique the Collection Log names: Kamehameha, Final Flash, Special Beam Cannon, Spirit Bomb and more, with Ki cost and cooldown."),
+     "Every DBZee Online technique the Collection Log names: Kamehameha, Final Flash, Special Beam Cannon, Spirit Bomb and more, with Ki cost and cooldown."),
     ("bestiary", "bestiary", "Reference", "Bestiary",
-     "The enemies and bosses of DBZee, from Calibration Drones to the Red Ribbon Army."),
+     "The enemies and bosses of DBZee Online, from Calibration Drones to the Red Ribbon Army."),
     ("collection", "collection-log", "Reference", "Collection Log",
-     "The DBZee Collection Log: what it tracks and why this guide stops where the game starts."),
+     "The DBZee Online Collection Log: what it tracks and why this guide stops where the game starts."),
 ]
 SLUG = {g[0]: g[1] for g in GUIDE}
 META = {g[0]: g for g in GUIDE}
@@ -106,24 +106,24 @@ DISCORD_URL = "https://discord.gg/RCZk2zBAXm"
 # Search landing pages: one per phrase cluster people type, each with its own text in _data/landing/<slug>.html.
 # (slug, page title, meta description, kicker, h1, footer link label)
 LANDINGS = [
-    ("dbz-mmorpg", "DBZ MMORPG | DBZee, a Free Dragon Ball MMORPG and Dragonball MMO",
-     "DBZee is a free DBZ MMORPG and Dragon Ball MMO: one online world with guilds, parties, trading, PvP and a "
+    ("dbz-mmorpg", "DBZ MMORPG | DBZee Online, a Free Dragon Ball MMORPG and Dragonball MMO",
+     "DBZee Online is a free DBZ MMORPG and Dragon Ball MMO: one online world with guilds, parties, trading, PvP and a "
      "guild war for the seven Dragon Balls. A DBZ ORPG on mobile and PC.",
      "Dragon Ball MMORPG", "A free DBZ MMORPG you play in the browser.", "DBZ MMORPG"),
-    ("dragon-ball-online", "Dragon Ball Online Game, Free | DBZee, a Dragonball Online Fan Game",
-     "Want to play Dragon Ball online? DBZee is a free online Dragon Ball fan game with other players, in the "
+    ("dragon-ball-online", "Dragon Ball Online Game, Free | DBZee Online, a Dragonball Online Fan Game",
+     "Want to play Dragon Ball online? DBZee Online is a free online Dragon Ball fan game with other players, in the "
      "browser on phone and PC. Not the Korean Dragon Ball Online: a new game.",
      "Online Dragon Ball", "A free Dragon Ball online game you can play today.", "Online Dragon Ball game"),
-    ("legacy-of-goku-online", "Legacy of Goku Online | DBZee, a Free Online Legacy of Goku Style DBZ Game",
-     "DBZee is a Legacy of Goku online: top-down pixel art and ki combat like the GBA games, in a shared Dragon "
+    ("legacy-of-goku-online", "Legacy of Goku Online | DBZee Online, a Free Online Legacy of Goku Style DBZ Game",
+     "DBZee Online is a Legacy of Goku online: top-down pixel art and ki combat like the GBA games, in a shared Dragon "
      "Ball Z world with other players. Free on mobile and desktop.",
      "Legacy of Goku online", "Legacy of Goku, but online with other players.", "Legacy of Goku online"),
-    ("dbz-online", "DBZ Online | Play Dragon Ball Z Online Free in the Browser | DBZee",
-     "Play DBZ online for free: DBZee is a Dragon Ball Z online game in the browser on phone, tablet and PC. No "
+    ("dbz-online", "DBZ Online | Play Dragon Ball Z Online Free in the Browser | DBZee Online",
+     "Play DBZ online for free: DBZee Online is a Dragon Ball Z online game in the browser on phone, tablet and PC. No "
      "download, other players in the same world.",
      "Dragon Ball Z online", "Play DBZ online, free, in your browser.", "DBZ online"),
-    ("dbz-fangame", "DBZ Fangame | DBZee, a Free Online Dragon Ball Z Fan Game",
-     "DBZee is a DBZ fangame you play online: a free, fan-made Dragon Ball Z game with pixel art, real-time combat, "
+    ("dbz-fangame", "DBZ Fangame | DBZee Online, a Free Online Dragon Ball Z Fan Game",
+     "DBZee Online is a DBZ fangame you play online: a free, fan-made Dragon Ball Z game with pixel art, real-time combat, "
      "guilds and PvP, on mobile and desktop.",
      "Dragon Ball Z fan game", "A DBZ fangame built to be played online.", "DBZ fangame"),
 ]
@@ -156,7 +156,7 @@ def topic_card(sid, text=None, badge=""):
 
 
 def cta_panel(title="Ready to power up?",
-              text="DBZee is a free DBZ online fangame: a Legacy of Goku online you play with other people. "
+              text="DBZee Online is a free DBZ online fangame: a Legacy of Goku online you play with other people. "
                    "No install, straight in the browser on your phone, tablet or PC."):
     return f"""<div class="cta-panel">
         <h2>{e(title)}</h2>
@@ -243,7 +243,7 @@ def shell(path, title, desc, body, active, ld=None, extra_css=(), scripts=(), og
   <meta name="description" content="{d}">
   <link rel="canonical" href="{url}">
   <meta name="theme-color" content="#0b0d18">
-  <meta property="og:site_name" content="DBZee">
+  <meta property="og:site_name" content="DBZee Online">
   <meta property="og:type" content="{og_type}">
   <meta property="og:url" content="{url}">
   <meta property="og:title" content="{t}">
@@ -265,7 +265,7 @@ def shell(path, title, desc, body, active, ld=None, extra_css=(), scripts=(), og
 <header class="site-header">
   <div class="container">
     <a class="brand" href="/">
-      <img class="brand-logo" src="/assets/img/logo_header.png" alt="DBZee">
+      <img class="brand-logo" src="/assets/img/logo_header.png" alt="DBZee Online">
     </a>
     <button class="nav-toggle" aria-label="Menu" aria-expanded="false">&#9776;</button>
     <nav class="nav">
@@ -280,7 +280,7 @@ def shell(path, title, desc, body, active, ld=None, extra_css=(), scripts=(), og
 
 <footer class="site-footer">
   <div class="container">
-    <span>&copy; 2026 DBZee. A free, fan made online ORPG. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; DBZee is not affiliated with or endorsed by them.</span>
+    <span>&copy; 2026 DBZee Online. A free, fan made online ORPG. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; DBZee Online is not affiliated with or endorsed by them.</span>
     <span><a href="/">Home</a> &middot; <a href="/wiki.html">Guide</a> &middot; <a href="/faq.html">FAQ</a> &middot; <a href="/about.html">About</a> &middot; <a href="/play.html">Play</a> &middot; <a href="/news.html">News</a> &middot; <a href="https://discord.gg/RCZk2zBAXm" target="_blank" rel="noopener">Discord</a></span>
     {FOOTER_TOPICS}
   </div>
@@ -300,7 +300,7 @@ def breadcrumbs(*crumbs):
     }
 
 
-CTA = (f'<p class="wiki-meta-line">DBZee is a free DBZ online fangame, a Legacy of Goku online '
+CTA = (f'<p class="wiki-meta-line">DBZee Online is a free DBZ online fangame, a Legacy of Goku online '
        f'you can play with other people. {TAGLINE}: <a href="/play.html">dbzee.eu/play</a>.</p>')
 
 
@@ -448,7 +448,7 @@ def build_guide():
                    (f"/guide/{next_l[1]}.html", next_l[3]) if next_l else None)
         body = f"""  <section class="page-head">
     <div class="container">
-      <span class="kicker">DBZee guide &middot; {e(grp)}</span>
+      <span class="kicker">DBZee Online guide &middot; {e(grp)}</span>
       <h1>{e(title)}</h1>
       <p class="section-sub" style="margin-top:1rem;">{e(lead)}</p>
     </div>
@@ -469,12 +469,12 @@ def build_guide():
     <div class="container">{cta_panel()}</div>
   </section>"""
         path = f"/guide/{slug}.html"
-        ptitle = f"{title} | DBZee Guide, a Free DBZ Online Fan Game"
-        ld = [breadcrumbs(("DBZee", "/"), ("Guide", "/wiki.html"), (title, path)),
-              {"@context": "https://schema.org", "@type": "Article", "headline": f"DBZee guide: {title}",
+        ptitle = f"{title} | DBZee Online Guide, a Free DBZ Online Fan Game"
+        ld = [breadcrumbs(("DBZee Online", "/"), ("Guide", "/wiki.html"), (title, path)),
+              {"@context": "https://schema.org", "@type": "Article", "headline": f"DBZee Online guide: {title}",
                "description": lead, "url": SITE + path, "dateModified": TODAY,
-               "about": {"@type": "VideoGame", "name": "DBZee", "url": SITE + "/"},
-               "publisher": {"@type": "Organization", "name": "DBZee", "url": SITE + "/"}}]
+               "about": {"@type": "VideoGame", "name": "DBZee Online", "url": SITE + "/"},
+               "publisher": {"@type": "Organization", "name": "DBZee Online", "url": SITE + "/"}}]
         out = shell(path, ptitle, clip(lead + " " + TAGLINE + "."), body, "Guide", ld,
                     extra_css=("/assets/css/wiki.css", "/assets/css/hub.css"), scripts=("/assets/js/guide.js",), og_type="article")
         (ROOT / "guide").mkdir(exist_ok=True)
@@ -498,7 +498,7 @@ def build_guide_index(texts):
       <span class="kicker">Guide</span>
       <h1>How everything works.</h1>
       <p class="section-sub" style="margin-top:1rem;">
-        The player guide of DBZee, a free DBZ online fan game. Pick a topic. What you unlock
+        The player guide of DBZee Online, a free DBZ online fan game. Pick a topic. What you unlock
         by playing stays where it belongs: in the game.
       </p>
       <div class="btn-row" style="justify-content:center;">
@@ -524,13 +524,13 @@ def build_guide_index(texts):
     if (map[h]) location.replace('/guide/' + map[h] + '.html');
   }})();
   </script>"""
-    ld = [breadcrumbs(("DBZee", "/"), ("Guide", "/wiki.html")),
-          {"@context": "https://schema.org", "@type": "ItemList", "name": "DBZee player guide",
+    ld = [breadcrumbs(("DBZee Online", "/"), ("Guide", "/wiki.html")),
+          {"@context": "https://schema.org", "@type": "ItemList", "name": "DBZee Online player guide",
            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": g[3],
                                 "url": f"{SITE}/guide/{g[1]}.html"} for i, g in enumerate(GUIDE)]}]
-    desc = ("The player guide of DBZee, a free DBZ online fan game: races and transformations, combat, "
+    desc = ("The player guide of DBZee Online, a free DBZ online fan game: races and transformations, combat, "
             "every technique, loci, crafting, infusion, guilds and the Dragon Ball guild war.")
-    out = shell("/wiki.html", "Player Guide | DBZee, a Free DBZ Online Fan Game", desc, body, "Guide", ld,
+    out = shell("/wiki.html", "Player Guide | DBZee Online, a Free DBZ Online Fan Game", desc, body, "Guide", ld,
                 extra_css=("/assets/css/hub.css",))
     (ROOT / "wiki.html").write_text(out, encoding="utf-8", newline="\n")
     return [("/wiki.html", "weekly", "0.8")]
@@ -580,7 +580,7 @@ def glance_html():
 
 
 GAME_LD = {
-    "@type": "VideoGame", "name": "DBZee", "url": SITE + "/",
+    "@type": "VideoGame", "name": "DBZee Online", "url": SITE + "/",
     "genre": ["MMORPG", "Action RPG"], "isAccessibleForFree": True,
     "gamePlatform": ["Web browser (phone, tablet, PC)", "Windows"],
     "applicationCategory": "Game", "playMode": ["MultiPlayer", "CoOp"],
@@ -617,14 +617,14 @@ def build_landings():
   <section style="padding-top: 1rem;">
     <div class="container prose">
 {frag.rstrip()}
-      <h2>More about DBZee</h2>
+      <h2>More about DBZee Online</h2>
       <ul>{others}<li><a href="/faq.html">FAQ</a></li><li><a href="/wiki.html">Player guide</a></li></ul>
       {CTA}
     </div>
     <div class="container">{cta_panel()}</div>
   </section>"""
         path = f"/{slug}.html"
-        ld = [breadcrumbs(("DBZee", "/"), (label, path)),
+        ld = [breadcrumbs(("DBZee Online", "/"), (label, path)),
               {"@context": "https://schema.org", "@type": "WebPage", "name": title, "description": desc,
                "url": SITE + path, "dateModified": TODAY,
                "about": GAME_LD}]
@@ -664,46 +664,46 @@ def faq_items():
         return ", ".join(xs[:-1]) + " and " + xs[-1] if len(xs) > 1 else "".join(xs)
 
     return [
-        ("What is DBZee?",
-         "DBZee is a free, fan-made Dragon Ball Z online action RPG. You make a fighter, learn ki techniques, "
+        ("What is DBZee Online?",
+         "DBZee Online is a free, fan-made Dragon Ball Z online action RPG. You make a fighter, learn ki techniques, "
          "transform, join a guild and fight for the seven Dragon Balls in one shared online world. It plays like "
          "the Legacy of Goku games (top-down pixel art, ki blasts, real-time combat) but with other players. "
          "It runs in the browser on phones, tablets and PCs, and there is a Windows launcher.",
          [("Features", "/features.html"), ("About", "/about.html")]),
         ("Is there a Dragon Ball online RPG I can play for free?",
-         "Yes. DBZee is a free Dragon Ball online RPG made by fans. You can play it right now in the browser on "
+         "Yes. DBZee Online is a free Dragon Ball online RPG made by fans. You can play it right now in the browser on "
          "mobile or desktop at dbzee.eu, with no install and no account needed to start (Play as guest).",
          [("Play", "/play.html"), ("Online Dragon Ball", "/dragon-ball-online.html")]),
-        ("Is DBZee a DBZ MMORPG or a Dragon Ball MMO?",
-         "Yes. DBZee is a free DBZ MMORPG, a Dragonball MMO and DBZ ORPG in one: one persistent online world with "
+        ("Is DBZee Online a DBZ MMORPG or a Dragon Ball MMO?",
+         "Yes. DBZee Online is a free DBZ MMORPG, a Dragonball MMO and DBZ ORPG in one: one persistent online world with "
          "other players, parties, guilds, trading, open-world PvP zones, PvP arenas and guild wars over the seven "
          "Dragon Balls.",
          [("DBZ MMORPG", "/dbz-mmorpg.html"), ("Guild war", "/guide/guild-war-dragon-balls.html")]),
         ("Is there a Legacy of Goku online?",
-         "DBZee is a fan-made Legacy of Goku online: the same top-down pixel view and ki combat as the Game Boy "
+         "DBZee Online is a fan-made Legacy of Goku online: the same top-down pixel view and ki combat as the Game Boy "
          "Advance games, in an online Dragon Ball world you share with other players. It is free on mobile and desktop.",
          [("Legacy of Goku online", "/legacy-of-goku-online.html")]),
-        ("Is DBZee the same as Dragon Ball Online?",
-         "No. Dragon Ball Online was an official MMO released in Korea. DBZee is a separate, free online Dragon "
+        ("Is DBZee Online the same as Dragon Ball Online?",
+         "No. Dragon Ball Online was an official MMO released in Korea. DBZee Online is a separate, free online Dragon "
          "Ball fan game that you can play today in the browser on your phone or PC.",
          [("Online Dragon Ball", "/dragon-ball-online.html")]),
-        ("Is DBZee official?",
-         "No. DBZee is a free fan game. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; "
-         "DBZee is not affiliated with or endorsed by them or by any Dragon Ball game publisher.", []),
-        ("Is DBZee free to play?",
-         "Yes. DBZee is free to play in the browser and with the Windows launcher.", [("Play", "/play.html")]),
+        ("Is DBZee Online official?",
+         "No. DBZee Online is a free fan game. Dragon Ball belongs to Bird Studio, Shueisha and Toei Animation; "
+         "DBZee Online is not affiliated with or endorsed by them or by any Dragon Ball game publisher.", []),
+        ("Is DBZee Online free to play?",
+         "Yes. DBZee Online is free to play in the browser and with the Windows launcher.", [("Play", "/play.html")]),
         ("Can I play a DBZ game online on my phone?",
-         "Yes. Open dbzee.eu in the browser on your phone or tablet. DBZee has touch controls (an on-screen "
+         "Yes. Open dbzee.eu in the browser on your phone or tablet. DBZee Online has touch controls (an on-screen "
          "joystick, Jump and Talk buttons and the technique bar) and needs no app store install. On iPhone, "
          "add it to the Home Screen from Safari to play fullscreen.",
          [("DBZ online", "/dbz-online.html"), ("Settings and controls", "/guide/settings-and-controls.html")]),
         ("Do I need to download anything?",
          "No. The browser version needs no install: the first visit downloads about 35 MB and the browser keeps "
          "it. A Windows launcher is also available and plays in the same world.", [("Play", "/play.html")]),
-        ("Which races can I play in DBZee?",
+        ("Which races can I play in DBZee Online?",
          f"There are {len(races)} playable races: {and_list(races)}. Each has its own bodies, hairstyles and "
          "transformation path.", [("Races and transformations", "/guide/races-stats-transformations.html")]),
-        ("Which transformations are in DBZee?",
+        ("Which transformations are in DBZee Online?",
          f"The current transformations are {and_list(forms)}. A transformation is a technique you slot and "
          "cast; it drains Ki while active and you revert when Ki runs out.",
          [("Races and transformations", "/guide/races-stats-transformations.html")]),
@@ -711,37 +711,37 @@ def faq_items():
          f"The guide lists {n_tech} techniques, including Kamehameha, Final Flash, Special Beam Cannon, "
          "Big Bang Attack, Spirit Bomb, Death Ball and Instant Transmission, with more hidden in the Collection Log.",
          [("All techniques", "/guide/techniques.html")]),
-        ("How do you level up in DBZee?",
+        ("How do you level up in DBZee Online?",
          "There is no global level. Enemies drop experience orbs, and you spend them on the stat you want, one of "
          "seven. Power Level is the total you have spent, shown so other players can size you up.",
          [("Your fighter", "/guide/races-stats-transformations.html")]),
-        ("Does DBZee have PvP?",
+        ("Does DBZee Online have PvP?",
          "Yes. There are PvP zones in the world and a minigame menu with deathmatch, King of the Hill, MOBA-style "
          "lanes, a Dragon Ball hunt, races and single-elimination tournaments.",
          [("Minigames", "/guide/minigames.html")]),
         ("Can you collect the seven Dragon Balls and make a wish?",
          "Yes. Guilds fight over the seven Dragon Balls. Hold all seven on your guild's pedestals for ten minutes "
          "straight and your guild gets a wish.", [("Guild war", "/guide/guild-war-dragon-balls.html")]),
-        ("Can I play DBZee with a controller?",
+        ("Can I play DBZee Online with a controller?",
          "Yes. On PC you can play with keyboard or a controller, and every key can be rebound in the options.",
          [("Settings and controls", "/guide/settings-and-controls.html")]),
-        ("What do I need to run DBZee?",
+        ("What do I need to run DBZee Online?",
          "Any recent Chrome, Edge, Firefox or Safari on a desktop, phone or tablet, or Windows 10 or newer for "
          "the launcher. Integrated graphics are fine and about 2 GB of free memory is enough. The game is fully "
          "online, so it needs a stable connection.", [("Play", "/play.html")]),
-        ("Is DBZee finished?",
-         f"DBZee is in alpha: every system is in and being tested, accounts may still be wiped, and new "
+        ("Is DBZee Online finished?",
+         f"DBZee Online is in alpha: every system is in and being tested, accounts may still be wiped, and new "
          f"techniques and fixes ship most weeks. This page was built for game version {ver}.",
          [("Patch notes", "/news.html")]),
-        ("Where can I follow DBZee?",
-         "The news page has every patch note. DBZee is also on Discord, YouTube, TikTok, Instagram, X, Bluesky, "
+        ("Where can I follow DBZee Online?",
+         "The news page has every patch note. DBZee Online is also on Discord, YouTube, TikTok, Instagram, X, Bluesky, "
          "itch.io, Game Jolt and IndieDB.", [("News", "/news.html")]),
     ]
 
 
 def build_faq():
     items = faq_items()
-    groups = [("About DBZee", range(0, 6)), ("Playing", range(6, 9)), ("Your fighter", range(9, 13)),
+    groups = [("About DBZee Online", range(0, 6)), ("Playing", range(6, 9)), ("Your fighter", range(9, 13)),
               ("PvP, Dragon Balls and more", range(13, len(items)))]
     blocks = []
     for gname, idx in groups:
@@ -759,8 +759,8 @@ def build_faq():
     body = f"""  <section class="page-head">
     <div class="container">
       <span class="kicker">FAQ</span>
-      <h1>DBZee questions, answered.</h1>
-      <p class="section-sub" style="margin-top:1rem;">DBZee is a free DBZ online fangame and Dragon Ball MMORPG
+      <h1>DBZee Online questions, answered.</h1>
+      <p class="section-sub" style="margin-top:1rem;">DBZee Online is a free DBZ online fangame and Dragon Ball MMORPG
       you play in the browser on mobile or desktop. Here is what people ask about it.</p>
     </div>
   </section>
@@ -780,12 +780,12 @@ def build_faq():
   (function () {{ var d = location.hash && document.getElementById(location.hash.slice(1));
     if (d && d.tagName === 'DETAILS') d.open = true; }})();
   </script>"""
-    ld = [breadcrumbs(("DBZee", "/"), ("FAQ", "/faq.html")),
+    ld = [breadcrumbs(("DBZee Online", "/"), ("FAQ", "/faq.html")),
           {"@context": "https://schema.org", "@type": "FAQPage", "dateModified": TODAY,
            "mainEntity": [{"@type": "Question", "name": q,
                            "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a, _ in items]}]
-    out = shell("/faq.html", "DBZee FAQ | Free DBZ Online Fan Game and Dragon Ball MMORPG",
-                "Answers about DBZee, a free DBZ online fangame and Dragon Ball MMORPG: is it free, can I play on "
+    out = shell("/faq.html", "DBZee Online FAQ | Free DBZ Online Fan Game and Dragon Ball MMORPG",
+                "Answers about DBZee Online, a free DBZ online fangame and Dragon Ball MMORPG: is it free, can I play on "
                 "my phone, races, transformations, PvP, Dragon Balls and Legacy of Goku online.",
                 body, "FAQ", ld, extra_css=("/assets/css/hub.css",))
     (ROOT / "faq.html").write_text(out, encoding="utf-8", newline="\n")
@@ -809,7 +809,7 @@ def build_news():
                    (f"/news/v{newer['version']}.html", f"v{newer['version']}: {render_news.normalise(newer['title'])}") if newer else None)
         body = f"""  <section class="page-head">
     <div class="container">
-      <span class="kicker">DBZee update &middot; v{e(ver)} &middot; {e(en.get("tag", "Patch"))}</span>
+      <span class="kicker">DBZee Online update &middot; v{e(ver)} &middot; {e(en.get("tag", "Patch"))}</span>
       <h1>{render_news.inline(en["title"])}</h1>
     </div>
   </section>
@@ -827,12 +827,12 @@ def build_news():
       {cta_panel()}
     </div>
   </section>"""
-        ptitle = f"DBZee v{ver}: {title} | DBZ Online Fan Game Update"
-        desc = clip(f"DBZee v{ver}: {text}")
-        ld = [breadcrumbs(("DBZee", "/"), ("News", "/news.html"), (f"v{ver}", path)),
-              {"@context": "https://schema.org", "@type": "Article", "headline": clip(f"DBZee v{ver}: {title}", 110),
-               "url": SITE + path, "about": {"@type": "VideoGame", "name": "DBZee", "url": SITE + "/"},
-               "publisher": {"@type": "Organization", "name": "DBZee", "url": SITE + "/"}}]
+        ptitle = f"DBZee Online v{ver}: {title} | DBZ Online Fan Game Update"
+        desc = clip(f"DBZee Online v{ver}: {text}")
+        ld = [breadcrumbs(("DBZee Online", "/"), ("News", "/news.html"), (f"v{ver}", path)),
+              {"@context": "https://schema.org", "@type": "Article", "headline": clip(f"DBZee Online v{ver}: {title}", 110),
+               "url": SITE + path, "about": {"@type": "VideoGame", "name": "DBZee Online", "url": SITE + "/"},
+               "publisher": {"@type": "Organization", "name": "DBZee Online", "url": SITE + "/"}}]
         out = shell(path, ptitle, desc, body, "News", ld, extra_css=("/assets/css/hub.css",), og_type="article")
         (ROOT / "news" / f"v{ver}.html").write_text(out, encoding="utf-8", newline="\n")
         pages.append((path, "yearly", "0.4"))
@@ -844,16 +844,16 @@ def build_news():
 
 # ── llms.txt, sitemap, robots ────────────────────────────────────────────
 def build_llms(guide_texts, faq, news_entries, landing_texts=()):
-    head = f"""# DBZee
+    head = f"""# DBZee Online
 
-> DBZee is a free, fan-made Dragon Ball Z online action RPG (a DBZ MMORPG and DBZ online fangame) in the
+> DBZee Online is a free, fan-made Dragon Ball Z online action RPG (a DBZ MMORPG and DBZ online fangame) in the
 > spirit of Legacy of Goku. Top-down pixel art, real-time ki combat, transformations, guilds and guild wars
 > for the seven Dragon Balls, in one shared online world. Plays in the browser on phones, tablets and PCs with
 > no install, plus a Windows launcher. Not affiliated with Bird Studio, Shueisha, Toei Animation or any
 > Dragon Ball publisher. Status: alpha, updated most weeks. Website: {SITE}/
 
 ## Main pages
-- [Home]({SITE}/): what DBZee is
+- [Home]({SITE}/): what DBZee Online is
 - [Play]({SITE}/play.html): play free in the browser or download the Windows launcher
 - [Features]({SITE}/features.html): every system in the game
 - [FAQ]({SITE}/faq.html): short answers (free? mobile? races? transformations? PvP?)
