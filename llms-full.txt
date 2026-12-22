@@ -1252,6 +1252,27 @@ carries which reward. That is the game.
 Content as of game version 0.47.0.
 
 ## Recent updates
+### v0.48.0: Compete, leaderboards and weather effects (https://dbzee.eu/news/v0.48.0.html)
+Compete menu
+The Minigames menu is now called Compete (M). Mini games, tournaments, results and leaderboards live there.
+New Power Level leaderboard: every character ranked by Power Level.
+Rating leaderboards per mode: Free-for-All, Tournament, King of the Hill, Dragon Ball Hunt, Base Assault and Race each have their own board. Zeni Scramble ranks your best haul.
+Every board shows the top 100, the top three on a podium in their own looks, and your own rank under it.
+After a rated match
+The result screen now shows your new rating, how much you won or lost, and your name sliding up or down the ranking to its new place.
+A winning team now stands together on one podium.
+Weather
+Tropical Downpour gives you Soaked: stamina comes back at half speed while you stand in the rain.
+Gale gives you Headwind: you move 15% slower while it blows.
+Gear can protect you: the Stylish and Becalming Jacket removes Headwind as well as the snow storm's Frozen Through.
+Fixes from player feedback
+Character creation has its own, quieter music under the scientists' talking.
+The confirm button in character creation lights up clearly when you hover it.
+Two trees standing on the same row no longer draw striped through each other.
+Name
+The game is now called DBZee Online in the login screen, loading screen and browser page.
+Play free on mobile or desktop: dbzee.eu
+
 ### v0.47.0: Gravity chamber and meditation (https://dbzee.eu/news/v0.47.0.html)
 Meditation
 New: meditate for passive gains. Stand still for 5 seconds out of combat and press Meditate (R on keyboard, the round button left of Jump on phones). Your character sits down and floats in a calm aura.
@@ -1338,17 +1359,5 @@ Logging in is much faster on phones and slower computers. The game no longer wai
 You are no longer sent back to the login screen with "the map did not finish loading" while the game is still preparing.
 Room walls can no longer be jumped over, also not from a bookcase. You can no longer get out of the test room, and no cups or books stand on top of its walls.
 The dome house blocks you along its round base instead of a square box, so you can walk right past it.
-Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
-
-### v0.45.5: Pinch to zoom, and the dome house fixed on phones (https://dbzee.eu/news/v0.45.5.html)
-New
-Pinch with two fingers on the game view to zoom in and out on phones and tablets. Menus, the joystick, the technique buttons and the rest of the HUD never zoom.
-Fixes
-The warp pads' glowing gates are back in the browser version, and no longer cut off along a straight line at the bottom.
-The warp pads are as bright in the browser as on desktop.
-The dome house's door works from any side of the doorway, also when you slide along the wall into it.
-Standing beside the dome house no longer puts you behind it; only standing behind it does.
-The dome house's shadow along its base is now visible.
-The cups and jars in the test room now show up.
 Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
 
