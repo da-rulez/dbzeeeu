@@ -749,8 +749,8 @@ and what it is doing, under its own Weather heading.
 Every weather in the game
 Weather What it does
 Tropical Sun Clear skies and a light breeze. Full daylight, nothing in the way.
-Tropical Downpour Heavy rain driven at an angle by a strong wind. The sky goes noticeably darker while it lasts.
-Gale The strongest wind in the game, blowing hard from one side. Slightly darker skies.
+Tropical Downpour Heavy rain driven at an angle by a strong wind. The sky goes noticeably darker while it lasts. Standing in it gives you Soaked : your Stamina comes back at half speed until you are out of the rain.
+Gale The strongest wind in the game, blowing hard from one side. Slightly darker skies. Standing in it gives you Headwind : you move 15% slower while it blows.
 Heavy Fog Almost no wind, a thick blanket that dims the whole area and closes in your view.
 Heavy Snow Storm The darkest weather there is. Standing in it gives you Frozen Through : your HP, Ki and Stamina stop regenerating until you get out of the storm or it passes.
 Fighting in a snow storm
@@ -759,6 +759,11 @@ in the storm, so every point of Ki you spend is gone until you leave. Charge bef
 walk in, keep your fights short, and if a fight turns against you, the way out of the
 storm is also the way back to regeneration. Heals and items still work; only natural
 recovery stops.
+Gear against the weather
+Some gear shrugs off a weather effect for as long as you wear it. The Stylish and
+Becalming Jacket removes Frozen Through and Headwind the moment you put it on, so a snow
+storm or a gale costs you nothing. Nothing protects against Soaked yet. Check an item's
+description for the effects it blocks.
 Day and night
 On top of the weather the world runs a day and night cycle: one full day takes
 ten minutes , from a blue night through a pink and orange dawn to
@@ -793,7 +798,7 @@ bag, it can be traded, and it can sit in a guild vault waiting for someone with 
 house to put it up.
 
 ### Minigames and PvP Arenas (https://dbzee.eu/guide/minigames.html)
-Queue from the M menu. Your character walks in; the match decides what carries.
+Queue from the Compete menu (M). Your character walks in; the match decides what carries.
 Dropping out of a live match is an instant forfeit, and your next login puts you at your
 latest spot on the map you joined from. If the server restarts before a match pays out, your entry fee comes back.
 The modes
@@ -823,7 +828,15 @@ Everything a match does to your fighter is undone on the way out. Nothing you bu
 equip or lose inside a match follows you back into the world.
 Rating
 Each mode keeps its own rating, so being frightening in the tournament bracket says
-nothing about your racing. Leaderboards show the fighter, not just the name.
+nothing about your racing. Win and your rating goes up; lose and it drops. When a rated
+match ends, the result screen shows your new rating and slides your name up or down the
+ranking to its new place.
+Leaderboards
+The Leaderboards tab of the Compete menu has one board per mode, plus a
+Power Level board that ranks every character by Power Level. Each board
+shows the top 100 with the top three on a podium in their own looks, and your own rank
+under it even when you are outside the top 100. Boards refresh every few minutes, not
+live.
 
 ### Hosting a Match (https://dbzee.eu/guide/hosting-a-match.html)
 Put up a prize, set the rules, and let people sign up.
