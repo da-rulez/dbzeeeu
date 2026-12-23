@@ -40,6 +40,7 @@
 - [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Online Collection Log: what it tracks and why this guide stops where the game starts.
 
 ## Recent updates
+- [v0.48.1: Sound and music](https://dbzee.eu/news/v0.48.1.html)
 - [v0.48.0: Compete, leaderboards and weather effects](https://dbzee.eu/news/v0.48.0.html)
 - [v0.47.0: Gravity chamber and meditation](https://dbzee.eu/news/v0.47.0.html)
 - [v0.46.3: Snow, cliffs and craters](https://dbzee.eu/news/v0.46.3.html)
@@ -49,7 +50,6 @@
 - [v0.45.9: Hair lines up in every portrait and menu](https://dbzee.eu/news/v0.45.9.html)
 - [v0.45.8: Hair, beards and gear in the jump pose](https://dbzee.eu/news/v0.45.8.html)
 - [v0.45.7: Beams go where you face, tails and outlines fixed](https://dbzee.eu/news/v0.45.7.html)
-- [v0.45.6: Faster loading, solid walls and a round dome house](https://dbzee.eu/news/v0.45.6.html)
 
 ## Elsewhere
 - itch.io: https://dbzee.itch.io/dbzee
