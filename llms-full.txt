@@ -1252,6 +1252,30 @@ carries which reward. That is the game.
 Content as of game version 0.48.0.
 
 ## Recent updates
+### v0.48.3: Performance and safety (https://dbzee.eu/news/v0.48.3.html)
+A big round of work under the hood. Nothing changes in balance or looks, but the game should feel smoother and your progress is better protected. The numbers come from our own test runs, so yours may differ.
+Faster
+Fights with a lot of players run smoother: with 40 players in one place the server does about 15% more updates per second.
+The game sends less than half as many network packets to each player, which helps on weak connections.
+The longest freeze while entering the world went from about 5 seconds to under 1.5.
+Logging in and warping to another map hold the game up less.
+Explosions, ki domes, warps and other effects no longer hitch the first time you see them.
+Playing in the browser: the download before you can log in is 44% smaller. Music now loads when it plays.
+Safer progress
+Items, Zeni, guild treasury money and Dragon Key purchases now survive a lost connection or a slow server at the wrong moment.
+Trades and ranked results are stored reliably, even while the server is busy saving.
+Restarts for an update now wait until everyone's character is saved.
+Closed several ways to duplicate items.
+Safer accounts and servers
+Signing in with Discord is better protected.
+Resetting your password now also logs out anyone who is in the game on your account.
+The server is much harder to crash or disrupt on purpose.
+Fixes
+A short stutter while loading no longer drops your connection.
+A guild that can pay its upkeep is no longer dissolved.
+An interrupted warp no longer blocks your next login.
+Play free on mobile or desktop: dbzee.eu
+
 ### v0.48.2: Sound and music (https://dbzee.eu/news/v0.48.2.html)
 Music
 New music in the HQ, Trial Peak, your house, the gravity pod and the wake-up chamber. Tracks in a place now shuffle and fade into each other.
@@ -1378,16 +1402,4 @@ Champion cards and form previews no longer leave an empty band above a tall hair
 Character creation: a tail shows over long hair on the cards, as it does in the world.
 Browser and phone
 Shadows use the faster code again. The last patch's browser build went out without it.
-
-### v0.45.8: Hair, beards and gear in the jump pose (https://dbzee.eu/news/v0.45.8.html)
-Visuals
-Hair follows the new jump pose in every direction. Tall styles like the Saiyan spikes and buns are no longer cut off at the top.
-Portraits, the character creator, transformation previews, NPCs and the barber all use the same hair, so they match what you see in the world.
-Beards sit over the arms when you jump.
-Every piece of gear has jump frames. The left arm of shirts, jackets, gloves and under armour now matches the right one.
-Boots and shoes follow the raised leg in every direction, with the back of the shoe showing when you face away.
-Kung Fu Shoes cover the whole foot when you jump.
-Note
-The Saiyan base hairs moved to new, taller sheets. Some hair skins tied to the old sheets may no longer show.
-Play the free DBZ online fangame on mobile or desktop: https://dbzee.eu
 

@@ -60,6 +60,44 @@
       <div class="news-list">
         <article class="news-entry">
           <div class="news-meta">
+            <a class="news-tag" href="/news/v0.48.3.html">v0.48.3</a>
+            <span class="news-tag blue">Patch</span>
+          </div>
+          <h2>Performance and safety</h2>
+          <p>A big round of work under the hood. Nothing changes in balance or looks, but the game should feel smoother and your progress is better protected. The numbers come from our own test runs, so yours may differ.</p>
+          <p><strong>Faster</strong></p>
+          <ul>
+            <li>Fights with a lot of players run smoother: with 40 players in one place the server does about 15% more updates per second.</li>
+            <li>The game sends less than half as many network packets to each player, which helps on weak connections.</li>
+            <li>The longest freeze while entering the world went from about 5 seconds to under 1.5.</li>
+            <li>Logging in and warping to another map hold the game up less.</li>
+            <li>Explosions, ki domes, warps and other effects no longer hitch the first time you see them.</li>
+            <li>Playing in the browser: the download before you can log in is 44% smaller. Music now loads when it plays.</li>
+          </ul>
+          <p><strong>Safer progress</strong></p>
+          <ul>
+            <li>Items, Zeni, guild treasury money and Dragon Key purchases now survive a lost connection or a slow server at the wrong moment.</li>
+            <li>Trades and ranked results are stored reliably, even while the server is busy saving.</li>
+            <li>Restarts for an update now wait until everyone's character is saved.</li>
+            <li>Closed several ways to duplicate items.</li>
+          </ul>
+          <p><strong>Safer accounts and servers</strong></p>
+          <ul>
+            <li>Signing in with Discord is better protected.</li>
+            <li>Resetting your password now also logs out anyone who is in the game on your account.</li>
+            <li>The server is much harder to crash or disrupt on purpose.</li>
+          </ul>
+          <p><strong>Fixes</strong></p>
+          <ul>
+            <li>A short stutter while loading no longer drops your connection.</li>
+            <li>A guild that can pay its upkeep is no longer dissolved.</li>
+            <li>An interrupted warp no longer blocks your next login.</li>
+          </ul>
+          <p>Play free on mobile or desktop: dbzee.eu</p>
+        </article>
+
+        <article class="news-entry">
+          <div class="news-meta">
             <a class="news-tag" href="/news/v0.48.2.html">v0.48.2</a>
             <span class="news-tag blue">Patch</span>
           </div>
@@ -472,33 +510,9 @@
         </article>
 
         <article class="news-entry">
-          <div class="news-meta">
-            <a class="news-tag" href="/news/v0.44.6.html">v0.44.6</a>
-            <span class="news-tag blue">Patch</span>
-          </div>
-          <h2>NPC fixes, faster pathing, new outfits</h2>
-          <p><strong>Fixes</strong></p>
-          <ul>
-            <li>Enemies hit in their first moment after spawning now get knocked back. They used to stand still through the hit.</li>
-            <li>Enemies no longer get stuck trying to climb onto a ledge from its outer edge.</li>
-            <li>After Instant Transmission, bots no longer show at their old spot for a moment.</li>
-          </ul>
-          <p><strong>Performance</strong></p>
-          <ul>
-            <li>Enemy pathfinding is about twice as fast in the worst cases, so busy maps have fewer server hitches.</li>
-            <li>Terrain checks for shots and movement are 20 to 40 percent faster.</li>
-          </ul>
-          <p><strong>New</strong></p>
-          <ul>
-            <li>29 new outfit pieces: Capsule Corp, Red Ribbon, pirate, tuxedo, tracksuit, assassin, lab coat, hoodie, straw hat, top hat, halo and more.</li>
-            <li>Refreshed icons for Tri-Beam, Masenko, Spirit Ball, Spirit Sword, Solar Flare, Eraser Cannon and Meteor Crash.</li>
-          </ul>
-          <p>Play free on mobile or desktop: https://dbzee.eu</p>
-        </article>
-
-        <article class="news-entry">
           <h2>Older updates</h2>
           <ul class="news-archive">
+            <li><a href="/news/v0.44.6.html">v0.44.6: NPC fixes, faster pathing, new outfits</a></li>
             <li><a href="/news/v0.44.5.html">v0.44.5: Tri-Beam aim, sounds, Trial Peak music</a></li>
             <li><a href="/news/v0.44.3.html">v0.44.3: Smoother on phones</a></li>
             <li><a href="/news/v0.44.1.html">v0.44.1: Checks after New Techniques</a></li>

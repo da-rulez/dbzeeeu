@@ -40,6 +40,7 @@
 - [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Online Collection Log: what it tracks and why this guide stops where the game starts.
 
 ## Recent updates
+- [v0.48.3: Performance and safety](https://dbzee.eu/news/v0.48.3.html)
 - [v0.48.2: Sound and music](https://dbzee.eu/news/v0.48.2.html)
 - [v0.48.1: Sound and music](https://dbzee.eu/news/v0.48.1.html)
 - [v0.48.0: Compete, leaderboards and weather effects](https://dbzee.eu/news/v0.48.0.html)
@@ -49,7 +50,6 @@
 - [v0.46.1: Smoother movement at higher ping](https://dbzee.eu/news/v0.46.1.html)
 - [v0.46.0: Faster loading and smoother first fights in the browser and on phones](https://dbzee.eu/news/v0.46.0.html)
 - [v0.45.9: Hair lines up in every portrait and menu](https://dbzee.eu/news/v0.45.9.html)
-- [v0.45.8: Hair, beards and gear in the jump pose](https://dbzee.eu/news/v0.45.8.html)
 
 ## Elsewhere
 - itch.io: https://dbzee.itch.io/dbzee
