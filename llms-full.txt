@@ -738,7 +738,7 @@ Each level asks for Z Shards and trained stat levels before it unlocks, and cost
 materials to learn. The tab shows what the next level needs.
 
 ### Lands and Caves (https://dbzee.eu/guide/lands-and-caves.html)
-Nine hand-drawn lands and four caves, one pad away from Trial Peak.
+Nine new lands and four caves, one pad away from Trial Peak.
 On Trial Peak there is a second pad, a short walk from where you arrive. Step on it,
 pick a direction and you are there. Everybody shares the same lands, so whoever else is
 exploring is walking around with you.
@@ -1283,7 +1283,7 @@ Content as of game version 0.49.0.
 
 ## Recent updates
 ### v0.49.0: Nine new lands and four caves (https://dbzee.eu/news/v0.49.0.html)
-There is a second pad on Trial Peak now, a short walk from where you arrive. Step on it, pick a direction and go and look around. All of it is drawn by hand.
+There is a second pad on Trial Peak now, a short walk from where you arrive. Step on it, pick a direction and go and look around.
 Nine lands
 Woods: Summer Forest, Blossom Woods, Autumn Woods and the Magic Forest with its giant mushrooms.
 Open lands: Savanna, Desert and the Wasteland with its bubbling mud.
