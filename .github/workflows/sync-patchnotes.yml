@@ -74,10 +74,20 @@ jobs:
         run: |
           git config user.name 'dbzee-bot'
           git config user.email 'bot@dbzee.eu'
-          git add _data/patchnotes/ news.html news/ guide/ wiki.html faq.html llms.txt llms-full.txt sitemap.xml
-          if git diff --cached --quiet; then
-            echo "nothing to commit"
-            exit 0
-          fi
-          git commit -m "chore: archive v${VERSION} patch notes from orpg"
-          git push
+          # Somebody else pushed in the same moment: start again from their version.
+          for try in 1 2 3 4; do
+            git add _data/patchnotes/ news.html news/ guide/ wiki.html faq.html llms.txt llms-full.txt sitemap.xml
+            if git diff --cached --quiet; then
+              echo "nothing to commit"
+              exit 0
+            fi
+            git commit -m "chore: archive v${VERSION} patch notes from orpg"
+            if git push; then exit 0; fi
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard FETCH_HEAD
+            python3 tools/snapshot-patchnotes.py /tmp/patchnotes.md _data/patchnotes/
+            python3 tools/render-news.py
+            python3 tools/build-site.py
+          done
+          echo "::error::could not push after 4 tries"
+          exit 1
