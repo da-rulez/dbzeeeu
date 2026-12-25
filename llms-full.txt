@@ -59,7 +59,7 @@ Yes. On PC you can play with keyboard or a controller, and every key can be rebo
 Any recent Chrome, Edge, Firefox or Safari on a desktop, phone or tablet, or Windows 10 or newer for the launcher. Integrated graphics are fine and about 2 GB of free memory is enough. The game is fully online, so it needs a stable connection.
 
 ### Is DBZee Online finished?
-DBZee Online is in alpha: every system is in and being tested, accounts may still be wiped, and new techniques and fixes ship most weeks. This page was built for game version 0.48.0.
+DBZee Online is in alpha: every system is in and being tested, accounts may still be wiped, and new techniques and fixes ship most weeks. This page was built for game version 0.49.0.
 
 ### Where can I follow DBZee Online?
 The news page has every patch note. DBZee Online is also on Discord, YouTube, TikTok, Instagram, X, Bluesky, itch.io, Game Jolt and IndieDB.
@@ -73,7 +73,7 @@ Install None (browser)
 Genre Online action RPG (MMORPG)
 Races Frost Demon, Namekian, Saiyan
 Techniques 71
-Status Alpha, v0.48.0
+Status Alpha, v0.49.0
 Official? No, fan made
 What makes it a Dragon Ball MMORPG
 An MMORPG is more than a fighting game with an online mode. In DBZee Online you live in the world: you walk it, you level
@@ -107,7 +107,7 @@ Install None (browser)
 Genre Online action RPG (MMORPG)
 Races Frost Demon, Namekian, Saiyan
 Techniques 71
-Status Alpha, v0.48.0
+Status Alpha, v0.49.0
 Official? No, fan made
 Dragon Ball Online and DBZee Online are not the same game
 Dragon Ball Online was an official MMO released in Korea. DBZee Online is a different game: a separate, fan-made online
@@ -137,7 +137,7 @@ Install None (browser)
 Genre Online action RPG (MMORPG)
 Races Frost Demon, Namekian, Saiyan
 Techniques 71
-Status Alpha, v0.48.0
+Status Alpha, v0.49.0
 Official? No, fan made
 What carries over from Legacy of Goku
 The view. A top-down, three-quarter pixel art world you walk around in, with caves, towns and wilderness.
@@ -166,7 +166,7 @@ Install None (browser)
 Genre Online action RPG (MMORPG)
 Races Frost Demon, Namekian, Saiyan
 Techniques 71
-Status Alpha, v0.48.0
+Status Alpha, v0.49.0
 Official? No, fan made
 Dragon Ball Z online in three steps
 Open dbzee.eu/play in Chrome, Safari, Edge or Firefox.
@@ -196,7 +196,7 @@ Install None (browser)
 Genre Online action RPG (MMORPG)
 Races Frost Demon, Namekian, Saiyan
 Techniques 71
-Status Alpha, v0.48.0
+Status Alpha, v0.49.0
 Official? No, fan made
 A DBZ fan game that is also an online world
 Most Dragon Ball fan games are single player or local versus. DBZee Online is a Dragon Ball Z fangame built around being
@@ -1279,7 +1279,7 @@ even the name is part of the find.
 This guide lists what the log would name for you anyway. It does not list the
 question marks, it does not print drop tables, and it does not tell you which thing
 carries which reward. That is the game.
-Content as of game version 0.48.0.
+Content as of game version 0.49.0.
 
 ## Recent updates
 ### v0.48.3: Performance and safety (https://dbzee.eu/news/v0.48.3.html)
