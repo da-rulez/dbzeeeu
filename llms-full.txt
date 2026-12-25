@@ -737,6 +737,36 @@ Heavy Frame Gravity drains less stamina.
 Each level asks for Z Shards and trained stat levels before it unlocks, and costs Zeni and
 materials to learn. The tab shows what the next level needs.
 
+### Lands and Caves (https://dbzee.eu/guide/lands-and-caves.html)
+Nine hand-drawn lands and four caves, one pad away from Trial Peak.
+On Trial Peak there is a second pad, a short walk from where you arrive. Step on it,
+pick a direction and you are there. Everybody shares the same lands, so whoever else is
+exploring is walking around with you.
+The nine lands
+Direction Land What you find
+Woods Summer Forest Tall oaks and pines, a river and a waterfall.
+Woods Blossom Woods Pink, white and blue trees around the water.
+Woods Autumn Woods Red and orange trees, and a gap in the cliff that leads into the caves.
+Woods Magic Forest Teal and purple trees under giant mushrooms.
+Open lands Savanna Dry grass and golden trees.
+Open lands Desert Cacti, sand and one small oasis with palms.
+Open lands Wasteland Dead trees, bubbling mud and mud vents.
+Further out Frozen River Snowy trees and a frozen waterfall. The river is ice: you walk on it.
+Further out Basalt Delta Six-sided stone columns to jump across, hot vents, and crabs that run when you come close.
+The four caves
+Echo Cave , Ice Cave , Lava Cave and
+Crystal Cave are dark, lit only by mushrooms, crystals and lava. Take the
+pad, or walk in through the cliff in the Autumn Woods. The passage at the north end of a
+cave goes on to the next one, and the daylight at the south end takes you out.
+Water and lava
+You can swim in every river and pond. Swimming is slower than walking, you cannot use
+techniques while you swim, and you can jump out anywhere the bank is low enough. Lava is
+different: it keeps you out.
+Getting back
+Each land has its own pad near the spot where you arrived. It takes you back to Trial
+Peak.
+For exploring. The lands have no enemies and no loot yet.
+
 ### Weather and Day/Night (https://dbzee.eu/guide/weather.html)
 Rolled by the server per area, seen by everyone in it at the same time.
 Weather is not decoration on your client, it is part of the world state. Each area
