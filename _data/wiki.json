@@ -1,7 +1,14 @@
 {
-	"generated_for_version": "0.49.0",
+	"generated_for_version": "0.50.0",
 	"hidden_spell_count": 0,
 	"npcs": [
+		{
+			"boss": true,
+			"category": "Cave Golems",
+			"id": "cave_golem_lava_boss",
+			"lore": "The small ones step aside for it.",
+			"name": "Caldera King"
+		},
 		{
 			"boss": false,
 			"category": "Calibration Drones",
@@ -25,6 +32,20 @@
 		},
 		{
 			"boss": false,
+			"category": "Cave Golems",
+			"id": "cave_golem_gem",
+			"lore": "The caves make them slowly and lose them quickly.",
+			"name": "Crystal Golem"
+		},
+		{
+			"boss": true,
+			"category": "Cave Dwellers",
+			"id": "sporeling_boss",
+			"lore": "Cut one ring from its cap and you can count the years. Nobody has.",
+			"name": "Elder Sporeling"
+		},
+		{
+			"boss": false,
 			"category": "Rock Golems",
 			"id": "rock_golem_green",
 			"lore": "Emerald growth binds the slabs. The seams glow faintly before it tears one open.",
@@ -36,6 +57,34 @@
 			"id": "general_white",
 			"lore": "General White holds the Icy Plateau in the high north. Commands the ground he's standing on with rifle support from the ridges. Three escalations, no surrender. Drop him and the chain of command breaks.",
 			"name": "General White"
+		},
+		{
+			"boss": true,
+			"category": "Cave Golems",
+			"id": "cave_golem_ice_boss",
+			"lore": "The small ones step aside for it.",
+			"name": "Glacier Warden"
+		},
+		{
+			"boss": true,
+			"category": "Cave Dwellers",
+			"id": "gem_crab",
+			"lore": "Every gem in the cave belongs to it. The rest of the cave is only where it keeps them.",
+			"name": "Hoard Crab"
+		},
+		{
+			"boss": false,
+			"category": "Cave Dwellers",
+			"id": "gem_crab_small",
+			"lore": "It hatches knowing one trick.",
+			"name": "Hoardling"
+		},
+		{
+			"boss": false,
+			"category": "Cave Golems",
+			"id": "cave_golem_ice",
+			"lore": "The caves make them slowly and lose them quickly.",
+			"name": "Ice Golem"
 		},
 		{
 			"boss": false,
@@ -67,6 +116,20 @@
 		},
 		{
 			"boss": false,
+			"category": "Cave Golems",
+			"id": "cave_golem_lava",
+			"lore": "The caves make them slowly and lose them quickly.",
+			"name": "Magma Golem"
+		},
+		{
+			"boss": true,
+			"category": "Cave Golems",
+			"id": "cave_golem_gem_boss",
+			"lore": "The small ones step aside for it.",
+			"name": "Prism Tyrant"
+		},
+		{
+			"boss": false,
 			"category": "Rock Golems",
 			"id": "rock_golem",
 			"lore": "Slabs of rock still wet from the ground. Hitting one with anything blunt is a waste of a swing.",
@@ -85,6 +148,20 @@
 			"id": "rock_golem_blue",
 			"lore": "The blue seams are not decoration; they are what it throws.",
 			"name": "Sapphire Crystal Golem"
+		},
+		{
+			"boss": false,
+			"category": "Cave Dwellers",
+			"id": "sporeling",
+			"lore": "They grow where the light does not. Nobody has worked out what they are angry about.",
+			"name": "Sporeling"
+		},
+		{
+			"boss": false,
+			"category": "Cave Golems",
+			"id": "cave_golem_grey",
+			"lore": "The caves make them slowly and lose them quickly.",
+			"name": "Stone Golem"
 		}
 	],
 	"races": [

@@ -29,7 +29,7 @@
 - [Gear Infusion](https://dbzee.eu/guide/infusion.html): Upgrade one piece of gear tier by tier at an Infusion Bench in DBZee Online, and break down what you outgrew.
 - [Luck and Modifiers](https://dbzee.eu/guide/luck-and-modifiers.html): The quiet stats of DBZee Online: luck, experience gain, craft bonus and the other modifiers.
 - [Meditation and the Gravity Chamber](https://dbzee.eu/guide/meditation-gravity-chamber.html): Meditate in DBZee Online for passive gains: orb finds, Windfalls, the gravity chamber and six meditation power-ups.
-- [Lands and Caves](https://dbzee.eu/guide/lands-and-caves.html): The nine lands and four caves of DBZee Online: magic forest, blossom woods, desert, frozen river, basalt delta, lava cave and more, and how to get there.
+- [Lands and Caves](https://dbzee.eu/guide/lands-and-caves.html): The nine lands and five caves of DBZee Online: magic forest, blossom woods, desert, frozen river, basalt delta, lava cave and more, and how to get there.
 - [Weather and Day/Night](https://dbzee.eu/guide/weather.html): Weather in DBZee Online is rolled per area by the server and can affect your fight. Every weather in the game.
 - [Player Housing](https://dbzee.eu/guide/housing.html): Buy a house in DBZee Online, lock the door and fill it with furniture you earned.
 - [Minigames and PvP Arenas](https://dbzee.eu/guide/minigames.html): DBZee Online minigames: deathmatch, King of the Hill, MOBA lanes, a Dragon Ball hunt, races and tournaments.

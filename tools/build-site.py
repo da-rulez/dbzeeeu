@@ -58,7 +58,7 @@ GUIDE = [
     ("meditation", "meditation-gravity-chamber", "Systems", "Meditation and the Gravity Chamber",
      "Meditate in DBZee Online for passive gains: orb finds, Windfalls, the gravity chamber and six meditation power-ups."),
     ("lands", "lands-and-caves", "Systems", "Lands and Caves",
-     "The nine lands and four caves of DBZee Online: magic forest, blossom woods, desert, frozen river, basalt delta, lava cave and more, and how to get there."),
+     "The nine lands and five caves of DBZee Online: magic forest, blossom woods, desert, frozen river, basalt delta, lava cave and more, and how to get there."),
     ("weather", "weather", "Systems", "Weather and Day/Night",
      "Weather in DBZee Online is rolled per area by the server and can affect your fight. Every weather in the game."),
     ("homes", "housing", "Systems", "Player Housing",
