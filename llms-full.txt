@@ -1282,6 +1282,27 @@ carries which reward. That is the game.
 Content as of game version 0.49.0.
 
 ## Recent updates
+### v0.50.0: The caves wake up (https://dbzee.eu/news/v0.50.0.html)
+The four caves are no longer empty. Something lives in every one of them, and most of it does not want you there.
+Echo Cave
+Sporelings punch a gust of wind at you and lob spores that poison.
+The Elder Sporeling splits the ground in a line and rains spores all over the place.
+Ice Cave, Lava Cave and Crystal Cave
+Golems of stone, ice, magma and crystal smash the ground in front of them. Get out of the cone.
+Three big ones rule deeper in: the Glacier Warden pulls ice up from under your feet, the Caldera King throws lava, and the Prism Tyrant sends out rings of gems.
+The Hoard Crab
+It lives in Crystal Cave, it is huge, and it is covered in gems.
+When it blows up its own gems it sits there bare and stunned. That is your moment.
+Gems it throws on the ground hatch. The little ones run at you and explode.
+Sounds
+Every new enemy has its own sounds, from footsteps to the last crack.
+The lands and caves have sounds of their own now: birds by day, crickets and owls at night, drips in the caves, popping lava, twinkling gems.
+Also
+You can see yourself when you stand behind something giant.
+Big bosses show their face in the health bar.
+Bring a friend for the bosses. Tell us on Discord which one got you.
+Play free on mobile or desktop: dbzee.eu
+
 ### v0.49.0: Nine new lands and four caves (https://dbzee.eu/news/v0.49.0.html)
 There is a second pad on Trial Peak now, a short walk from where you arrive. Step on it, pick a direction and go and look around.
 Nine lands
@@ -1431,13 +1452,4 @@ Frost Demon tails and female Saiyan tails follow the jump pose too.
 ### v0.46.1: Smoother movement at higher ping (https://dbzee.eu/news/v0.46.1.html)
 Everyone
 Your own movement no longer makes tiny corrections when your ping is high: the game stopped re-checking moves that were already right. Less work for your device too, more so the higher your ping.
-
-### v0.46.0: Faster loading and smoother first fights in the browser and on phones (https://dbzee.eu/news/v0.46.0.html)
-Browser and phone
-Loading on a first visit is shorter: the effects are prepared in the order you meet them.
-Far fewer stutters in your first fight after loading.
-The freeze at your first transformation is much shorter.
-At the steady 30 fps setting the game now rests between frames instead of keeping the processor busy: less heat and battery use.
-Everyone
-A transformation's new look is prepared while you power up, so the change itself is smoother.
 
