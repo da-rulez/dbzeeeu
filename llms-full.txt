@@ -1309,6 +1309,23 @@ carries which reward. That is the game.
 Content as of game version 0.50.0.
 
 ## Recent updates
+### v0.50.1: Pillars, water and faces (https://dbzee.eu/news/v0.50.1.html)
+The Basalt land
+Pillars cover you when you stand beside them. No more hair sticking out over the top.
+Step off the edge at the coast and you fall in. You used to stand on the water.
+Rivers and lakes in every land
+Water close to the shore is water now. You swim in it, also higher up and next to a waterfall.
+Bosses
+Every boss shows its own face in the health bar, and the picture changes when the boss does.
+Kanassan water attacks push you less far.
+Looks
+The Red Ribbon helmet and jacket are redrawn, and the Capsule Corp jacket is tidied up.
+Broly's outfit, the baggy pants, the belt and the shin guards are touched up.
+Fighters got small fixes in their outlines and arms.
+The Tri-Beam charge looks right again, and enemy beams draw as real beams.
+The Red Ribbon boots, cargo pants and gloves are gone from the game.
+Play free on mobile or desktop: dbzee.eu
+
 ### v0.50.0: The caves wake up (https://dbzee.eu/news/v0.50.0.html)
 The caves are no longer empty. Something lives in every one of them, and most of it does not want you there.
 The Hoard Crab
@@ -1480,8 +1497,4 @@ Characters
 Female Saiyans, Namekians and Frost Demons now have their own jump pose in every direction, in every form. Before, only the front one was drawn and the other directions kept the standing or walking pose in the air.
 The female fur forms (red, gold and silver) jump in the same pose, with the fur on arms, legs and back.
 Frost Demon tails and female Saiyan tails follow the jump pose too.
-
-### v0.46.1: Smoother movement at higher ping (https://dbzee.eu/news/v0.46.1.html)
-Everyone
-Your own movement no longer makes tiny corrections when your ping is high: the game stopped re-checking moves that were already right. Less work for your device too, more so the higher your ping.
 
