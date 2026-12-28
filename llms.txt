@@ -41,6 +41,7 @@
 - [Collection Log](https://dbzee.eu/guide/collection-log.html): The DBZee Online Collection Log: what it tracks and why this guide stops where the game starts.
 
 ## Recent updates
+- [v0.50.2: Pillars, the right way](https://dbzee.eu/news/v0.50.2.html)
 - [v0.50.1: Pillars, water and faces](https://dbzee.eu/news/v0.50.1.html)
 - [v0.50.0: The caves wake up](https://dbzee.eu/news/v0.50.0.html)
 - [v0.49.0: Nine new lands and four caves](https://dbzee.eu/news/v0.49.0.html)
@@ -50,7 +51,6 @@
 - [v0.48.0: Compete, leaderboards and weather effects](https://dbzee.eu/news/v0.48.0.html)
 - [v0.47.0: Gravity chamber and meditation](https://dbzee.eu/news/v0.47.0.html)
 - [v0.46.3: Snow, cliffs and craters](https://dbzee.eu/news/v0.46.3.html)
-- [v0.46.2: Jump poses for every body](https://dbzee.eu/news/v0.46.2.html)
 
 ## Elsewhere
 - itch.io: https://dbzee.itch.io/dbzee

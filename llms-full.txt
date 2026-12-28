@@ -1309,6 +1309,11 @@ carries which reward. That is the game.
 Content as of game version 0.50.0.
 
 ## Recent updates
+### v0.50.2: Pillars, the right way (https://dbzee.eu/news/v0.50.2.html)
+The Basalt land
+A pillar now hides only the part of you that is behind it. In the last update your hair was cut off in a straight line.
+Play free on mobile or desktop: dbzee.eu
+
 ### v0.50.1: Pillars, water and faces (https://dbzee.eu/news/v0.50.1.html)
 The Basalt land
 Pillars cover you when you stand beside them. No more hair sticking out over the top.
@@ -1491,10 +1496,4 @@ The darker far side of a crater now fades out toward its ends instead of stoppin
 Blast dust only pours over a cliff edge that faces you, so no more bright bar of dust in narrow gaps.
 Dust from a blast now drifts in front of tree shadows instead of being darkened by them.
 Tree shadows over a cliff edge fold at the right spot, so no more hard dark wedges at corners.
-
-### v0.46.2: Jump poses for every body (https://dbzee.eu/news/v0.46.2.html)
-Characters
-Female Saiyans, Namekians and Frost Demons now have their own jump pose in every direction, in every form. Before, only the front one was drawn and the other directions kept the standing or walking pose in the air.
-The female fur forms (red, gold and silver) jump in the same pose, with the fur on arms, legs and back.
-Frost Demon tails and female Saiyan tails follow the jump pose too.
 
